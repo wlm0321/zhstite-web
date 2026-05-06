@@ -1,0 +1,555 @@
+﻿var arrayStore = new Array(); 
+var fileNameSim = "低保人员信息导出";
+var sheetNameSim ="低保人员信息导出";
+var querySQLSim = "";
+
+
+var fileNameSim2 = "人员发放信息导出";
+var sheetNameSim2 ="人员发放信息导出";
+var querySQLSim2 = "";
+
+/**
+ * 查询
+ */
+function query(){
+	var eae031=document.all.eae031.value;
+	var filter=document.all.filter.value;
+	if(eae031!=null&&eae031!=""){
+		filter=filter+" and "+eae031;
+	}
+	queryList(filter);	
+}
+
+//简易查询条件
+function filterChange(){
+	var aab301=document.all.aab301.value;
+	var eab009=document.all.eab009.value;
+	var eab030=document.all.eab030.value;
+	var hkc013=document.all.hkc013.value;//家庭户口
+	var hkc010=document.all.hkc010.value;//家庭类别
+	var hkc012=document.all.hkc012.value;//低保类型
+	var hkc028=document.all.hkc028.value;//健康状况 
+	var jzlb=document.all.jzlb.value;//救助类别
+	var hkc009=document.all.hkc009.value;//申请类别
+	var hkc187=document.all.hkc187.value;//是否集中供养
+	var hkc015=document.all.hkc015.value;//困难类型
+	var filter="";
+	if(aab301!=null&&aab301!=""){
+		filter=" and hkc1.aab301='"+aab301+"'";
+	}
+	if(eab009!=null&&eab009!=""){
+		filter=filter+" and hkc1.eab009='"+eab009+"'";
+	}
+	if(eab030!=null&&eab030!=""){
+		filter=filter+" and hkc1.eab030='"+eab030+"'";
+	}
+	if(hkc013!=null&&hkc013!=""){
+		filter=filter+" and hkc1.hkc013='"+hkc013+"'";
+	}
+	if(hkc010!=null&&hkc010!=""){
+		filter=filter+" and hkc1.hkc010='"+hkc010+"'";
+	}
+	if(hkc012!=null&&hkc012!=""){
+		filter=filter+" and hkc1.hkc012='"+hkc012+"'";
+	}
+	if(hkc028!=null&&hkc028!=""){
+		filter=filter+" and exists(select 1 from hkc2 where hkc2.hkc001=hkc1.hkc001 and( hkc2.hkc305 is null or hkc2.hkc305!='0') and hkc028='"+hkc028+"') ";
+	}
+	if(jzlb!=null&&jzlb!=""){
+		if(jzlb=="0"){//为低保
+			filter=filter+" and hkc1.hkc009 in('1','2') ";
+		}else if(jzlb=="1"){//为低收入
+			filter=filter+" and hkc1.hkc009 in('3','4') ";
+		}else{
+			filter=filter+" and hkc1.hkc009 in('5','6') ";
+		}
+	}
+	if(hkc009!=null&&hkc009!=""){
+		filter=filter+" and hkc1.hkc009='"+hkc009+"'";
+	}
+	if(hkc015!=null&&hkc015!=""){
+		filter=filter+" and hkc1.hkc015='"+hkc015+"'";
+	}
+	if(hkc187!=null&&hkc187!=""){
+		if(hkc187=="0"){
+			filter=filter+" and (hkc1.hkc187 is null or hkc1.hkc187='0')";
+		}else{
+			filter=filter+" and hkc1.hkc187='"+hkc187+"'";
+		}
+	}
+	document.all.filter.value=filter;
+}
+
+var tab=null;
+function beforeTabChange(tabPanel,newTab,currentTab){
+    if(newTab.getId()=="tab2"){//操作日志信息
+    	var oldaac001=document.all.oldaac001.value;
+    	var aac001=document.all.aac001.value;
+        tab="tab2";
+        if(aac001!=null&&aac001!=""){
+        	doSelect(aac001);
+        }
+    }   
+    if(newTab.getId()=="tab3"){//家庭成员信息
+    	var oldaac001=document.all.oldaac001.value;
+    	var hkc001=document.all.hkc001.value;
+        tab="tab3";
+        if(hkc001!=null&&hkc001!=""){
+        	iframe.location.href=contextPath+"/pages/civilmgmt/allaroundquery/FamilyInfo.jsp?hkc001="+hkc001;
+        }else{
+        	iframe.location.href=contextPath+"/pages/civilmgmt/allaroundquery/FamilyInfo.jsp?hkc001=-1";
+        }
+    }    
+    if(newTab.getId()=="tab4"){//家庭成员信息
+        tab="tab4";
+        query2();
+    } 
+    
+}
+
+function doquery(grid,rowIndex,e){
+	//alert(rowIndex);
+	var aac001=grid.store.data.itemAt(rowIndex).get("aac001");
+	var hkc001=grid.store.data.itemAt(rowIndex).get("hkc001");
+	doSelect(aac001);
+	document.all.hkc001.value=hkc001;
+	//takeFamilyInfo(hkc001);
+}
+
+function selectquery(record){
+	var aac001=record.aac001;
+	
+	queryList(" and hkc1.aac001="+aac001);
+	doSelect(aac001);
+}
+
+function doSelect(aac001){
+	document.all.aac001.value=aac001;
+	takeHK25(aac001,takeHk25Succ,takeHkFail);
+}
+
+//获取低保核对申请未审核信息
+function takeHk25Succ(response){
+	var list=response.data;
+	var grid=Ext.getCmp('grid2').store;
+	var data=new Array(response.data.length);
+	for(var i=0;i<response.data.length;i++){
+		//document.all.hkc001.value = response.data[0].hkc001;
+		data[i]=new Ext.data.Record({});
+		var d=response.data[i].aae217;
+		var d1= new Date(d.time);
+		data[i].data.aac001=response.data[i].aac001;
+		data[i].data.hkc001=response.data[i].hkc001;
+		data[i].data.opseno=response.data[i].opseno;
+		data[i].data.functionid=response.data[i].functionid;
+		data[i].data.title=response.data[i].title;
+		data[i].data.aae011=response.data[i].aae011;
+		//alert(d1.toString());
+		data[i].data.aae217=d1.getYear()+"-"+(d1.getMonth()+1)+"-"+d1.getDate()+" "+d1.getHours()+":"+d1.getMinutes()+":"+d1.getSeconds();
+		data[i].data.aae012=response.data[i].aae012;
+		data[i].data.aac003=response.data[i].aac003;
+		data[i].data.aae135=response.data[i].aae135;
+		
+	}
+	grid.removeAll();
+	grid.add(data);
+}
+
+function takeHkFail(response){
+	odin.showErrorMessage(response);
+	odin.reset();
+	return;
+}
+
+/**
+ * 打开条件设定，设定好条件直接查询
+ */
+function openSetFilter(){
+	var filter=document.all.filter.value;
+	var rs=window.showModalDialog(contextPath+"/pages/civilmgmt/allaroundquery/SetFilter.jsp?eae003=80",arrayStore,"help:no;status:no;dialogWidth:48;dialogHeight:33");
+	
+		//alert(rs);
+	if(rs!=null){
+		
+		if(rs.eae031!=null&&rs.eae031!=""){
+			filter=filter+" and "+rs.eae031;
+		}
+		document.all.eae031.value=rs.eae031;
+		queryList(filter);
+		arrayStore = rs.listData;
+		
+		var oweStore=Ext.getCmp("list1").store;
+  		var listData=new Array(arrayStore.length);	
+  		for(i=0;i<arrayStore.length;i++){
+            listData[i] = new Ext.data.Record({});
+            listData[i].data.lbrackrt=arrayStore[i].data.lbrackrt;
+	  		listData[i].data.field=arrayStore[i].data.field;
+	  		listData[i].data.operator=arrayStore[i].data.operator;
+	  		listData[i].data.value=arrayStore[i].data.value;
+	  		listData[i].data.values=arrayStore[i].data.values;
+	  		listData[i].data.rbracket=arrayStore[i].data.rbracket;
+	  		listData[i].data.logic=arrayStore[i].data.logic;	
+	  		listData[i].data.aaa100=arrayStore[i].data.aaa100;	
+        }
+        
+		oweStore.removeAll();
+  		oweStore.add(listData);	
+		
+		
+	}
+	
+}
+
+function queryList(filter){
+	var sql="select hkc1.aac001,hkc1.hkc001,ac01.aac003,ac01.aae135,hkc1.hkc188,hkc1.eab009,hkc1.eab030,hkc1.hkc009,hkc1.hkc013,hkc1.hkc010," +
+				" hkc1.hkc014,hkc1.hkc176,to_char(hkc1.hkc178,'yyyy-mm-dd') hkc178,hkc1.hkc077,hkc3.hkc093,hkc1.hkc021,hkc1.aae008,hkc1.aae010,hkc1.hkc200,hkc1.hkc301,hkc1.hkc700,hkc1.hkc701,hkc1.hkc702 " +
+				" from Hkc1 ,Ac01,Hkc3 " +
+				" where hkc1.aac001=ac01.aac001 and hkc1.hkc001=hkc3.hkc001 and hkc1.aae100='1' ";
+		
+	sql=sql+filter;
+	
+	querySQLSim="select ac01.aac003  姓名,ac01.aae135 身份证,hkc1.hkc188 低保证号,Sbp_Public.f_Get_Codeview('EAB009',hkc1.eab009) 镇街道," +
+			    " Sbp_Public.f_Get_Codeview('EAB030',hkc1.eab030) 村社区,Sbp_Public.f_Get_Codeview('HKC009',hkc1.hkc009) 申请类别," +
+			    " Sbp_Public.f_Get_Codeview('HKC013',hkc1.hkc013) 家庭户口,Sbp_Public.f_Get_Codeview('HKC010',hkc1.hkc010) 家庭类别," +
+				" hkc1.hkc014 家庭总人口,hkc1.hkc176 享受待遇人数,to_char(hkc1.hkc178,'yyyy-mm-dd') 初次享受低保时间,hkc1.hkc077 救助总金额 ," +
+				" hkc3.hkc093 家庭合计收入,hkc1.hkc021 致贫原因,Sbp_Public.f_Get_Codeview('AAE008',hkc1.aae008) 发放银行,hkc1.aae010 银行账号," +
+				" hkc1.hkc200 银行卡开户姓名,hkc1.hkc301 银行卡开户身份证,hkc1.hkc700 水表号,hkc1.hkc701 水表户主姓名,hkc1.hkc702 水表户主身份证 "+
+				" from Hkc1 ,Ac01,Hkc3 " +
+				" where hkc1.aac001=ac01.aac001 and hkc1.hkc001=hkc3.hkc001 and hkc1.aae100='1' "+ filter;
+//	alert(sql);
+	odin.loadPageGridWithQueryParams("grid",{querySQL:sql,sqlType:"SQL"});
+	
+	var hzssl="select " +
+				" nvl(sum(nvl(hkc1.hkc014,0)),0),nvl(sum(nvl(hkc1.hkc176,0)),0),nvl(sum(nvl(hkc1.hkc077,0)),0) " +
+				" from Hkc1 ,Ac01 " +
+				" where hkc1.aac001=ac01.aac001 and hkc1.aae100='1' ";
+		hzssl=hzssl+filter;
+	//计算查询列表的汇总信息			
+	calc(hzssl,calcSucc,null);
+}
+
+
+function calcSucc(response){
+	if(response!=null){
+		document.all.hkc014.value=response.data.hkc014;
+		document.all.hkc176.value=response.data.hkc176;
+		document.all.hkc077.value=response.data.hkc077;
+	}
+}
+
+//////////////////获取业务的操作日志////////////////////////////
+function getChangeInfo(grid,rowIndex,e){
+    var opseno=grid.store.data.itemAt(rowIndex).get("opseno");
+    showOriOpLog(opseno);
+}
+
+///////////////////界面还原///////////////////////////
+function showOriOpLog(opseno){
+	var src=contextPath+"/sys/OpLogAction.do?method=getOriOpLog&opseno="+opseno;
+	
+	var aid="orioplog";
+	var atitle="界面还原";
+	var tabs=top.main.tabs;
+	var tab=tabs.getItem(aid);
+	if (tab){tabs.remove(tab);}
+	top.main.addTab(atitle,aid,src);
+}
+
+/*//////////////////获取业务的操作日志////////////////////////////
+function getChangeInfo(grid,rowIndex,e){
+   
+    var aac001=grid.store.data.itemAt(rowIndex).get("aac001");
+    if(aac001==''|| aac001==0){
+    	odin.alert('不存在该人员！');
+    	return;
+    }
+    //弹出业务日志信息框
+    var tabs=top.main;
+    var rs=window.showModalDialog(contextPath+"/pages/civilmgmt/allaroundquery/LogInfoList.jsp?aac001="+aac001,tabs,"help:no;status:no;dialogWidth:38;dialogHeight:20");
+}
+*/
+
+////////////////////设置超链接///////////////////////////  
+function changeToUrl(value, params, record,rowIndex,colIndex,ds){
+   var aaz216=record.data.aaz216;
+   if(value!=""&&value!=null){
+      return "<a href='javascript:openWindow2("+aaz216+");'>"+value+"</a>";
+   }   
+}
+
+function getEab009(){
+	//odin.setSelectValue("eab009",null);
+	//clearEab009();
+	//odin.setSelectValue("eab030",null);
+ 	//clearEab030();
+    var aab301=document.all.aab301.value;
+    filterChange();
+   	odin.loadDataForSelectStore('eab009','EAB009',aab301," aaa102 not in('102','104','106','107','203') ",true);
+}
+
+function getEab030(){
+	//odin.setSelectValue("eab030","");
+	//clearEab030();
+	//alert(eab009);
+	var eab009=document.all.eab009.value;
+	
+	filterChange();
+	odin.loadDataForSelectStore('eab030','EAB030',eab009,null,true);
+}
+
+/////////清空镇/街道选项///////////
+   function clearEab009()
+   {
+   	var store = odin.ext.getCmp("eab009_combo").store;
+   	var count = store.getCount();
+		for(i=0;i<count;i++){ 
+			store.remove(store.getAt(0));
+		}
+   }
+   /////////清空村/社区选项///////////
+   function clearEab030()
+   {
+   	var store = odin.ext.getCmp("eab030_combo").store;
+   	var count = store.getCount();
+		for(i=0;i<count;i++){ 
+			store.remove(store.getAt(0));
+		}
+   }
+function expPersonInfo(){
+	var grid=Ext.getCmp("grid").store;
+	if(grid==null||grid.length<=0){
+		alert("没有可导出的数据！");
+		return false;
+	}		
+	odin.showWindowWithSrc('simpleExpWin',contextPath+"/sys/excel/simpleExpExcelWindow.jsp");	
+}	 
+
+function query2(){
+	var aac001=document.all.aac001.value;
+	var bg=document.all.bgAae002.value;
+	var ed=document.all.edAae002.value;
+	if(aac001!=null&&aac001!=""){
+		var sql="select eaz047,aae002,eac046,aae145,aae008,aae010 from ac82 where eae003 in('80','81','83') and aac001="+aac001;
+		querySQLSim2="select aae002 年月,eac046 发放总额,SBP_Public.f_get_codeview('AAE145',aae145)  支付方式," +
+				"SBP_Public.f_get_codeview('AAE008',aae008) 发放银行,aae010 发放账号 from ac82 where eae003 in('80','81','83') and aac001="+aac001;
+		if(bg!=null&&bg!=""&&bg!=0){
+			sql=sql+" and aae002>="+bg;
+			querySQLSim2=querySQLSim2+" and aae002>="+bg;
+		}
+		if(ed!=null&&ed!=""&&ed!=0){
+			sql=sql+" and aae002<="+ed;
+			querySQLSim2=querySQLSim2+" and aae002<="+ed;
+		}
+		odin.loadPageGridWithQueryParams("historyMonthPayInfo",{querySQL:sql,sqlType:"SQL"});
+	}
+}
+
+function expPersonInfo2(){
+	var grid=Ext.getCmp("historyMonthPayInfo").store;
+	if(grid==null||grid.length<=0){
+		alert("没有可导出的数据！");
+		return false;
+	}		
+	odin.showWindowWithSrc('simpleExpWin2',contextPath+"/pages/civilmgmt/allaroundquery/simpleExpExcelWindow.jsp");	
+}	 
+
+function doDbClick(grid,rowIndex,event){
+	var ds=grid.store.data;
+	var eaz047=ds.itemAt(rowIndex).get("eaz047");
+	var aac001=document.all.aac001.value;
+	
+	window.showModalDialog("HistoryPayInfo.jsp?eaz047="+eaz047+"&aac001="+aac001,null,"help:no;status:no;dialogWidth:33;dialogHeight:23");     
+
+}
+
+//获取低保人员的家庭成员信息
+function takeFamilyInfo(hkc001){
+	if(hkc001!=null&&hkc001!=""){
+		checkFamilyInfo(hkc001,takeFamilyInfoSucc,null);
+	}
+}
+
+function takeFamilyInfoSucc(response){
+	//界面赋值基本信息
+	document.all.aac001.value=response.data.aac001;
+	document.all.aac004.value=response.data.aac004;
+	document.all.aac003.value=response.data.aac003;
+	document.all.aac006.value=response.data.aac006;
+	document.all.aae135.value=response.data.aae135;
+	document.all.hkc070.value=response.data.aac003;
+	document.all.hkc071.value=response.data.aae135;
+	document.all.hkc098.value=response.data.hkc098;
+	if(response.data.hkc009=='5'||response.data.hkc009=='6'){
+		document.getElementById("zcxpk").style.display="";
+		document.all.hkc505.value=response.data.hkc505;
+	}
+	
+	document.all.aae006.value=response.data.aae006;
+	
+	odin.setSelectValue("aab301",response.data.aab301);
+	//getEab009();
+	odin.setSelectValue("eab009",response.data.eab009);
+	//getEab030();
+	odin.setSelectValue("eab030",response.data.eab030);
+	
+	//赋值支付信息
+	odin.setSelectValue("aae008",response.data.aae008);
+	document.all.aae010.value=response.data.aae010;
+	document.all.hkc200.value=response.data.hkc200;
+	document.all.hkc301.value=response.data.hkc301;
+	
+	//赋值申请人基本信息
+	document.all.hkc001.value=response.data.hkc001;
+	odin.setSelectValue("hkc009",response.data.hkc009);
+	odin.setSelectValue("hkc010",response.data.hkc010);
+	odin.setSelectValue("hkc012",response.data.hkc012);
+	odin.setSelectValue("hkc013",response.data.hkc013);
+	document.all.hkc014.value=response.data.hkc014;	   		
+	odin.setSelectValue("hkc015",response.data.hkc015);
+	odin.setSelectValue("hkc016",response.data.hkc016);
+	odin.setSelectValue("hkc017",response.data.hkc017);
+	document.all.hkc018.value=response.data.hkc018;
+	document.all.hkc019.value=response.data.hkc019;
+	document.all.hkc070.value=response.data.hkc070;
+	document.all.hkc071.value=response.data.hkc071;
+	odin.setSelectValue("hkc187",response.data.hkc187);
+	
+	var hkc020=response.data.hkc020;
+	
+	document.all.hkc188.value=response.data.hkc188;
+	
+	//处理帮扶意愿复选框问题
+	if(hkc020!=null&&hkc020!=""){
+		for(var i=0;i<hkc020.length;i++){
+			//alert(hkc020.substr(i,1));
+			if(hkc020.substr(i,1)=="1"){
+				document.all.hkc020_1.checked=true;
+			}
+			if(hkc020.substr(i,1)=="2"){
+				document.all.hkc020_2.checked=true;
+			}
+			if(hkc020.substr(i,1)=="3"){
+				document.all.hkc020_3.checked=true;
+			}
+			if(hkc020.substr(i,1)=="4"){
+				document.all.hkc020_4.checked=true;
+			}
+			if(hkc020.substr(i,1)=="5"){
+				document.all.hkc020_5.checked=true;
+			}
+		}
+		document.all.hkc020.value=hkc020;
+		
+	}	   		
+    document.all.hkc021.value=response.data.hkc021;       
+    document.all.hkc022.value=response.data.hkc022;     
+           
+	//赋值家庭成员信息
+	var grid=Ext.getCmp("gridItem").store;
+	var hkc2_list=new Array(response.data.hkc2Data.length);
+	//alert(response.data.hkc2Data.length);
+	for(var i=0;i<response.data.hkc2Data.length;i++){
+		hkc2_list[i]=new Ext.data.Record({});
+		hkc2_list[i].data.aac001=response.data.hkc2Data[i].aac001;
+  		hkc2_list[i].data.hkc023=response.data.hkc2Data[i].hkc023;
+  		hkc2_list[i].data.aae144=response.data.hkc2Data[i].hkc072;
+  		hkc2_list[i].data.aac003=response.data.hkc2Data[i].aac003;
+  		//alert(response.data.hkc2Data[i]);
+  		hkc2_list[i].data.aae135=response.data.hkc2Data[i].aae135;
+  		hkc2_list[i].data.age=response.data.hkc2Data[i].age;
+  		var aac006=response.data.hkc2Data[i].aac006;
+  		if(aac006!=""){
+  			hkc2_list[i].data.aac006=aac006.substring(0,4)+"-"+aac006.substring(4,6)+"-"+aac006.substring(6,8);
+  		}
+  		//alert(response.data.hkc2Data[i].aac006);
+  		hkc2_list[i].data.aac004=response.data.hkc2Data[i].aac004;
+  		hkc2_list[i].data.hkc073=response.data.hkc2Data[i].hkc073;
+  		hkc2_list[i].data.hkc026=response.data.hkc2Data[i].hkc026;
+  		hkc2_list[i].data.hkc025=response.data.hkc2Data[i].hkc025;
+  		hkc2_list[i].data.hkc027=response.data.hkc2Data[i].hkc027;
+  		hkc2_list[i].data.hkc028=response.data.hkc2Data[i].hkc028;
+  		hkc2_list[i].data.hkc029=response.data.hkc2Data[i].hkc029;
+  		hkc2_list[i].data.aac011=response.data.hkc2Data[i].aac011;
+  		hkc2_list[i].data.hkc030=response.data.hkc2Data[i].hkc030;
+  		hkc2_list[i].data.hkc031=response.data.hkc2Data[i].hkc031;
+  		hkc2_list[i].data.aae044=response.data.hkc2Data[i].aae044;
+  		hkc2_list[i].data.hkc032=response.data.hkc2Data[i].hkc032;
+  		hkc2_list[i].data.hkc033=response.data.hkc2Data[i].hkc033;
+  		hkc2_list[i].data.eac149=response.data.hkc2Data[i].eac149;
+  		hkc2_list[i].data.hkc034=response.data.hkc2Data[i].hkc034;
+  		hkc2_list[i].data.hkc167=response.data.hkc2Data[i].hkc167;
+  		hkc2_list[i].data.hkc168=response.data.hkc2Data[i].hkc168;
+  		if(response.data.hkc2Data[i].aac001==document.all.aac001.value){//判断是否为申请人
+  			hkc2_list[i].data.hkc999=true;
+  		}
+  		if(response.data.hkc2Data[i].hkc305!=null&&response.data.hkc2Data[i].hkc305=="0"){
+  			hkc2_list[i].data.hkc305=true;
+  		}
+  		var hkc306=response.data.hkc2Data[i].hkc306;
+  		if(hkc306==null||hkc306==""||hkc306==" "){
+  			hkc2_list[i].data.hkc306=" ";
+  			//alert("1");
+  		}else{	
+  			hkc2_list[i].data.hkc306=response.data.hkc2Data[i].hkc306;
+  		}
+	}
+	grid.removeAll();
+	grid.add(hkc2_list);
+	
+	//赋值家庭收入信息
+	
+	document.all.hkc038.value=response.data.hkc038;
+	document.all.hkc039.value=response.data.hkc039;
+	document.all.hkc040.value=response.data.hkc040;
+	document.all.hkc044.value=response.data.hkc044;
+	document.all.hkc042.value=response.data.hkc042;
+	document.all.hkc046.value=response.data.hkc046;
+	document.all.hkc041.value=response.data.hkc041;
+	document.all.hkc043.value=response.data.hkc043;
+	document.all.hkc045.value=response.data.hkc045;
+	document.all.hkc047.value=response.data.hkc047;
+	document.all.hkc048.value=response.data.hkc048;
+	document.all.hkc049.value=response.data.hkc049;
+	document.all.hkc186.value=response.data.hkc186;
+	
+	//赋值附加信息2
+    document.all.hkc144.value=response.data.hkc144;
+    document.all.hkc145.value=response.data.hkc145;
+    document.all.hkc146.value=response.data.hkc146;
+    document.all.hkc154.value=response.data.hkc154;
+    document.all.hkc155.value=response.data.hkc155;
+    document.all.hkc156.value=response.data.hkc156;
+    document.all.hkc157.value=response.data.hkc157;
+    document.all.hkc158.value=response.data.hkc158;
+    document.all.hkc159.value=response.data.hkc159;
+    document.all.hkc161.value=response.data.hkc161;
+    document.all.hkc162.value=response.data.hkc162;
+    document.all.hkc163.value=response.data.hkc163;
+    document.all.hkc164.value=response.data.hkc164;
+    document.all.hkc165.value=response.data.hkc165;
+    document.all.hkc166.value=response.data.hkc166;
+    
+    //赋值家庭收入汇总情况
+    //赋值村/社区审批意见
+    odin.setSelectValue("hkc090",response.data.hkc090); 
+    document.all.hkc091.value=response.data.hkc091;
+    document.all.hkc092.value=response.data.hkc092;
+    document.all.hkc093.value=response.data.hkc093;
+    document.all.hkc094.value=response.data.hkc094;
+    document.all.hkc095.value=response.data.hkc095;
+    document.all.hkc096.value=response.data.hkc096;
+    document.all.hkc097.value=response.data.hkc097;
+    document.all.hkc098.value=response.data.hkc098;
+    document.all.hkc176.value=response.data.hkc176;
+    document.all.hkc179.value=response.data.hkc179;
+    document.all.hkc180.value=response.data.hkc180;
+    document.all.hkc181.value=response.data.hkc181;
+    document.all.hkc182.value=response.data.hkc182;
+    document.all.hkc183.value=response.data.hkc183;
+	
+	//alert(response.data.hkc077);
+	document.all.hkc077.value=response.data.hkc077;
+}
+   
+
+

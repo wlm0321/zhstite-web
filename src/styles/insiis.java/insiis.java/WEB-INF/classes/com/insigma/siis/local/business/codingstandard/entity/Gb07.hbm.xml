@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.codingstandard.entity.Gb07" table="GB07"> 
+        <id name="gag001" type="java.lang.String">
+            <column name="GAG001" length="50"  />
+                <generator class="assigned" />
+        </id>
+        <property name="gag002" type="java.lang.String">
+            <column name="GAG002" length="100" >
+                <comment>鍥藉鐥呯浠ｇ爜</comment>
+            </column>
+        </property>
+        <property name="gag003" type="java.lang.String">
+            <column name="GAG003" length="300" >
+                <comment>鍥藉鐥呯鍚嶇О</comment>
+            </column>
+        </property>
+        <property name="gag004" type="java.lang.String">
+            <column name="GAG004" length="100" >
+                <comment>鏄犲皠鍚庣梾绉嶄唬鐮侊紙鍖讳繚鐗圛CD-10锛?/comment>
+            </column>
+        </property>
+        <property name="gag005" type="java.lang.String">
+            <column name="GAG005" length="300" >
+                <comment>鏄犲皠鍚庣梾绉嶅悕绉帮紙鍖讳繚鐗圛CD-10锛?/comment>
+            </column>
+        </property>
+        <property name="gag006" type="java.lang.String">
+            <column name="GAG006" length="100" >
+                <comment>鍥藉鎵嬫湳浠ｇ爜</comment>
+            </column>
+        </property>
+        <property name="gag007" type="java.lang.String">
+            <column name="GAG007" length="300" >
+                <comment>鍥藉鎵嬫湳鍚嶇О</comment>
+            </column>
+        </property>
+        <property name="gag008" type="java.lang.String">
+            <column name="GAG008" length="100" >
+                <comment>鏄犲皠鍚庣梾绉嶄唬鐮侊紙鍖讳繚鐗圛CD-9-CM3锛?/comment>
+            </column>
+        </property>
+        <property name="gag009" type="java.lang.String">
+            <column name="GAG009" length="300" >
+                <comment>鏄犲皠鍚庣梾绉嶅悕绉帮紙鍖讳繚鐗圛CD-9-CM3锛?/comment>
+            </column>
+        </property>
+        <property name="gag010" type="java.lang.String">
+            <column name="GAG010" length="100" >
+                <comment>鍦版柟鐥呯浠ｇ爜</comment>
+            </column>
+        </property>
+        <property name="gag011" type="java.lang.String">
+            <column name="GAG011" length="300" >
+                <comment>鍦版柟鐥呯鍚嶇О</comment>
+            </column>
+        </property>
+        <property name="gag012" type="java.lang.String">
+            <column name="GAG012" length="100" >
+                <comment>鍦版柟鎵嬫湳浠ｇ爜</comment>
+            </column>
+        </property>
+        <property name="gag013" type="java.lang.String">
+            <column name="GAG013" length="300" >
+                <comment>鍦版柟鎵嬫湳鍚嶇О</comment>
+            </column>
+        </property>
+        <property name="gag014" type="java.lang.String">
+            <column name="GAG014" length="50" >
+                <comment>瑕嗙洊鑼冨洿</comment>
+            </column>
+        </property>
+        <property name="gag015" type="java.lang.String">
+            <column name="GAG015" length="100" >
+                <comment>鐢熸晥鏃ユ湡</comment>
+            </column>
+        </property>
+        <property name="gag016" type="java.lang.String">
+            <column name="GAG016" length="50" >
+                <comment>澶辨晥鏃ユ湡</comment>
+            </column>
+        </property>
+        <property name="gag017" type="java.lang.String">
+            <column name="GAG017" length="50" >
+                <comment>鏄惁鏈夋晥</comment>
+            </column>
+        </property>
+    </class>
+</hibernate-mapping>
+

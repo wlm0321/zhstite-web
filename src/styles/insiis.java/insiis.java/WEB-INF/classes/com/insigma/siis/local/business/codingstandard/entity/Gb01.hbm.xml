@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class
+		name="com.insigma.siis.local.business.codingstandard.entity.Gb01"
+		table="GB01">
+		<id name="gaa001" type="java.lang.String">
+			<column name="GAA001" length="50" />
+			<generator class="assigned" />
+		</id>
+		<property name="gaa002" type="java.lang.String">
+			<column name="GAA002" length="300">
+				<comment>鍖荤枟鏈烘瀯鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gaa003" type="java.lang.String">
+			<column name="GAA003" length="50">
+				<comment>缁熶竴绀句細淇＄敤浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gaa004" type="java.lang.String">
+			<column name="GAA004" length="30">
+				<comment>娉曞畾浠ｈ〃浜?/comment>
+			</column>
+		</property>
+		<property name="gaa005" type="java.lang.String">
+			<column name="GAA005" length="300">
+				<comment>娉曚汉鍗曚綅鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gaa006" type="java.lang.String">
+			<column name="GAA006" length="30">
+				<comment>涓昏璐熻矗浜?/comment>
+			</column>
+		</property>
+		<property name="gaa007" type="java.lang.String">
+			<column name="GAA007" length="100">
+				<comment>鍦板潃</comment>
+			</column>
+		</property>
+		<property name="gaa008" type="java.lang.Long">
+			<column name="GAA008" precision="16" scale="0">
+				<comment>搴婁綅鏁?/comment>
+			</column>
+		</property>
+		<property name="gaa009" type="java.lang.String">
+			<column name="GAA009" length="50">
+				<comment>鎵т笟璁稿彲鏈夋晥鏈熼檺</comment>
+			</column>
+		</property>
+		<property name="gaa010" type="java.lang.String">
+			<column name="GAA010" length="100">
+				<comment>缁忚惀鎬ц川</comment>
+			</column>
+		</property>
+		<property name="gaa011" type="java.lang.String">
+			<column name="GAA011" length="100">
+				<comment>鐧昏鍙?/comment>
+			</column>
+		</property>
+		<property name="gaa012" type="java.lang.String">
+			<column name="GAA012" length="2000">
+				<comment>璇婄枟绉戠洰</comment>
+			</column>
+		</property>
+		<property name="gaa013" type="java.lang.String">
+			<column name="GAA013" length="100">
+				<comment>鍦板尯</comment>
+			</column>
+		</property>
+		<property name="gaa014" type="java.lang.String">
+			<column name="GAA014" length="50">
+				<comment>鍖荤枟鏈烘瀯绫诲埆</comment>
+			</column>
+		</property>
+		<property name="gaa015" type="java.lang.String">
+			<column name="GAA015" length="100">
+				<comment>鍖讳繚鍔為偖绠?/comment>
+			</column>
+		</property>
+		<property name="gaa016" type="java.lang.String">
+			<column name="GAA016" length="50">
+				<comment>鍖婚櫌绛夌骇</comment>
+			</column>
+		</property>
+		<property name="gaa017" type="java.lang.String">
+			<column name="GAA017" length="50">
+				<comment>鍖婚櫌绛夋</comment>
+			</column>
+		</property>
+		<property name="gaa018" type="java.lang.String">
+			<column name="GAA018" length="50">
+				<comment>闅跺睘鍏崇郴</comment>
+			</column>
+		</property>
+		<property name="gaa019" type="java.lang.String">
+			<column name="GAA019" length="50">
+				<comment>缁忔祹绫诲瀷</comment>
+			</column>
+		</property>
+		<property name="gaa020" type="java.lang.String">
+			<column name="GAA020" length="100">
+				<comment>閾惰寮€鎴峰悕绉?/comment>
+			</column>
+		</property>
+		<property name="gaa021" type="java.lang.String">
+			<column name="GAA021" length="50">
+				<comment>閾惰璐﹀彿</comment>
+			</column>
+		</property>
+		<property name="gaa022" type="java.lang.String">
+			<column name="GAA022" length="100">
+				<comment>寮€鎴烽摱琛?/comment>
+			</column>
+		</property>
+		<property name="gaa023" type="java.lang.String">
+			<column name="GAA023" length="50">
+				<comment>鍖讳繚鍔炵數璇?/comment>
+			</column>
+		</property>
+		<property name="gaa024" type="java.lang.String">
+			<column name="GAA024" length="50">
+				<comment>鍒嗙鍖讳繚闄㈤瀵?/comment>
+			</column>
+		</property>
+		<property name="gaa025" type="java.lang.String">
+			<column name="GAA025" length="50">
+				<comment>鍒嗙鍖讳繚闄㈤瀵肩數璇?/comment>
+			</column>
+		</property>
+		<property name="gaa026" type="java.lang.String">
+			<column name="GAA026" length="50">
+				<comment>鍖讳繚鍔炶礋璐ｄ汉</comment>
+			</column>
+		</property>
+		<property name="gaa027" type="java.lang.String">
+			<column name="GAA027" length="50">
+				<comment>鍖讳繚鍔炶礋璐ｄ汉鐢佃瘽</comment>
+			</column>
+		</property>
+		<property name="gaa028" type="java.lang.String">
+			<column name="GAA028" length="50">
+				<comment>褰撳墠瀹℃牳鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gaa029" type="java.lang.String">
+			<column name="GAA029" length="50">
+				<comment>鍏ュ簱鐘舵€?/comment>
+			</column>
+		</property>
+	</class>
+</hibernate-mapping>
+
+

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+ 
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.medicalmgmt.medicalcatalogmgmt.entity.VCataloglist" table="V_CATALOGLIST"  >
+        <composite-id name="id" class="com.insigma.siis.local.business.medicalmgmt.medicalcatalogmgmt.entity.VCataloglistId">
+            <key-property name="ake001" type="java.lang.String">
+                <column name="AKE001" length="20" />
+            </key-property>
+            <key-property name="ake002" type="java.lang.String">
+                <column name="AKE002" length="100" />
+            </key-property>
+            <key-property name="ake003" type="java.lang.String">
+                <column name="AKE003" length="3" />
+            </key-property>
+            <key-property name="aka063" type="java.lang.String">
+                <column name="AKA063" length="6" />
+            </key-property>
+            <key-property name="aka020" type="java.lang.String">
+                <column name="AKA020" length="50" />
+            </key-property>
+            <key-property name="aka021" type="java.lang.String">
+                <column name="AKA021" length="50" />
+            </key-property>
+            <key-property name="aka065" type="java.lang.String">
+                <column name="AKA065" length="3" />
+            </key-property>
+              <key-property name="aka022" type="java.lang.String">
+                <column name="AKA022" length="1" />
+            </key-property>
+              <key-property name="aja006" type="java.lang.String">
+                <column name="AJA006" length="1" />
+            </key-property>
+              <key-property name="ala011" type="java.lang.String">
+                <column name="ALA011" length="1" />
+            </key-property>
+              <key-property name="ama011" type="java.lang.String">
+                <column name="AMA011" length="1" />
+            </key-property>
+             <key-property name="aka070" type="java.lang.String">
+                <column name="aka070" length="100" />
+            </key-property>
+        </composite-id>
+    </class>
+</hibernate-mapping>
+
+

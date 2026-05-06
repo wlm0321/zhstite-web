@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="GB2312"?>
+
+<tag-edit>
+  <dialog-info kind="insert-modify">
+       <field-group>
+      <field name="value">
+        <display-name>value</display-name>
+      </field>
+      <field name="onclick">
+        <display-name>onclick</display-name>
+      </field>
+  </dialog-info>
+</tag-edit>

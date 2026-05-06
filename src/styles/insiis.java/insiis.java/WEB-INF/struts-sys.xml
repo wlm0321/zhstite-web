@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="gb2312"?>
+<!DOCTYPE struts-config PUBLIC "-//Apache Software Foundation//DTD Struts Configuration 1.1//EN" "http://jakarta.apache.org/struts/dtds/struts-config_1_1.dtd">
+<struts-config>
+	<form-beans>
+		<form-bean name="sysUserForm" type="com.insigma.odin.framework.sysmanager.module.user.UserForm"></form-bean>
+		<form-bean name="sysRoleForm" type="com.insigma.odin.framework.sysmanager.module.role.RoleForm"></form-bean>
+		<form-bean name="sysOpRightAclForm" type="com.insigma.odin.framework.sysmanager.module.sysoprightacl.SysOpRightAclForm"></form-bean>
+	</form-beans>
+	<global-forwards> 
+	 	
+	</global-forwards>
+	<action-mappings>
+		<!-- 用户管理 -->
+		<action path="/sys/sysUserAction" forward="/sys/user/user.jsp"></action>	
+		<action path="/sys/userAction" scope="request" 
+			parameter="method" name="sysUserForm"
+			type="com.insigma.odin.framework.sysmanager.module.user.UserAction">	
+		</action>
+		<action path="/sys/assignAreaAction" forward="/sys/user/assignArea.jsp"></action>
+		<!-- 修改用户密码 -->	
+		<action path="/sys/changePWAction" forward="/sys/user/changePassWord.jsp"></action>	
+		<!-- 角色管理 -->
+		<action path="/sys/sysRoleAction" forward="/sys/role/role.jsp"></action>
+		<action path="/sys/roleAction" scope="request" 
+			parameter="method" name="sysRoleForm"
+			type="com.insigma.odin.framework.sysmanager.module.role.RoleAction">	
+		</action>	
+		<!-- 授权的地址 -->
+		<action path="/sys/assignRoleFuncAction" forward="/sys/role/assignRoleFunc.jsp"></action>
+		
+		<!-- 业务操作权限维护 -->
+		<action path="/sys/sysopright/OpenSysOpRightAction" forward="/sysmanager/sysopright/SysOpRight.jsp"></action>
+		<action path="/sys/sysopright/SysOpRightAction" 
+					type="com.insigma.odin.framework.sysmanager.module.sysopright.SysOpRightAction" 
+					parameter="method" name="commonForm" scope="request" /> 		
+		<!-- 业务操作授权 -->
+		<action path="/sys/sysoprightacl/OpenSysOpRightAclAction" forward="/sysmanager/sysoprightacl/SysOpRightAcl.jsp"></action>
+		<action path="/sys/sysoprightacl/SysOpRightAclAction" 
+					type="com.insigma.odin.framework.sysmanager.module.sysoprightacl.SysOpRightAclAction" 
+					parameter="method" name="sysOpRightAclForm" scope="request" />	
+	</action-mappings>
+
+</struts-config>
+
+

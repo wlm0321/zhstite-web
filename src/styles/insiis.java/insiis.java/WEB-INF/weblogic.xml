@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE weblogic-web-app PUBLIC "-//BEA Systems, Inc.//DTD Web Application 8.1//EN" "http://www.bea.com/servers/wls810/dtd/weblogic810-web-jar.dtd">
+<weblogic-web-app>   
+    <container-descriptor>
+        	<prefer-application-packages>
+			<package-name>antlr.*</package-name>
+			<!-- 瑙ｅ喅cxf鍙戝竷webservice鏈嶅姟锛孋annot create a secure XMLInputFactory鐨勯棶棰?->
+			<package-name>com.google.common.*</package-name>
+			<package-name>org.mohrss.leaf.*</package-name>
+			<package-name>com.ctc.wstx.*</package-name>
+			<package-name>org.hibernate.*</package-name>
+			<package-name>javax.persistence.*</package-name>
+			<package-name>org.apache.axiom.*</package-name>
+			<package-name>org.apache.commons.lang.*</package-name>
+			<package-name>org.apache.xmlbeans.*</package-name>
+		</prefer-application-packages>
+    </container-descriptor> 
+</weblogic-web-app>
+
+
+

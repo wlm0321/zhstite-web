@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="gb2312"?>
+<leaf-config>
+	<config name="JMS_CONNECTION_FACTROY" value="weblogic.jms.ConnectionFactory"/>
+	<config name="JNDI_QUEUE_NAME" value="LogMessageQueue"/>
+	<config name="INITIAL_FACTORY" value="weblogic.jndi.WLInitialContextFactory"/>
+	<config name="JMS_URL" value="http://127.0.0.1:7001"/>
+	<config name="URL_PROVIDER" value="http://127.0.0.1:7001"/>
+	<config name="SERVICE_CONFIG_FILE" value="/WEB-INF/conf/ServiceConfig.xml"/>
+    <config name="TEMP_FILE_PATH" value="/ReportTemp/"/>
+    <config name="UPLOAD_FILE_PATH" value="/UploadFile/"/>
+	<config name="INDEX_PAGE" value="/Index.jsp"/>
+	<config name="MENU_PAGE" value="/left.jsp"/>
+	<config name="LOGON_PAGE" value="/LogonDialog.jsp"/>
+	<config name="RELOGON_PAGE" value="/ReLogon.jsp"/>
+	<config name="MAIN_PAGE" value="/Index.jsp"/>
+	<config name="PAGE_SIZE" value="50"/>
+	<config name="LOG_IS_ASYNCH" value="false"/>
+	<config name="RESET_PASSWD" value="888888"/>
+	<config name="SUPER_USERS" value="admin"/>
+	<config name="PRODUCTION_MODE" value="development|admin|sa"/>
+	<config name="FREE_REQUESTS" value="/commonQueryAction.do?method=commonQuery,/commonQueryAction.do?method=goBack"/>
+	<!-- 值为Oracle9i时，会对Lob字段自动进行特殊处理 -->
+	<config name="DATABASE" value="Oracle9i"/>
+	<config name="DEFAULT_PAGE_TITLE" value="利博赛企业级应用平台"/>
+	<config name="SYS_OPLOG_CLASS" value="com.insigma.siis.local.common.SiisOplogHelpImpl"/>
+	<config name="FUNC_TREE_ISONCELOAD" value="1"/><!-- 授权时是否采用一次性加载 1：一次性加载；0：动态加载 -->
+	<config name="TRADE_IP" value="10.22.109.201"/>
+	<config name="TRADE_PORT" value="7777"/>
+	<config name="TAX_SERVER_IP" value="10.82.2.129"/><!-- 地税前置机IP 10.82.2.129-->
+	<config name="TAX_SERVER_PORT" value="9091"/><!--地税前置机端口 -->
+	<config name="BANK_SERVER_IP" value="10.82.2.107"/><!-- 银行IP 10.82.2.107   用于社会化管理银行支付-->
+	<config name="BANK_SERVER_PORT_NH" value="9991"/><!--农行银行端口 -->
+	<config name="BANK_SERVER_PORT_YC" value="9992"/><!--邮储银行端口 -->
+	<config name="BANK_SERVER_PORT_HS" value="9993"/><!--禾商银行端口 -->
+	<config name="BANK_SERVER_PORT_GH" value="9994"/><!--工行银行端口 -->
+	<config name="BANK_SERVER_PORT_JH" value="9995"/><!--建行银行端口 -->
+	<config name="BANK_SERVER_PORT_ZH" value="9996"/><!--招行银行端口 -->
+	<config name="BANK_SERVER_PORT_ZHONGH" value="9081"/><!--中行银行端口 -->
+	<config name="BANK_SERVER_PORT_JX" value="9083"/><!--嘉兴银行端口 -->
+	<!-- ibmmq配置 -->
+	<config name="CZ_SERVER_IP" value="10.40.144.164"/><!-- 财政前置机IP地址：10.40.144.164-->
+	<config name="CZ_CZJLOGO" value="HNSCZJ"/><!-- 财政局标识：HNSCZJ-->
+	<config name="CZ_WAITTIME" value="60000"/><!-- 发送后等待报文返回时间 单位毫秒-->
+	<config name="CZ_RESENDNUMBER" value="2"/><!-- 未收到应答报文，重复发送次数-->
+	<!-- ibmmq配置 发送配置 -->
+	<config name="CZ_FS_QUEUEMANAGER" value="SBJGSEND"/><!-- 发送队列管理器：SBJGSEND-->
+	<config name="CZ_FS_FSQUEUE" value="SBJGDATA"/><!-- 发送队列：SBJGDATA-->
+	<config name="CZ_FS_JSQUEUE" value="SBJGACK"/><!-- 接受队列：SBJGACK-->
+	<config name="CZ_FS_CSQUEUE" value="SBJGTRANS"/><!-- 传输队列：SBJGTRANS-->
+	<config name="CZ_FS_FSCHANNEL" value="SBJGDATA1"/><!-- 发送通道：SBJGDATA-->
+	<config name="CZ_FS_JSCHANNEL" value="SBJGACK1"/><!-- 接受通道：SBJGACK-->
+	<config name="CZ_FS_FWQCHANNEL" value="JAVASERVER"/><!-- 服务器通道：JAVASERVER-->
+	<config name="CZ_FS_PORT" value="13815"/><!-- 端口：13814-->
+	<!-- ibmmq配置 接受配置 -->
+	<config name="CZ_JS_QUEUEMANAGER" value="SBJGRECV"/><!-- 接受队列管理器：SBJGRECV-->
+	<config name="CZ_JS_FSQUEUE" value="SBJGACK"/><!-- 发送队列：SBJGACK-->
+	<config name="CZ_JS_JSQUEUE" value="SBJGDATA"/><!-- 接受队列：SBJGDATA-->
+	<config name="CZ_JS_CSQUEUE" value="SBJGTRANS"/><!-- 传输队列：SBJGTRANS-->
+	<config name="CZ_JS_FSCHANNEL" value="SBJGACK"/><!-- 发送通道：SBJGACK1-->
+	<config name="CZ_JS_JSCHANNEL" value="SBJGDATA"/><!-- 接受通道：SBJGDATA1-->
+	<config name="CZ_JS_FWQCHANNEL" value="JAVASERVER"/><!-- 服务器通道：JAVASERVER-->
+	<config name="CZ_JS_PORT" value="13814"/><!-- 端口：13815-->
+</leaf-config>
+
+

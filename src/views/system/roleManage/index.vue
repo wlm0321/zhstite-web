@@ -1,0 +1,117 @@
+<template>
+  <t-adaptive-page
+    title="角色管理列表"
+    isCopy
+    :table="state.table"
+    :columns="state.table.columns"
+    @selection-change="selectionChange"
+    :opts="opts"
+    @submit="conditionEnter"
+    height="100%"
+  >
+    <template #toolbar>
+      <el-button type="primary">新增</el-button>
+      <el-button type="danger" :disabled="state.roleIds.length < 1">批量删除</el-button>
+    </template>
+  </t-adaptive-page>
+</template>
+
+<script setup lang="ts" name="roleManage">
+const handleDelete = (row: any) => {
+  console.log("点击删除", row);
+};
+const state: any = reactive({
+  roleIds: [],
+  queryData: {
+    roleName: undefined, // 角色名称
+    roleKey: undefined, // 权限字符
+    beginTime: null, // 创建开始日期
+    endTime: null // 创建结束日期
+  },
+  table: {
+    total: 0,
+    firstColumn: { type: "selection" },
+    // 接口返回数据
+    data: [],
+    // 表头数据
+    columns: [
+      { prop: "roleName", label: "角色名称", minWidth: 120 },
+      { prop: "roleKey", label: "权限字符", minWidth: 120 },
+      { prop: "createTime", label: "创建时间", minWidth: 140 },
+      {
+        prop: "status",
+        label: "状态",
+        render: () => {}
+      }
+    ],
+    operator: [
+      {
+        text: "编辑"
+        // fun: edit
+      },
+      {
+        text: "重置密码"
+        // fun: resetHandle
+      },
+      {
+        text: "删除",
+        type: "danger",
+        fun: handleDelete
+      }
+    ],
+    // 操作列样式
+    operatorConfig: {
+      fixed: "right", // 固定列表右边（left则固定在左边）
+      align: "left",
+      width: "160",
+      label: "操作"
+    }
+  }
+});
+
+const opts = computed(() => {
+  return {
+    roleName: {
+      label: "角色名称",
+      comp: "el-input"
+    },
+    roleKey: {
+      label: "权限字符",
+      comp: "el-input"
+    },
+    date: {
+      label: "创建时间",
+      comp: "t-date-picker",
+      span: 2,
+      bind: {
+        type: "datetimerange"
+      }
+    }
+  };
+});
+// const handleStatusChange = (row: any) => {
+//   console.log("点击状态", row);
+// };
+// 复选框选中
+const selectionChange = (data: any[]) => {
+  state.roleIds = data.map((item: { roleId: any }) => item.roleId);
+  // console.log(77, this.roleIds)
+};
+// 最终参数获取
+const getQueryData = computed(() => {
+  const { roleName, roleKey, date } = toRefs(state.queryData);
+  return {
+    roleName: roleName.value,
+    roleKey: roleKey.value,
+    beginTime: date.value && date.value[0] ? date.value[0] : null,
+    endTime: date.value && date.value[1] ? date.value[1] : null
+  };
+});
+// 点击查询按钮
+const conditionEnter = (data: any) => {
+  console.log(1122, data);
+  state.queryData = data;
+  console.log("最终参数", getQueryData.value);
+};
+onMounted(() => {});
+</script>

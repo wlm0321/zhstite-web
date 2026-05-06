@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class
+		name="com.insigma.siis.local.business.archivesmgmt.cardmgmt.entity.Acc2"
+		table="ACC2">
+		<id column="EAZ116" name="eaz116" type="java.lang.Long">
+			<generator class="assigned" />
+		</id>
+		<property column="EAC109" length="16" name="eac109"
+			type="java.lang.Long" />
+		<property column="AAC001" length="16" name="aac001"
+			not-null="true" type="java.lang.Long" />
+		<property column="EAC051" length="20" name="eac051"
+			not-null="true" type="java.lang.String" />
+		<property column="EAB001" length="10" name="eab001"
+			not-null="true" type="java.lang.String" />
+		<property column="AAE044" length="100" name="aae044"
+			type="java.lang.String" />
+		<property column="EAZ044" length="20" name="eaz044"
+			type="java.lang.String" />
+		<property column="EAZ045" length="20" name="eaz045"
+			type="java.lang.String" />
+		<property column="EAC113" length="8" name="eac113"
+			type="java.lang.String" />
+		<property column="EAC114" length="8" name="eac114"
+			type="java.lang.String" />
+		<property column="AAE011" length="10" name="aae011"
+			type="java.lang.String" />
+		<property column="AAE036" length="7" name="aae036"
+			type="java.util.Date" />
+		<property column="EAZ117" length="3" name="eaz117"
+			type="java.lang.String" />
+		<property column="EAC115" length="20" name="eac115"
+			type="java.lang.String" />
+		<property column="EAC116" length="20" name="eac116"
+			type="java.lang.String" />
+		<property column="AAE013" length="100" name="aae013"
+			type="java.lang.String" />
+	</class>
+</hibernate-mapping>
+
+

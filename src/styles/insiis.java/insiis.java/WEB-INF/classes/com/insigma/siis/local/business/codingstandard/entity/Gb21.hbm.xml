@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class
+		name="com.insigma.siis.local.business.codingstandard.entity.Gb21"
+		table="GB21">
+		<id name="gam000" type="java.lang.Long">
+			<column name="GAM000" precision="20" scale="0" />
+			<generator class="assigned" />
+		</id>
+		<property name="gam001" type="java.lang.String">
+			<column name="GAM001" length="100">
+				<comment>鑽搧浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gam002" type="java.lang.String">
+			<column name="GAM002" length="300">
+				<comment>娉ㄥ唽鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gam003" type="java.lang.String">
+			<column name="GAM003" length="300">
+				<comment>鍟嗗搧鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gam004" type="java.lang.String">
+			<column name="GAM004" length="300">
+				<comment>娉ㄥ唽鍓傚瀷</comment>
+			</column>
+		</property>
+		<property name="gam005" type="java.lang.String">
+			<column name="GAM005" length="300">
+				<comment>瀹為檯鍓傚瀷</comment>
+			</column>
+		</property>
+		<property name="gam006" type="java.lang.String">
+			<column name="GAM006" length="1000">
+				<comment>娉ㄥ唽瑙勬牸</comment>
+			</column>
+		</property>
+		<property name="gam007" type="java.lang.String">
+			<column name="GAM007" length="1000">
+				<comment>瀹為檯瑙勬牸</comment>
+			</column>
+		</property>
+		<property name="gam008" type="java.lang.String">
+			<column name="GAM008" length="1000">
+				<comment>鍖呰鏉愯川</comment>
+			</column>
+		</property>
+		<property name="gam009" type="java.lang.String">
+			<column name="GAM009" length="100">
+				<comment>鏈€灏忓寘瑁呮暟閲?/comment>
+			</column>
+		</property>
+		<property name="gam010" type="java.lang.String">
+			<column name="GAM010" length="100">
+				<comment>鏈€灏忓埗鍓傚崟浣?/comment>
+			</column>
+		</property>
+		<property name="gam011" type="java.lang.String">
+			<column name="GAM011" length="100">
+				<comment>鏈€灏忓寘瑁呭崟浣?/comment>
+			</column>
+		</property>
+		<property name="gam012" type="java.lang.String">
+			<column name="GAM012" length="300">
+				<comment>鑽搧浼佷笟</comment>
+			</column>
+		</property>
+		<property name="gam013" type="java.lang.String">
+			<column name="GAM013" length="300">
+				<comment>鎵瑰噯鏂囧彿</comment>
+			</column>
+		</property>
+		<property name="gam014" type="java.lang.String">
+			<column name="GAM014" length="300">
+				<comment>鑽搧鏈綅鐮?/comment>
+			</column>
+		</property>
+		<property name="gam015" type="java.lang.String">
+			<column name="GAM015" length="100">
+				<comment>甯傚満鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gam016" type="java.lang.String">
+			<column name="GAM016" length="300">
+				<comment>鍒嗗寘瑁呬紒涓?/comment>
+			</column>
+		</property>
+		<property name="gam017" type="java.lang.String">
+			<column name="GAM017" length="300">
+				<comment>鍖讳繚鑽搧鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gam018" type="java.lang.String">
+			<column name="GAM018" length="100">
+				<comment>2020鐗堢敳涔欑被</comment>
+			</column>
+		</property>
+		<property name="gam019" type="java.lang.String">
+			<column name="GAM019" length="100">
+				<comment>鍖讳繚鍓傚瀷</comment>
+			</column>
+		</property>
+		<property name="gam020" type="java.lang.String">
+			<column name="GAM020" length="100">
+				<comment>缂栧彿</comment>
+			</column>
+		</property>
+		<property name="gam021" type="java.lang.String">
+			<column name="GAM021" length="1000">
+				<comment>澶囨敞</comment>
+			</column>
+		</property>
+		<property name="gam022" type="java.lang.String">
+			<column name="GAM022" length="100">
+				<comment>鏁版嵁鏉ユ簮</comment>
+			</column>
+		</property>
+	</class>
+</hibernate-mapping>
+
+
+

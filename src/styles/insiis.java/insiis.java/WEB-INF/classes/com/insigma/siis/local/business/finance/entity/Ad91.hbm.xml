@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+<class name="com.insigma.siis.local.business.finance.entity.Ad91" table="AD91">
+<id column="AAZ308" name="aaz308" type="java.lang.Long">
+<generator class="assigned"/>
+</id>
+<property column="AAC001" length="16" name="aac001" not-null="true" type="java.lang.Long"/>
+<property column="AAZ001" length="16" name="aaz001" not-null="true" type="java.lang.Long"/>
+<property column="AAE002" length="6" name="aae002" not-null="true" type="java.lang.Long"/>
+<property column="AAE140" length="3" name="aae140" not-null="true" type="java.lang.String"/>
+<property column="EAD014" length="16" name="ead014" not-null="true" type="java.lang.Long"/>
+<property column="EAD138" length="100" name="ead138" not-null="true" type="java.lang.String"/>
+<property column="EAD131" length="7" name="ead131" not-null="true" type="java.util.Date"/>
+<property column="AAE011" length="10" name="aae011" not-null="true" type="java.lang.String"/>
+<property column="AAE036" length="7" name="aae036" not-null="true" type="java.util.Date"/>
+<property column="EAD164" length="1" name="ead164" not-null="true" type="java.lang.String"/>
+<property column="EZZ004" length="10" name="ezz004"  type="java.lang.String"/>
+<property column="AAE013" length="200" name="aae013" type="java.lang.String"/>
+</class>
+</hibernate-mapping>
+
+

@@ -1,0 +1,21 @@
+#if(${tag.attr("disable")}=="true")
+	<input type = 'hidden' name='${tag.attr("property")}' value='${tag.attr("value")}'/><label></label>
+#else
+	<input type="text" 
+	name="$tag.attr("property")" 
+		#if($tag.attr("maxlength")!="")
+		  maxlength='$tag.attr("maxlength")'
+		#end
+	value='$tag.attr("value")' 
+	label='$tag.attr("label")' 
+		#if($tag.attr("required")=="true")
+		 required='$tag.attr("required")'
+		#end
+		
+		#if($tag.attr("mask")=="true")
+		 mask='$tag.attr("mask")'
+	     class="mask"
+		#end
+	style="ime-mode:disabled" 
+	/>
+#end

@@ -1,0 +1,71 @@
+﻿<%@ page language="java" contentType="text/html; charset=GBK"
+    pageEncoding="GBK"%>
+<%@ taglib uri="/WEB-INF/odin.tld" prefix="odin"%>
+<%@ taglib prefix="tags" tagdir="/WEB-INF/tags" %>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=GBK">
+<title>居保批量打印缴费凭证</title>
+<odin:head></odin:head>
+<odin:MDParam></odin:MDParam>
+<script type="text/javascript" src="JubaoBatchPrint.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/organizationmgmt/common/common.js"></script>
+</head>
+<body>
+<odin:base>
+<br><table><tr><td height="8"></td></tr></table>
+<tags:ShortcutKey/>	
+<tags:BasicEmpInfo onPersonSelected="doSelect" onPersonCleared="doReset"/>
+<odin:floatDiv property="floatToolDiv"></odin:floatDiv>
+<odin:toolBar property="floatToolBar" applyTo="floatToolDiv">
+	<odin:textForToolBar text="" />
+	<odin:fill />
+	<odin:opLogButtonForToolBar />
+	<odin:buttonForToolBar   text="查询" handler="query" iconCls="iconToolBarBtnQuery"/>
+	<odin:buttonForToolBar  text="打印(白纸)" handler="printfree" iconCls="iconToolBarBtnSave"/>
+	<odin:buttonForToolBar isLast="true"  text="打印(套打)" handler="print" iconCls="iconToolBarBtnSave"/>
+</odin:toolBar>
+
+	<odin:groupBox title="单位">
+		<table border="0" id="myform1" align="center" width="100%"  cellpadding="0" cellspacing="0">
+			<tr>
+				<odin:select property="eab009" codeType="EAB009" label="乡镇街道"></odin:select>
+				<tags:BasicCorpInfoSimple selectSuccess="orgSucc" selectFailure="orgSearch"/>
+				<odin:hidden property="aac001"/>
+			</tr>
+		</table>
+	</odin:groupBox>
+	<odin:gridSelectColJs name="ezd005" codeType="EZD005"></odin:gridSelectColJs>
+	<odin:gridWithPagingTool property="grid" title="缴费人员" isFirstLoadData="false" autoFill="false" forceNoScroll="false"
+		width="782" height="400" url="/com/insigma/siis/local/module/suburbiamgmt/jubaobatchprint/SearchPersonInfoAction.do?method=searchPersonInfo">
+		<odin:gridJsonDataModel id="ezd001" root="data" totalProperty="totalCount">
+			<odin:gridDataCol name="eac001"></odin:gridDataCol>
+			<odin:gridDataCol name="aae135"></odin:gridDataCol>
+			<odin:gridDataCol name="aac003"></odin:gridDataCol>
+			<odin:gridDataCol name="ezd003"></odin:gridDataCol>
+			<odin:gridDataCol name="ezd005"></odin:gridDataCol>
+			<odin:gridDataCol name="eab009"></odin:gridDataCol>
+			<odin:gridDataCol name="ezd404" isLast="true"></odin:gridDataCol>
+		</odin:gridJsonDataModel>
+		<odin:gridColumnModel>
+			<odin:gridRowNumColumn></odin:gridRowNumColumn>
+			<odin:gridColumn dataIndex="ezd001" hidden="true"></odin:gridColumn>
+			<odin:gridColumn dataIndex="eac001" header="社保编码" width="120"></odin:gridColumn>
+			<odin:gridColumn dataIndex="aae135" header="身份证" width="160"></odin:gridColumn>
+			<odin:gridColumn dataIndex="aac003" header="姓名" width="100"></odin:gridColumn>
+			<odin:gridColumn dataIndex="ezd003" header="金额" width="50" ></odin:gridColumn>
+			<odin:gridColumn dataIndex="eab009" header="所属乡镇" width="100"></odin:gridColumn>
+			<odin:gridColumn dataIndex="ezd005" header="财政征收乡镇" width="100"></odin:gridColumn>
+			<odin:gridColumn dataIndex="ezd404" header="交易号" width="100" isLast="true"></odin:gridColumn>
+		</odin:gridColumnModel>
+		<odin:gridJsonData>
+				{
+			 		'data':[]	
+				}
+		</odin:gridJsonData>
+	</odin:gridWithPagingTool>
+
+</odin:base>
+</body>
+</html>
+

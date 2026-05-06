@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="GB2312"?>
+
+<tag-edit>
+
+  <dialog-info kind="insert-modify">
+       <field-group>
+       		<label>grid properties</label>
+			<field name="id">
+				<display-name>id (唯一标识)</display-name>
+			</field>
+		<field name="tagTemplateId">
+			<display-name>Grid所用模版id</display-name>
+			<initial-value>grid</initial-value>
+		</field>
+		<field name="pageSize">
+			<display-name>pageSize (每页数据行数)</display-name>
+			<initial-value>10</initial-value>
+		</field>
+		<field name="requestURI">
+			<display-name>requestURI (标签请求的URI地址)</display-name>
+		</field>
+		<field name="width">
+			<display-name>width (宽度)</display-name>
+			<initial-value>100%</initial-value>
+		</field>
+		<field name="height">
+			<display-name>height (标签高度)</display-name>
+			<initial-value>260</initial-value>
+		</field>
+     </field-group>
+  </dialog-info>
+</tag-edit>

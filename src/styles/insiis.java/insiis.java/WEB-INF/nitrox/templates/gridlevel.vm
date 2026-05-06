@@ -1,0 +1,11 @@
+#set($grid_cssClass="Grid1")
+#set($grid_pagerStyle="Numberic")
+#set($grid_width="400")
+#set($grid_height="400")
+#set($grid_footerCssClass="GridFooter")
+#set($grid_showSearchBox="false")
+#set($grid_pagerTextCssClass="PagerText")
+#set($grid_headerCssClass="GridHeader")
+
+#set($gridlevel_dataCellCssClass="DataCell")
+use tempalte 2

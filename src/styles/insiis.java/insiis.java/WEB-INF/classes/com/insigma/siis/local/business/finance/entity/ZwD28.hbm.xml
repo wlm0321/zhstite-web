@@ -1,0 +1,173 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.finance.entity.ZwD28" table="ZW_D28"> 
+        <id name="aaz308" type="java.lang.Long">
+            <column name="AAZ308" precision="16" scale="0" />
+                <generator class="assigned" />
+        </id>
+        <property name="projid" type="java.lang.String">
+            <column name="PROJID" length="21" >
+                <comment>缁熶竴鍔炰欢缂栫爜</comment>
+            </column>
+        </property>
+        <property name="aab301" type="java.lang.String">
+            <column name="AAB301" length="6" >
+                <comment>鍙備繚鍦扮粺绛瑰尯缂栫爜</comment>
+            </column>
+        </property>
+        <property name="bab010" type="java.lang.String">
+            <column name="BAB010" length="18" >
+                <comment>缁熶竴绀句細淇＄敤浠ｇ爜</comment>
+            </column>
+        </property>
+        <property name="bac133" type="java.lang.String">
+            <column name="BAC133" length="2" >
+                <comment>鍙備繚浜哄憳绫诲瀷</comment>
+            </column>
+        </property>
+        <property name="bac134" type="java.lang.String">
+            <column name="BAC134" length="2" >
+                <comment>涓氬姟绫诲瀷</comment>
+            </column>
+        </property>
+        <property name="bac161" type="java.lang.String">
+            <column name="BAC161" length="1" >
+                <comment>鏄惁涓浗鍥界睄</comment>
+            </column>
+        </property>
+        <property name="bae040" type="java.lang.String">
+            <column name="BAE040" length="50" >
+                <comment>缁忓姙浜?/comment>
+            </column>
+        </property>
+        <property name="bae041" type="java.lang.String">
+            <column name="BAE041" length="20" >
+                <comment>缁忓姙浜烘墜鏈哄彿鐮?/comment>
+            </column>
+        </property>
+        <property name="bae042" type="java.lang.String">
+            <column name="BAE042" length="20" >
+                <comment>缁忓姙浜鸿韩浠借瘉鍙?/comment>
+            </column>
+        </property>
+        <property name="aac002" type="java.lang.String">
+            <column name="AAC002" length="20" >
+                <comment>鍙備繚浜鸿瘉浠跺彿鐮?/comment>
+            </column>
+        </property>
+        <property name="aac003" type="java.lang.String">
+            <column name="AAC003" length="50" >
+                <comment>鍙備繚浜哄鍚?/comment>
+            </column>
+        </property>
+        <property name="aac058" type="java.lang.String">
+            <column name="AAC058" length="2" >
+                <comment>鍙備繚浜鸿瘉浠剁被鍨?/comment>
+            </column>
+        </property>
+        <property name="aae005" type="java.lang.String">
+            <column name="AAE005" length="20" >
+                <comment>鍙備繚浜烘墜鏈哄彿鐮?/comment>
+            </column>
+        </property>
+        <property name="aae006" type="java.lang.String">
+            <column name="AAE006" length="100" >
+                <comment>閫氳鍦板潃 鐏垫椿灏变笟浜哄憳鍙傜画淇濅俊鎭?/comment>
+            </column>
+        </property>
+        <property name="aac012" type="java.lang.String">
+            <column name="AAC012" length="3" >
+                <comment>浜哄憳韬唤 鐏垫椿灏变笟浜哄憳鍙傜画淇濅俊鎭?/comment>
+            </column>
+        </property>
+        <property name="ls_ds1" type="java.lang.String">
+            <column name="LS_DS1" length="1000" >
+                <comment>鍙備繚闄╃鍒楄〃 鐏垫椿灏变笟浜哄憳鍙傜画淇濅俊鎭?/comment>
+            </column>
+        </property>
+        <property name="bkc124" type="java.lang.Double">
+            <column name="BKC124" precision="16" scale="2" >
+                <comment>鐢虫姤宸ヨ祫锛堝熀鏁帮級 娲诲氨涓氫汉鍛樺弬缁繚淇℃伅</comment>
+            </column>
+        </property>
+        <property name="bac130" type="java.lang.String">
+            <column name="BAC130" length="3" >
+                <comment>鍋滀繚鏃堕棿  鐏垫椿灏变笟浜哄憳鍋滀繚淇℃伅</comment>
+            </column>
+        </property>
+        <property name="aae138" type="java.lang.String">
+            <column name="AAE138" length="20" >
+                <comment>姝讳骸鏃ユ湡 閫€淇濅俊鎭紙鑱屽伐鍜岀伒娲诲氨涓氾級</comment>
+            </column>
+        </property>
+        <property name="aae160" type="java.lang.String">
+            <column name="AAE160" length="2" >
+                <comment>閫€淇濈被鍨?閫€淇濅俊鎭紙鑱屽伐鍜岀伒娲诲氨涓氾級</comment>
+            </column>
+        </property>
+        <property name="aae006_1" type="java.lang.String">
+            <column name="AAE006_1" length="100" >
+                <comment>閫氳鍦板潃 鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="aac026" type="java.lang.String">
+            <column name="AAC026" length="50" >
+                <comment>鎵€鍦ㄩ儴闂?鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="aac012_1" type="java.lang.String">
+            <column name="AAC012_1" length="3" >
+                <comment>浜哄憳韬唤 鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="aac161" type="java.lang.String">
+            <column name="AAC161" length="3" >
+                <comment>鍥界睄 鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="ls_ds1_1" type="java.lang.String">
+            <column name="LS_DS1_1" length="1000" >
+                <comment>鍙備繚闄╃鍒楄〃 鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="bkc124_1" type="java.lang.Double">
+            <column name="BKC124_1" precision="16" scale="2" >
+                <comment>鐢虫姤宸ヨ祫锛堝熀鏁帮級 鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="bac132" type="java.lang.String">
+            <column name="BAC132" length="300" >
+                <comment>鏄惁琛ョ即 鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="bac121" type="java.lang.String">
+            <column name="BAC121" length="80" >
+                <comment>琛ョ即寮€濮嬪勾鏈?鏍煎紡锛歽yyy-MM 鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="bac122" type="java.lang.String">
+            <column name="BAC122" length="80" >
+                <comment>琛ョ即缁撴潫骞存湀 鏍煎紡锛歽yyy-MM 鑱屽伐鍙傜画淇濅俊鎭紙闈炰腑鍥藉浗绫嶏級</comment>
+            </column>
+        </property>
+        <property name="ls_ds2" type="java.lang.String">
+            <column name="LS_DS2" length="1000" >
+                <comment>鍙傜画淇濅汉鍛樺垪琛?鑱屽伐鍙傜画淇濅俊鎭紙涓浗鍥界睄锛夛紝鏀寔鎵归噺</comment>
+            </column>
+        </property>
+        <property name="ls_ds3" type="java.lang.String">
+            <column name="LS_DS3" length="1000" >
+                <comment>鍋滀繚浜哄憳鍒楄〃   鑱屽伐鍋滀繚淇℃伅锛屾敮鎸佹壒閲?</comment>
+            </column>
+        </property>
+        <property name="bke330" type="java.lang.String">
+            <column name="BKE330" length="2" >
+                <comment>涓浗鍐呭湴浜哄＋鍙傜画淇濈敵鎶ユ柟寮?   1锛氶浂鏄熺敵鎶?2锛氭壒閲忕敵鎶?/comment>
+            </column>
+        </property>
+    </class>
+</hibernate-mapping>
+
+

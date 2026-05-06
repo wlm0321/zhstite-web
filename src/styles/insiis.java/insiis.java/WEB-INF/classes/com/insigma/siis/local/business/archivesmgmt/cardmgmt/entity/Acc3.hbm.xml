@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class
+		name="com.insigma.siis.local.business.archivesmgmt.cardmgmt.entity.Acc3"
+		table="ACC3">
+	    <id column="EAC051" name="eac051" type="java.lang.String">
+			<generator class="assigned" />
+		</id>
+		<property column="AAC001" length="20" name="aac001"
+			not-null="true" type="java.lang.Long" />
+		<property column="EAC052" length="1" name="eac052"
+			type="java.lang.String" />
+	</class>
+</hibernate-mapping>
+
+

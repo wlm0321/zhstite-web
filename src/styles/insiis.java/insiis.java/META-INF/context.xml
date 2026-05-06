@@ -1,0 +1,46 @@
+﻿ <!-- 
+<Context>
+	<Resource 
+			name="jdbc/insiis" 
+			type="javax.sql.DataSource"
+			password="jxsitemp"
+			driverClassName="oracle.jdbc.driver.OracleDriver" 
+			maxIdle="2" 
+			maxWait="5000" 
+			validationQuery="select 1 from dual" 
+			username="jxsi" 
+			url="jdbc:oracle:thin:@10.80.77.104:1521:jxrsbzk1"
+			maxActive="10"/>
+</Context>
+-->
+  
+<Context>
+  <Resource 
+      name="jdbc/insiis" 
+      type="javax.sql.DataSource"
+      driverClassName="oracle.jdbc.driver.OracleDriver" 
+      maxIdle="2" 
+      maxWait="5000" 
+      validationQuery="select 1 from dual" 
+      username="jxsi"  
+      password="jxsitemp"
+      url="jdbc:oracle:thin:@10.82.10.11:1521/jxsbdb"
+      maxActive="10"/>
+</Context>
+  <!--  
+<Context>
+  <Resource 
+      name="jdbc/insiis" 
+      type="javax.sql.DataSource"
+      driverClassName="oracle.jdbc.driver.OracleDriver" 
+      maxIdle="2" 
+      maxWait="5000" 
+      validationQuery="select 1 from dual" 
+      username="jxsitest"  
+      password="jxsitest"
+      url="jdbc:oracle:thin:@10.82.2.191:1521:jxsi"
+      maxActive="10"/>
+</Context>
+-->
+
+

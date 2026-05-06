@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.finance.entity.TransferDetails" table="TRANSFER_DETAILS"> 
+        <id name="id" type="java.lang.Long">
+            <column name="ID" precision="16" scale="0" />
+                <generator class="assigned" />
+        </id>
+        <property name="orderNo" type="java.lang.String">
+            <column name="ORDERNO" length="20" >
+                <comment>浼佷笟鎸囦护搴忓彿</comment>
+            </column>
+        </property>
+        <property name="payAccount" type="java.lang.String">
+            <column name="PAYACCOUNT" length="22" >
+                <comment>浠樻璐﹀彿</comment>
+            </column>
+        </property>
+        <property name="payAccountName" type="java.lang.String">
+            <column name="PAYACCOUNTNAME" length="300" >
+                <comment>浠樻鎴峰悕</comment>
+            </column>
+        </property>
+        <property name="recAccount" type="java.lang.String">
+            <column name="RECACCOUNT" length="22" >
+                <comment>鏀舵璐﹀彿</comment>
+            </column>
+        </property>
+        <property name="recAccountName" type="java.lang.String">
+            <column name="RECACCOUNTNAME" length="300" >
+                <comment>鏀舵鎴峰悕</comment>
+            </column>
+        </property>
+        <property name="recAccountOpenBank" type="java.lang.String">
+            <column name="RECACCOUNTOPENBANK" length="300" >
+                <comment>鏀舵閾惰鍚嶇О</comment>
+            </column>
+        </property>
+        <property name="recBankType" type="java.lang.String">
+            <column name="RECBANKTYPE" length="1" >
+                <comment>鏀舵閾惰绫诲埆锛? 鏈锛? 浠栬锛?2璺ㄨ蹇眹</comment>
+            </column>
+        </property>
+        <property name="payAmount" type="java.lang.Double">
+            <column name="PAYAMOUNT" precision="16" scale="2" >
+                <comment>杞处閲戦</comment>
+            </column>
+        </property>
+        <property name="payUse" type="java.lang.String">
+            <column name="PAYUSE" length="40" >
+                <comment>浠樻鐢ㄩ€?/comment>
+            </column>
+        </property>
+        <property name="payRem" type="java.lang.String">
+            <column name="PAYREM" length="300" >
+                <comment>澶囨敞</comment>
+            </column>
+        </property>
+        <property name="unionBankNo" type="java.lang.String">
+            <column name="UNIONBANKNO" length="12" >
+                <comment>鏀舵鏂硅仈琛屽彿</comment>
+            </column>
+        </property>
+        <property name="tranMate" type="java.lang.String">
+            <column name="TRANMATE" length="1" >
+                <comment>杞处瀵硅薄锛?锛氫釜浜虹敤鎴凤紱1锛氫紒涓氱敤鎴?/comment>
+            </column>
+        </property>
+        <property name="stateOfPayment" type="java.lang.String">
+            <column name="STATEOFPAYMENT" length="1" >
+                <comment>杞处鐘舵€侊細0 杞处鎴愬姛锛? 寰呰浆璐︼紱2 澶勭悊涓?锛? 杞处澶辫触</comment>
+            </column>
+        </property>
+        <property name="transferTime" type="java.util.Date">
+            <column name="TRANSFERTIME" length="10" >
+                <comment>淇敼鏃堕棿</comment>
+            </column>
+        </property>
+        <property name="batchNo" type="java.lang.String">
+            <column name="BATCHNO" length="15" >
+                <comment>鎵规鍙?/comment>
+            </column>
+        </property>
+        <property name="ead001" type="java.lang.Long">
+            <column name="EAD001" precision="16" scale="0" >
+                <comment>璐㈠姟搴斿緛搴斾粯ID</comment>
+            </column>
+        </property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="GENERATEDTIME" length="10" >
+                <comment>鐢熸垚鏃堕棿</comment>
+            </column>
+        </property>
+    </class>
+</hibernate-mapping>
+
+

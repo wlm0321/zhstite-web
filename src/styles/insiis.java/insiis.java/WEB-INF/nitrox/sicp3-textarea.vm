@@ -1,0 +1,30 @@
+	<td>
+	#if($tag.attr("required")=="true")
+	<font color="#FF0000">*</font>
+	#end
+	
+	$tag.attr("label")
+	#if($tag.attr("maxlength")!="")
+	 <br>(还可以录入<span id="">10</span>个字符)
+	#end
+	</td>
+	<td 
+	#if($tag.attr("colspan")!="")
+	 colspan='$tag.attr("colspan")'
+	#end
+	>
+	<textarea name='$tag.attr("property")'
+	
+	#if($tag.attr("maxlength")!="")
+	 maxlength='$tag.attr("maxlength")'
+	#end
+	
+	#if($tag.attr("value")!="")
+	 value='$tag.attr("value")'
+	#end
+	
+	#if($tag.attr("required")=="true")
+	 required='$tag.attr("required")'
+	#end
+	/></td>
+	

@@ -1,0 +1,71 @@
+﻿<%@ page language="java" contentType="text/html; charset=GBK"
+    pageEncoding="GBK"%>
+<%@ taglib uri="/WEB-INF/odin.tld" prefix="odin"%>
+<%@ taglib prefix="tags" tagdir="/WEB-INF/tags" %>
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=GBK">
+<title>人员操作日志查询</title>
+<odin:head/>
+<script type="text/javascript" src="OperationLogQuery.js"></script>
+<script type="text/javascript" src="takeHK25Stub.js"></script>
+
+<odin:MDParam></odin:MDParam>
+</head>
+<body>
+<odin:base>
+
+<table>
+	<tr>
+		<td height="26" >&nbsp;</td>
+	</tr>
+</table>
+
+<tags:CivilInfo  onPersonSelected="doSelect" onPersonCleared="doReset"/>
+<odin:floatDiv property="floatToolDiv"></odin:floatDiv>
+<odin:toolBar property="btnToolBar" applyTo="floatToolDiv">
+	<odin:textForToolBar text="业务输入区"/>
+	<odin:fill/>
+	<odin:buttonForToolBar  text=""  isLast="true"/>
+</odin:toolBar>
+<odin:hidden property="aac001" value="0"/>
+<odin:hidden property="hkc001"/>
+<odin:hidden property="aac003"/>
+<odin:hidden property="aae135"/>
+<odin:editgrid property="grid2"  width="786" height="556" autoFill="true" sm="row"  rowDbClick="getChangeInfo" >
+<odin:gridJsonDataModel>
+	  <odin:gridDataCol name="aac001"/>
+	  <odin:gridDataCol name="hkc001"/>
+	  <odin:gridDataCol name="aac003"/>
+	  <odin:gridDataCol name="aae135"/>
+	  <odin:gridDataCol name="opseno"/>
+	  <odin:gridDataCol name="functionid"/>
+	  <odin:gridDataCol name="title"/> 
+	  <odin:gridDataCol name="aae011"/>
+	  <odin:gridDataCol name="aae217"/>
+	  <odin:gridDataCol name="aae012" isLast="true"/> 
+</odin:gridJsonDataModel>
+<odin:gridColumnModel>
+  	  <odin:gridRowNumColumn />
+  	  <odin:gridColumn  header="人员ID" width="80" hidden="true" edited="false" dataIndex="aac001" />
+  	  <odin:gridColumn  header="业务ID" width="80" hidden="true" edited="false" dataIndex="hkc001" />
+  	  <odin:gridColumn  header="姓名" width="50" edited="false" dataIndex="aac003" />
+  	  <odin:gridColumn  header="身份证" width="100" edited="false" dataIndex="aae135" />
+  	  <odin:gridColumn  header="opseno" hidden="true" width="70" edited="false"  dataIndex="opseno" />
+	  <odin:gridColumn  header="functionid" hidden="true" width="70"  dataIndex="functionid" edited="false"  />
+	  <odin:gridColumn  header="业务名称"   width="100"  dataIndex="title" edited="false"/>
+	  <odin:gridColumn  header="aae011" hidden="true" width="110" dataIndex="aae011" edited="false"  edited="false"/>
+	  <odin:gridColumn  header="经办人"   width="50" dataIndex="aae012" edited="false"  edited="false"/>
+	  <odin:gridColumn  header="经办时间"  width="60"  dataIndex="aae217"  edited="false" isLast="true"/>
+</odin:gridColumnModel>
+<odin:gridJsonData>
+	{
+        data:[]
+    }
+</odin:gridJsonData>		
+</odin:editgrid>
+</odin:base>
+</body>
+</html>
+

@@ -1,0 +1,10 @@
+﻿//ODA Generated JavaScript Stub for FundBackVS.java.getInsState
+//Insert following javascript code to invoke this method:
+//<script type="text/javascript" src="getInsStateStub.js"></script>
+function getInsState(aac001,succfun,failfun){
+  var ODA_TRANSMIT_OBJECT = {};
+  ODA_TRANSMIT_OBJECT.aac001 = aac001;
+  odin.Ajax.request(contextPath+'/com/insigma/siis/local/module/fundcollection/fundback/GetInsStateAction.do?method=getInsState',
+	  			{_ODA_TRANSMIT_OBJECT:odin.encode(ODA_TRANSMIT_OBJECT)},succfun,failfun);
+}
+

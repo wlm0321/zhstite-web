@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class name="com.insigma.siis.local.business.codingstandard.entity.Gb22"
+		table="GB22">
+		<id name="gan001" type="java.lang.String">
+			<column name="GAN001" length="300" />
+			<generator class="assigned" />
+		</id>
+		<property name="gan002" type="java.lang.String">
+			<column name="GAN002" length="300">
+				<comment>娴欐睙鐪佽嵂姊伴噰璐钩鍙扮殑浜у搧浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan003" type="java.lang.String">
+			<column name="GAN003" length="300">
+				<comment>娴欐睙鐪佽嵂姊伴噰璐钩鍙扮殑鍒嗙被</comment>
+			</column>
+		</property>
+		<property name="gan004" type="java.lang.String">
+			<column name="GAN004" length="300">
+				<comment>娴欐睙鐪佽嵂姊伴噰璐钩鍙扮殑浜岀骇鐩綍</comment>
+			</column>
+		</property>
+		<property name="gan005" type="java.lang.String">
+			<column name="GAN005" length="300">
+				<comment>娴欐睙鐪佽嵂姊伴噰璐钩鍙扮殑浜у搧鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan006" type="java.lang.String">
+			<column name="GAN006" length="300">
+				<comment>娴欐睙鐪佽嵂姊伴噰璐钩鍙扮殑鎶曟爣浼佷笟</comment>
+			</column>
+		</property>
+		<property name="gan007" type="java.lang.String">
+			<column name="GAN007" length="300">
+				<comment>缁熶竴绀句細淇＄敤浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan008" type="java.lang.String">
+			<column name="GAN008" length="300">
+				<comment>浼佷笟鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan009" type="java.lang.String">
+			<column name="GAN009" length="300">
+				<comment>鍥藉鍖讳繚鑰楁潗鍒嗙被缂栫爜</comment>
+			</column>
+		</property>
+		<property name="gan010" type="java.lang.String">
+			<column name="GAN010" length="300">
+				<comment>鍥藉骞冲彴娴佹按鍙?/comment>
+			</column>
+		</property>
+		<property name="gan011" type="java.lang.String">
+			<column name="GAN011" length="300">
+				<comment>鍥藉骞冲彴UDI-DI</comment>
+			</column>
+		</property>
+		<property name="gan012" type="java.lang.String">
+			<column name="GAN012" length="300">
+				<comment>鍥藉骞冲彴鐨勮鏍煎瀷鍙稩D</comment>
+			</column>
+		</property>
+		<property name="gan013" type="java.lang.String">
+			<column name="GAN013" length="500">
+				<comment>鍥藉骞冲彴鐨勮鏍?/comment>
+			</column>
+		</property>
+		<property name="gan014" type="java.lang.String">
+			<column name="GAN014" length="300">
+				<comment>鍥藉骞冲彴鐨勫瀷鍙?/comment>
+			</column>
+		</property>
+		<property name="gan015" type="java.lang.String">
+			<column name="GAN015" length="300">
+				<comment>鍥藉鍖讳繚鍖荤敤鑰楁潗鍒嗙被鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan016" type="java.lang.String">
+			<column name="GAN016" length="300">
+				<comment>娉ㄥ唽澶囨鍙?/comment>
+			</column>
+		</property>
+		<property name="gan017" type="java.lang.String">
+			<column name="GAN017" length="300">
+				<comment>鍥藉骞冲彴鐨勫崟浠朵骇鍝佸悕绉?/comment>
+			</column>
+		</property>
+		<property name="gan018" type="java.lang.String">
+			<column name="GAN018" length="300">
+				<comment>鏄惁鍙崟鐙敹璐?/comment>
+			</column>
+		</property>
+		<property name="gan019" type="java.lang.String">
+			<column name="GAN019" length="300">
+				<comment>鏄惁鍙尰淇濇姤閿€</comment>
+			</column>
+		</property>
+		<property name="gan020" type="java.lang.String">
+			<column name="GAN020" length="300">
+				<comment>鏀惰垂鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan021" type="java.lang.String">
+			<column name="GAN021" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan022" type="java.lang.String">
+			<column name="GAN022" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan023" type="java.lang.String">
+			<column name="GAN023" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan024" type="java.lang.String">
+			<column name="GAN024" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan025" type="java.lang.String">
+			<column name="GAN025" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan026" type="java.lang.String">
+			<column name="GAN026" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan027" type="java.lang.String">
+			<column name="GAN027" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan028" type="java.lang.String">
+			<column name="GAN028" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan029" type="java.lang.String">
+			<column name="GAN029" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan030" type="java.lang.String">
+			<column name="GAN030" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan031" type="java.lang.String">
+			<column name="GAN031" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan032" type="java.lang.String">
+			<column name="GAN032" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan033" type="java.lang.String">
+			<column name="GAN033" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan034" type="java.lang.String">
+			<column name="GAN034" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan035" type="java.lang.String">
+			<column name="GAN035" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan036" type="java.lang.String">
+			<column name="GAN036" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan037" type="java.lang.String">
+			<column name="GAN037" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan038" type="java.lang.String">
+			<column name="GAN038" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan039" type="java.lang.String">
+			<column name="GAN039" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan040" type="java.lang.String">
+			<column name="GAN040" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan041" type="java.lang.String">
+			<column name="GAN041" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan042" type="java.lang.String">
+			<column name="GAN042" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan043" type="java.lang.String">
+			<column name="GAN043" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan044" type="java.lang.String">
+			<column name="GAN044" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan045" type="java.lang.String">
+			<column name="GAN045" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan046" type="java.lang.String">
+			<column name="GAN046" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan047" type="java.lang.String">
+			<column name="GAN047" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan048" type="java.lang.String">
+			<column name="GAN048" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan049" type="java.lang.String">
+			<column name="GAN049" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan050" type="java.lang.String">
+			<column name="GAN050" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan051" type="java.lang.String">
+			<column name="GAN051" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan052" type="java.lang.String">
+			<column name="GAN052" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan053" type="java.lang.String">
+			<column name="GAN053" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan054" type="java.lang.String">
+			<column name="GAN054" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan055" type="java.lang.String">
+			<column name="GAN055" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan056" type="java.lang.String">
+			<column name="GAN056" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan057" type="java.lang.String">
+			<column name="GAN057" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan058" type="java.lang.String">
+			<column name="GAN058" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan059" type="java.lang.String">
+			<column name="GAN059" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan060" type="java.lang.String">
+			<column name="GAN060" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan061" type="java.lang.String">
+			<column name="GAN061" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan062" type="java.lang.String">
+			<column name="GAN062" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan063" type="java.lang.String">
+			<column name="GAN063" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan064" type="java.lang.String">
+			<column name="GAN064" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan065" type="java.lang.String">
+			<column name="GAN065" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan066" type="java.lang.String">
+			<column name="GAN066" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan067" type="java.lang.String">
+			<column name="GAN067" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan068" type="java.lang.String">
+			<column name="GAN068" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gan069" type="java.lang.String">
+			<column name="GAN069" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gan070" type="java.lang.String">
+			<column name="GAN070" length="300">
+				<comment>鐜版敹璐归」鐩紪鐮?/comment>
+			</column>
+		</property>
+		<property name="gan071" type="java.lang.String">
+			<column name="GAN071" length="300">
+				<comment>鐜版禉姹熺渷鍖讳繚鏉愭枡缁撶畻浠ｇ爜</comment>
+			</column>
+		</property>
+	</class>
+</hibernate-mapping>
+

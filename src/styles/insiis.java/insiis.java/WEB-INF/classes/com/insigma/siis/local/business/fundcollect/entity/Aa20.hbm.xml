@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+<class name="com.insigma.siis.local.business.fundcollect.entity.Aa20"  table="AA20">
+<id name="aaz308" type="java.lang.Long">
+    <column name="AAZ308" precision="16" scale="0" />
+    <generator class="assigned" />
+</id>
+<property column="AAB019" length="3" name="aab019" not-null="true" type="java.lang.String"/>
+<property column="AAE140" length="3" name="aae140" not-null="true" type="java.lang.String"/>
+<property column="EAZ001" length="3" name="eaz001" not-null="true" type="java.lang.String"/>
+<property column="AAE013" length="100" name="aae013" type="java.lang.String"/>
+<property column="EAZ002" length="3" name="eaz002" type="java.lang.String"/>
+</class>
+</hibernate-mapping>
+
+

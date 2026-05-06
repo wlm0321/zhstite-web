@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class
+		name="com.insigma.siis.local.business.codingstandard.entity.Gb23"
+		table="GB23">
+		<id name="gao000" type="java.lang.Long">
+			<column name="GAO000" precision="20" scale="0" />
+			<generator class="assigned" />
+		</id>
+		<property name="gao001" type="java.lang.String">
+			<column name="GAO001" length="100">
+				<comment>鍥藉鍖荤枟鏈嶅姟椤圭洰浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gao002" type="java.lang.String">
+			<column name="GAO002" length="300">
+				<comment>鍥藉鍖荤枟鏈嶅姟椤圭洰鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gao003" type="java.lang.String">
+			<column name="GAO003" length="300">
+				<comment>鍦版柟鍖荤枟鏈嶅姟椤圭洰浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gao004" type="java.lang.String">
+			<column name="GAO004" length="300">
+				<comment>鍦版柟鍖荤枟鏈嶅姟椤圭洰鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gao005" type="java.lang.String">
+			<column name="GAO005" length="300">
+				<comment>鍦版柟鍖荤枟鏈嶅姟椤圭洰鍖讳繚浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gao006" type="java.lang.String">
+			<column name="GAO006" length="1000">
+				<comment>鍦版柟鍖荤枟鏈嶅姟椤圭洰鍖讳繚鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gao007" type="java.lang.String">
+			<column name="GAO007" length="1000">
+				<comment>鍦版柟鍖荤枟鏈嶅姟椤圭洰鍖讳繚鍒嗙被</comment>
+			</column>
+		</property>
+		<property name="gao008" type="java.lang.String">
+			<column name="GAO008" length="1000">
+				<comment>椤圭洰鍐呮兜</comment>
+			</column>
+		</property>
+		<property name="gao009" type="java.lang.String">
+			<column name="GAO009" length="500">
+				<comment>闄ゅ鍐呭</comment>
+			</column>
+		</property>
+		<property name="gao010" type="java.lang.String">
+			<column name="GAO010" length="100">
+				<comment>璁′环鍗曚綅</comment>
+			</column>
+		</property>
+		<property name="gao011" type="java.lang.String">
+			<column name="GAO011" length="500">
+				<comment>椤圭洰璇存槑</comment>
+			</column>
+		</property>
+		<property name="gao012" type="java.lang.String">
+			<column name="GAO012" length="300">
+				<comment>澶囨敞</comment>
+			</column>
+		</property>
+	</class>
+</hibernate-mapping>
+

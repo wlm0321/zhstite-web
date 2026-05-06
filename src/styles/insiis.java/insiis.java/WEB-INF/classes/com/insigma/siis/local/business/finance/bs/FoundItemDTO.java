@@ -1,0 +1,93 @@
+﻿/*    */ package WEB.com.insigma.siis.local.business.finance.bs;
+/*    */ 
+/*    */ import java.io.Serializable;
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ public class FoundItemDTO
+/*    */   implements Serializable
+/*    */ {
+/*    */   private int flag;
+/*    */   private String aaa007;
+/*    */   private String aaa157;
+/*    */   private String aad006;
+/*    */   
+/*    */   public String getAaa007() {
+/* 36 */     return this.aaa007;
+/*    */   }
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */   
+/*    */   public String getAaa157() {
+/* 43 */     return this.aaa157;
+/*    */   }
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */   
+/*    */   public String getAad006() {
+/* 50 */     return this.aad006;
+/*    */   }
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */   
+/*    */   public void setAaa007(String newVal) {
+/* 59 */     this.aaa007 = newVal;
+/*    */   }
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */   
+/*    */   public void setAaa157(String newVal) {
+/* 68 */     this.aaa157 = newVal;
+/*    */   }
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */   
+/*    */   public void setAad006(String newVal) {
+/* 77 */     this.aad006 = newVal;
+/*    */   }
+/*    */   
+/*    */   public int getFlag() {
+/* 81 */     return this.flag;
+/*    */   }
+/*    */   
+/*    */   public void setFlag(int flag) {
+/* 85 */     this.flag = flag;
+/*    */   }
+/*    */ }
+
+
+/* Location:              E:\鏂囦欢\鍏徃\浜虹ぞ\鍢夊叴浜虹ぞ\鍢夊叴浜虹ぞ鑰佺郴缁熼」鐩叏鍛ㄦ湡鏂囨。-鍢夊叴甯備紒涓氳亴宸ュ吇鑰佷繚闄╀俊鎭郴缁熷師鐢熸暟鎹埄鐢ㄤ笌褰掓。绠＄悊绯荤粺椤圭洰\鏂囦欢\insiis.zip!\WEB-INF\classes\com\insigma\siis\local\business\finance\bs\FoundItemDTO.class
+ * Java compiler version: 5 (49.0)
+ * JD-Core Version:       1.1.3
+ */

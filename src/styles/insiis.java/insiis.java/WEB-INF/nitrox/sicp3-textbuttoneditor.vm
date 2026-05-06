@@ -1,0 +1,27 @@
+    <td>
+	#if($tag.attr("required")=="true")
+	<font color="#FF0000">*</font>
+	#end
+	
+	$tag.attr("label")
+	</td>
+	<td 
+		#if($tag.attr("colspan")!="")
+		 colspan='$tag.attr("colspan")'
+		#end
+	>
+    #if(${tag.attr("disable")}=="true")
+		<input type = 'hidden' name='${tag.attr("property")}' value='${tag.attr("value")}'/><label></label>
+    #else
+	    <table><tr><td nowrap>
+	    <input type = 'text' name='${tag.attr("property")}' value='${tag.attr("value")}' class="text"> 
+	    <button class='colorButtonText' >
+		    #if(${tag.attr("buttonText")}!="")
+		    ${tag.attr("buttonText")}
+		    #else
+		    ...
+		    #end
+	    </button></td>
+	    </tr></table>
+    #end
+	</td>

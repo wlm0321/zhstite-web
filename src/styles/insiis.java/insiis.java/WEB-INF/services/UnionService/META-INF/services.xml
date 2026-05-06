@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<service name="JXService" targetNamespace="http://www.epsoft.com.cn">  
+	
+	<description>鍢夊叴缁熶竴Webservice涓氬姟鏈嶅姟绔厤缃?</description>   
+	<schema schemaNamespace="http://www.epsoft.com.cn"/>  
+	<messageReceivers>  
+		<messageReceiver mep="http://www.w3.org/2004/08/wsdl/in-out" 
+						 class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+		<messageReceiver mep="http://www.w3.org/2004/08/wsdl/in-only" 
+						 class="org.apache.axis2.rpc.receivers.RPCInOnlyMessageReceiver" />  
+	</messageReceivers> 
+	<parameter name="ServiceClass">  
+        com.epsoft.jxwsmis.webservice.server.Service
+	</parameter>   
+	<!-- 缁熶竴缂磋垂锛氭柟娉?-->
+	<operation name="Get_AppPay_Infos">  
+		<messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+	</operation>  
+	<operation name="Get_AppPay_Info">  
+		<messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+	</operation>  
+	<operation name="GetPay_Info">  
+		<messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+	</operation>  
+	<operation name="GetReFund_Info">  
+		<messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+	</operation>  
+	<!--<operation name="sendWithHolddingNotice">  
+		<messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+	</operation>  -->
+	
+	
+	<!-- 鐪佺粺涓€淇℃伅鏌ヨ锛?-->
+	<operation name="Get_Basic_Info">  
+		<messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+	</operation>  
+	<operation name="GetSearchPay_Info">  
+		<messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+	</operation>  
+	<operation name="SetReFund_Info">  
+		<messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />  
+	</operation>  
+	
+</service>  
+

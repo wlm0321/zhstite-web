@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="GB2312"?>
+
+<tag-edit>
+  <dialog-info kind="insert-modify">
+       <field-group>
+      <field name="property">
+        <display-name>property</display-name>
+      </field>
+      <field name="label">
+        <display-name>label</display-name>
+      </field>
+       <field name="maxlength">
+        <display-name>maxlength</display-name>
+      </field>    
+       <field name="required">
+        <display-name>required</display-name>
+      </field>      
+       <field name="disable">
+        <display-name>disable</display-name>
+      </field>      
+       <field name="onRbuttonclick">
+        <display-name>onRbuttonclick</display-name>
+      </field>        
+       <field name="buttonText">
+        <display-name>buttonText</display-name>
+      </field>         
+       <field name="buttonwidthpercent">
+        <display-name>buttonwidthpercent</display-name>
+      </field>     
+     </field-group>
+  </dialog-info>
+</tag-edit>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="GB2312"?>
+<tag-edit>
+  <dialog-info kind="insert-modify">
+       <field-group>
+       <label>gridcolumn properties</label>
+		<field name="dataField">
+			<display-name>dataField (主键)</display-name>
+		</field>
+		<field name="headingText">
+			<display-name>headingText (头部显示信息文本)</display-name>
+		</field>
+		<field name="visible">
+			<display-name>visible (是否可见)</display-name>
+		</field>
+		<field name="allowEditing">
+			<display-name>allowEditing (是否可编辑)</display-name>
+		</field>
+		<field name="dataCellClientTemplateId">
+			<display-name>dataCellClientTemplateId (单元格所引用的客户端模版标示)</display-name>
+		</field>
+		</field-group>
+  </dialog-info>
+</tag-edit>

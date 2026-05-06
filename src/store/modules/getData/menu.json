@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "path": "/information",
+      "name": "information",
+      "router": "/information/index",
+      "component": "/information/index",
+      "meta": {
+        "icon": "",
+        "title": "",
+        "isLink": "",
+        "isHide": false,
+        "isFull": false,
+        "iconName":"",
+        "isAffix": false,
+        "isKeepAlive": true,
+        "isMenu": false,
+        "currentRouteFile": "groupHome"
+      }
+    },
+    {
+      "path": "/message",
+      "name": "message",
+      "component": "/message/index",
+      "router": "/message/index",
+      "meta": {
+        "icon": "",
+        "title": "",
+        "isLink": "",
+        "isHide": false,
+        "iconName": "",
+        "isFull": false,
+        "isAffix": false,
+        "isKeepAlive": true,
+        "isMenu": false,
+        "currentRouteFile": "groupHome"
+      }
+    }
+  ]
+}

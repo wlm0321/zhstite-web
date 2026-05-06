@@ -1,0 +1,10 @@
+﻿//ODA Generated JavaScript Stub for BenefitMonthlyVS.java.save1
+//Insert following javascript code to invoke this method:
+//<script type="text/javascript" src="save1Stub.js"></script>
+function save1(msg,succfun,failfun,asynchronous,isMask){
+  var ODA_TRANSMIT_OBJECT = {};
+  ODA_TRANSMIT_OBJECT.msg = msg;
+  odin.Ajax.request(contextPath+'/com/insigma/siis/local/module/maternitymgmt/benefitquerymonthly/Save1Action.do?method=save1',
+	  			{_ODA_TRANSMIT_OBJECT:odin.encode(ODA_TRANSMIT_OBJECT)},succfun,failfun,asynchronous,isMask);
+}
+

@@ -1,0 +1,17 @@
+﻿//ODA Generated JavaScript Stub for FillmedYearApplyVS.java.save
+//Insert following javascript code to invoke this method:
+//<script type="text/javascript" src="saveStub.js"></script>
+function save(aaa121,aae041,aae042,aae180,aaz157,aae140,aab033,eac003,succfun,failfun){
+  var ODA_TRANSMIT_OBJECT = {};
+  ODA_TRANSMIT_OBJECT.aaa121 = aaa121;
+  ODA_TRANSMIT_OBJECT.aae041 = aae041;
+  ODA_TRANSMIT_OBJECT.aae042 = aae042;
+  ODA_TRANSMIT_OBJECT.aae180 = aae180;
+  ODA_TRANSMIT_OBJECT.aaz157 = aaz157;
+  ODA_TRANSMIT_OBJECT.aae140 = aae140;
+  ODA_TRANSMIT_OBJECT.aab033 = aab033;
+  ODA_TRANSMIT_OBJECT.eac003 = eac003;
+  odin.Ajax.request(contextPath+'/com/insigma/siis/local/module/fundcollection/FillMedYear/SaveAction.do?method=save',
+	  			{_ODA_TRANSMIT_OBJECT:odin.encode(ODA_TRANSMIT_OBJECT)},succfun,failfun);
+}
+

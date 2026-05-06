@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="GB2312"?>
+<tag-edit>
+  <dialog-info kind="insert-modify">
+       <field-group>
+       <label>gridlevel properties</label>
+		<field name="tagTemplateId">
+			<display-name>GridLevel所用模版id</display-name>
+			<initial-value>gridlevel</initial-value>
+		</field>
+		<field name="dataKeyField">
+			<display-name>dataKeyField (主键)</display-name>
+		</field>
+		<field name="dataMember">
+			<display-name>dataMember (数据源信息标示)</display-name>
+			<initial-value>querydata</initial-value>
+		</field>
+
+     </field-group>
+  </dialog-info>
+</tag-edit>

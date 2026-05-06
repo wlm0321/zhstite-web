@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+<class name="com.insigma.siis.local.business.archivesmgmt.cardmgmt.entity.Ac88" table="AC88">
+<id column="AAZ308" name="aaz308" type="java.lang.Long">
+<generator class="assigned"/>
+</id>
+<property column="AAA121" length="6" name="aaa121" not-null="true" type="java.lang.String"/>
+<property column="EAZ121" length="3" name="eaz121" type="java.lang.String"/>
+<property column="EAZ042" length="6" name="eaz042" not-null="true" type="java.lang.Long"/>
+<property column="AAE011" length="11" name="aae011" not-null="true" type="java.lang.String"/>
+<property column="AAE036" length="7" name="aae036" not-null="true" type="java.sql.Date"/>
+<property column="AAE013" length="500" name="aae013" type="java.lang.String"/>
+
+</class>
+</hibernate-mapping>
+
+

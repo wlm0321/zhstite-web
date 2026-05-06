@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="GB2312"?>
+
+<tag-edit>
+  <dialog-info kind="insert-modify">
+       <field-group>
+      <field name="enterToTab">
+        <display-name>enterToTab</display-name>
+      </field>
+      <field name="isDialog">
+        <display-name>isDialog</display-name>
+      </field>
+       <field name="css">
+        <display-name>css</display-name>
+      </field>    
+       <field name="otherJS">
+        <display-name>otherJS</display-name>
+      </field>     
+       <field name="pageTitle">
+        <display-name>pageTitle</display-name>
+      </field>       
+     </field-group>
+  </dialog-info>
+</tag-edit>

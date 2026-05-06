@@ -1,0 +1,19 @@
+function setgrid1(){
+	var sql=" ac01.aac001,ac01.eac001,ac01.aae135,d.operatorname,a.aae036,b.seno,";
+	sql=sql+" substr(substr(a.DIGEST,instr(a.DIGEST,'支付总额:','1','1')+5,20),0,instr(substr(a.DIGEST,instr(a.DIGEST,'支付总额:','1','1')+5,15),',',1,1)-1)zfje ";
+	sql=sql+" from sbds_userlog a, operationaudit b,ac01 ac01,sysuser d where a.opseno = b.opseno and a.functionid = '728316043193bbc86ebb9caf58b791df' ";
+	sql=sql+" and b.auflag = '0' and a.aae011=d.username and a.aac001=ac01.aac001";
+	if(document.all.kssj.value){
+	  sql=sql+" and to_char(a.aae036,'yyyymmdd')>=document.all.kssj.value";
+	}
+	if(document.all.jssj.value){
+	  sql=sql+" and to_char(a.aae036,'yyyymmdd')>=document.all.jssj.value"
+	}
+	if(document.all.eab009.value){                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+	  sql=sql+" and exists (select 1 from ac20 ac20,ab01 ab01 where ac20.aae140='14' and ac20.aaz001=ab01.aaz001 and ab01.eab009='"+document.all.eab009.value+"' and ac20.aac001=ac01.aac001)";
+	}
+	if(document.all.aaz001.value){                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+	  sql=sql+" and exists (select 1 from ac20 ac20,ab01 ab01 where ac20.aae140='14' and ac20.aaz001=ab01.aaz001 and ab01.aaz001='"+document.all.aaz001.value+"' and ac20.aac001=ac01.aac001)";
+	}
+	odin.loadPageGridWithQueryParams("grid1",{querySQL:sql,sqlType:"SQL"});
+}

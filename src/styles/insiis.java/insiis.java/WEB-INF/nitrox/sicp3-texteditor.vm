@@ -1,0 +1,14 @@
+	<textarea name='$tag.attr("property")'
+	
+	#if($tag.attr("maxlength")!="")
+	 maxlength='$tag.attr("maxlength")'
+	#end
+	
+	#if($tag.attr("value")!="")
+	 value='$tag.attr("value")'
+	#end
+	
+	#if($tag.attr("required")=="true")
+	 required='$tag.attr("required")'
+	#end
+	/>

@@ -1,0 +1,1091 @@
+﻿<!DOCTYPE hibernate-configuration PUBLIC
+	"-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+	"http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+	<session-factory>
+	    
+		<!-- 
+		<property name="connection.driver_class">
+			oracle.jdbc.driver.OracleDriver
+		</property>
+		<property name="connection.url">jdbc:oracle:thin:@192.168.70.20:1521:epsoft</property>
+		<property name="connection.username">ywsiis</property>
+		<property name="connection.password">ywsiis</property>
+		<property name="dialect">
+			org.hibernate.dialect.OracleDialect
+		</property>
+		--> 
+		
+		<property name="connection.datasource">java:comp/env/jdbc/insiis</property>
+		<property name="hibernate.query.factory_class">org.hibernate.hql.classic.ClassicQueryTranslatorFactory</property>
+		<property name="dialect">org.hibernate.dialect.OracleDialect</property>
+		<property name="show_sql">false</property>		
+		<property name="jdbc.batch_size">200</property>
+		
+		<!-- 
+		<property name="use_outer_join">true</property>
+		<property name="connection.pool_size">5</property>		 
+		<property name="statement_cache.size">0</property>
+		<property name="jdbc.use_scrollable_resultset">true</property>
+		<property name="cglib.user_reflection_optimizer">false</property>				
+		<property name="hibernate.connection.release_mode">auto</property>-->
+		
+		<mapping resource="com/insigma/odin/framework/comm/entity/VAa10.hbm.xml" />
+		<!-- <mapping resource="com/insigma/odin/framework/sys/entity/Sysfunction.hbm.xml" /> -->
+		<mapping resource="com/insigma/odin/framework/sys/entity/SbdsUserlog.hbm.xml" />
+		<mapping resource="com/insigma/odin/framework/sys/entity/Printlog.hbm.xml" />
+		<mapping resource="com/insigma/odin/framework/sys/entity/Repreport.hbm.xml" />
+		<mapping resource="com/insigma/odin/framework/sys/entity/Operationaudit.hbm.xml" />
+		 
+		<mapping resource="com/insigma/odin/framework/sysmanager/comm/entity/Sysuser.hbm.xml" />
+		<mapping resource="com/insigma/odin/framework/sysmanager/comm/entity/Sysrole.hbm.xml" />
+		<mapping resource="com/insigma/odin/framework/sysmanager/comm/entity/Sysfunction.hbm.xml" />
+		<mapping resource="com/insigma/odin/framework/sysmanager/comm/entity/Sysact.hbm.xml" />
+		<mapping resource="com/insigma/odin/framework/sysmanager/comm/entity/Sysacl.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/Mergeperson.hbm.xml" />
+		
+		<mapping resource="com/insigma/odin/framework/sysmanager/comm/entity/Sysopright.hbm.xml" />
+		<mapping resource="com/insigma/odin/framework/sysmanager/comm/entity/Sysoprightacl.hbm.xml" />
+		
+		
+		 
+		<mapping resource="com/lbs/cp/sysmanager/entity/SYSUSER_CR.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/SYSACL.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/SYSACT.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/SYSFUNCTION.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/SYSROLE.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/SYSGROUP.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/ROLEGROUP.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/SYSTEMLOG.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/SysMyMessage.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/SysMyMessageReceiver.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/Filerepository.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/Code.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/District.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/LOGONHISTORY.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/USERGROUP.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/Sysdatapopedom.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/Sysdppdommap.hbm.xml" />
+        <mapping resource="com/lbs/cp/sysmanager/entity/Sysudp.hbm.xml" />
+		<mapping resource="com/lbs/cp/sysmanager/entity/BizLog.hbm.xml" />
+        <!-- 
+        <mapping resource="com/lbs/cp/sysmanager/dbrol/entity/SbdsUscrlog.hbm.xml" />
+        <mapping resource="com/lbs/cp/sysmanager/dbrol/entity/SbdsUserlog.hbm.xml" />
+        <mapping resource="com/lbs/cp/sysmanager/dbrol/entity/SbdsSyslog.hbm.xml" />
+        <mapping resource="com/lbs/cp/sysmanager/dbrol/entity/SbdsSyslogdt.hbm.xml" />
+         -->
+        <mapping resource="com/lbs/cp/sysmanager/bizdigest/entity/BizDigestdata.hbm.xml" />
+        <mapping resource="com/lbs/cp/sysmanager/bizdigest/entity/BizDigestinfo.hbm.xml" />
+        
+        
+         
+        <mapping resource="com/insigma/siis/local/business/common/entity/Ae02.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Aa50.hbm.xml" />
+         
+        <mapping resource="com/insigma/siis/local/business/common/entity/Ea04.hbm.xml" />
+         
+        <mapping resource="com/insigma/siis/local/business/common/entity/Acac.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/common/entity/Ac01.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Ab01.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Ae10.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Ygsj.hbm.xml" />
+        
+		 
+        <mapping resource="com/insigma/siis/local/business/common/entity/Aa01.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Aa02.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Aa03.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Aa09.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Aa10.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Aa1a.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Db01.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/CommonAudit.hbm.xml" />
+          <mapping resource="com/insigma/siis/local/business/common/entity/Kk.hbm.xml" />
+            <mapping resource="com/insigma/siis/local/business/common/entity/Dslw.hbm.xml" />
+         
+ 		<mapping resource="com/insigma/odin/framework/sysmanager/comm/entity/SysUserArea.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Aa17.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Aa18.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Abc1.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Abc2.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac60.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac60_lsjl.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac61.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac61_lsjl.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac72.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac73.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac78.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac79.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac82.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac83.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Acd1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Acd2.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Acd3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Acd4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Acd5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Acd6.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Acd7.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ic30.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Acd8.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ace1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ace2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ace3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ace4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ace5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ace6.hbm.xml" /> 
+		<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Ac57.hbm.xml" />
+		 
+		 
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Bc15.hbm.xml" /> 
+		 
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Iaa1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Iaa2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Iaa3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Iaa6.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ica1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ica2.hbm.xml" />
+	   	<mapping resource="com/insigma/siis/local/business/oldage/entity/Ica6.hbm.xml" />
+	   	<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic05.hbm.xml" />
+	   	<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic05_assist.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic16.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic55.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ica7.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ica8.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic08.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic09.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic13.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic14.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic15.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic20.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Lca4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Lca5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Lca6.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Lca7.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Lca8.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Lca9.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ica5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ica5_syzr.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ica4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Acj1.hbm.xml" />
+		
+		
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ac83return.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Ac82return.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/YLZHCW.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Acf1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/oldage/entity/Acf2.hbm.xml" />
+		
+		 
+		<mapping resource="com/insigma/siis/local/business/dependant/entity/Ac62.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/dependant/entity/Ac80.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/dependant/entity/Iaa5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/dependant/entity/Ic07.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/dependant/entity/Ica3.hbm.xml" />
+		 
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Kz08.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Kz09.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/injury/entity/La03.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc01.hbm.xml" />		
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc04.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc05.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc12.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc13.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc14.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc15.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc31.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lca1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lca2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lca3.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc21.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc22.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc32.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc33.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc34.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc35.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc36.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lcb2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/injury/entity/Lc17.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/injury/entity/SYWMessage.hbm.xml" />
+		 
+		<mapping resource="com/insigma/siis/local/business/maternity/entity/Ma01.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/maternity/entity/Ma02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/maternity/entity/Ma03.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/maternity/entity/Mc02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/maternity/entity/Mc03.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/maternity/entity/Mc04.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/maternity/entity/Mc05.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/maternity/entity/Mc08.hbm.xml" />			
+		 
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jc10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jc11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jcb1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jc20.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jc21.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jc22.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca8.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca9.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca6.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jca7.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jcb5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jcb6.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jc23.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jc24.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jcb3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Jcb4.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/GG01.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/GG14.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/GG15.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/GG16.hbm.xml" />
+				
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Dy01.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Dy011.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Dy012.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Dy013.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Dy015.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/unemployment/entity/Dy016.hbm.xml" />
+		
+		
+		
+		
+	
+		<mapping resource="com/insigma/siis/local/business/landlessmgmt/entity/Act1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/landtransmgmt/entity/Acd9.hbm.xml" />
+		
+		
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Acn0.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Acn1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Icn4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Icna.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Icnd.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Icn3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Icn5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Ict2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Ict4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmgmt/entity/Ac74.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/common/entity/Ea34.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/common/entity/GG10.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/common/entity/Sbac21app.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/common/entity/Wstradelog.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Jcc1.hbm.xml" />
+		
+		 
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Icn1.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Icn2.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Icn6.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Icn8.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Icn9.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Ict1.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Ict3.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Ict5.hbm.xml" />
+			
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Mz_File.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Mz_File_Bady.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Hd_Ztqk.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Hd_Jtxx.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Ywyxdz.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Hd_Person.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Sr_detail_da_x.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Sr_main_da_x.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Ac67.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Ac68.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Acda.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Acdb.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Acdc.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Aa20.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Icnb.hbm.xml" />
+			<mapping resource="com/insigma/siis/local/business/suburbiamgmt/entity/Icnc.hbm.xml" />
+	 
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka01.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kc26Bcyl.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka13.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ac58.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ac59.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka12.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka14.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka24.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka26.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kc40.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kf11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kcic.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kcl7.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/blacklistmgmt/entity/Kc51.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/blacklistmgmt/entity/Kc52.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/blacklistmgmt/entity/Kc53.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/blacklistmgmt/entity/Kc58.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/blacklistmgmt/entity/Kc51ls.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ke04.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ke05.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ke06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ke07.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ke08.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ke09.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ka06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ka07.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ka08.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ka17.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/fingerprintmgmt/entity/Kc10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/fingerprintmgmt/entity/Kc11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/fingerprintmgmt/entity/Kc12.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/fingerprintmgmt/entity/VZyzwxx.hbm.xml" />
+		
+	    <mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc20.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Ac40.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc41.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc68.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc56.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc43.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc45.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc46.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc47.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc48.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc49.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Kz04.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Kz05.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Kz06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Kz07.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Kz12.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Ka28.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Ke02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Ke03.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Ka02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Ka03.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Ka21.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Ka22.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Kc25Dz.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Kf40Yd.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/YWSL.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/Dybz.hbm.xml" />
+	
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc01.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kci1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kci2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kci3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kci4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kzi4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kci5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kci6.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kci7.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kci8.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc19.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc22.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc23.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc24.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc25.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc26.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc33.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc27.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc28.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc29.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc44.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc50.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc59.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Ka23.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kcl8.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kcib.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kcia.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc57.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kc54.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kci9.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kcl9.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kcie.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf12.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf20.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf21.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf22.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf24.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf30.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf31.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf32.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf27.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf33.hbm.xml" />
+				<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf34.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kcz1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kcz2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kfz1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kfz2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kfz3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kfz4.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kct1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kct2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kct3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kct4.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpenseverifymgmt/entity/Kc35.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpenseverifymgmt/entity/Kc36.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpenseverifymgmt/entity/Kcz3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpenseverifymgmt/entity/Kcz5.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpenseverifymgmt/entity/Kcz6.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalinterfacemgmt/entity/Kcz4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalinterfacemgmt/entity/Kl01.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalmaintainmgmt/entity/Ka09.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalmaintainmgmt/entity/Ka10.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/diffmedpersonnalreg/entity/Kc70.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/payforpatientrelocatedmgmt/entity/Kc94.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kz01.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kz02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kz03.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kb01.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kb01_drgs.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kz21.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kz24.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kf04.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kf05.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Kf06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Ke10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Ke11.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kl19.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kl22.hbm.xml" />
+		
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/TabAdmin.hbm.xml" />
+ 
+       <mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalcatalogmgmt/entity/VCataloglist.hbm.xml" />
+   
+
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka05.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Ka27.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/paybydisease/entity/Kc65.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kz10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kz11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Ke12.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Ke12_ch.hbm.xml" />
+
+
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc42.hbm.xml" />
+
+	    <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ylprint.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab02.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab03.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab04.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab05.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab07.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab22.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab31.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab52.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab53.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab56.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab58.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab59.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab60.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab61.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ab62.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac03.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac04.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac05.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac17.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac18.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac19.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac20.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac20ac25.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac23.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac38.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac39.hbm.xml" />
+		
+		
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac21.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac22.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac28.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac29.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac34.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac35.hbm.xml" />
+	
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ae14.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ae17.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ae50.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ae51.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ae52.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ae53.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Af01.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Af02.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ea01.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ea05.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac54.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Aa04.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ad09.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/comm/entity/Eb02.hbm.xml" />       
+      	<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Bjzt.hbm.xml" />
+      	
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ic50.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ic02.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ic02_syzr.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ic53.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ic54.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ac51.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ac55.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ic12.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ac94.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ac91.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ac92.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/Aca1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/Aca2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/Aca3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/GG20.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/accountmanage/entity/GG22.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Kc06.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ic56.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/accountmanage/entity/Ic56B.hbm.xml" />
+
+	   	<mapping resource="com/insigma/siis/local/business/accountmanage/entity/GG21.hbm.xml" />
+	   
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Aa15.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Aa16.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad01.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad03.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad04.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad05.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad08.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad12.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad13.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad14.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad15.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad16.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad17.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad18.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad19.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad20.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad21.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad23.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad24.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad25.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad26.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad27.hbm.xml" />		
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad50.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad51.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad52.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad53.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad54.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad55.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad56.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad57.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad60.hbm.xml" />
+	    <mapping resource="com/insigma/siis/local/business/finance/entity/Ad61.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad62.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad90.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad91.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adi1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adi2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad77.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad78.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adc1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adc2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad41.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad40.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad42.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad80.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad81.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad82.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Ad83.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adf2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adf3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adf7.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adf8.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/finance/entity/Adf7_chxpz.hbm.xml" />
+				
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aa06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aa07.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aa49.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aa51.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aa52.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aa61.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aba1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aba2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aba3.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Aba4.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab90.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab08.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab11.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab42.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab63.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab64.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ab66.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac13.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac14.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac42.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Bc15tmp.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac43.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ae28.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ae29.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/ICN10.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/ICN20.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac43_Temp_Test.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac44.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac52.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac45.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ad30.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ea02.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ea03.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac36.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac37.hbm.xml" />		
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ada1.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ada2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Db03.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Db04.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Db07.hbm.xml" />	
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Db08.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/LinkTradedata.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/TaxDb03.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ea10.hbm.xml" />		
+	    <mapping resource="com/insigma/siis/local/business/fundcollect/entity/Tybjxx.hbm.xml" />		
+	 
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ab32.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ab33.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ab34.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ab43.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ab65.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ac12.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ac24.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ac26.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ac27.hbm.xml" /> 
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ac30.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ac31.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ac32.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ac33.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ae15.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ae16.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ae18.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ae19.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ea06.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ic03.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ic18.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ic18b.hbm.xml" />
+        
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ic04.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Jc12.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Kc05.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ab70.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesmaintenance/entity/Ab71.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Ea30.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/common/entity/Ea31.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/comm/entity/VAc20.hbm.xml" />
+        <mapping resource="com/insigma/siis/local/business/archivesmgmt/comm/entity/VAc02.hbm.xml" />
+		
+		 
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Aan1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ac06.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ac07.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ac08.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ac09.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ac46.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ac47.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ac48.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ac49.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/ruralmedmgmt/entity/Ea07.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/undergraduatemgmt/entity/Ac85.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/undergraduatemgmt/entity/Ac86.hbm.xml" />
+		
+		 
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/comm/entity/Aa08.hbm.xml" />
+		 
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/comm/entity/XxCzrkxp.hbm.xml" />
+		 
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/comm/entity/Batchcheck.hbm.xml" />
+		 
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/comm/entity/DictionaryDb01.hbm.xml"/>
+		 
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/comm/entity/Archivealteraudit.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/abnormalunit/entity/Kk05.hbm.xml"/>
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/abnormalunit/entity/Kk06.hbm.xml"/>
+	     
+	    <mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Ac93.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Ac90.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Ac95.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Ac96.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Ac97.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Acc1.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Acc2.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Acc3.hbm.xml" />
+		
+		 
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Ac88.hbm.xml" />
+		<mapping resource="com/insigma/siis/local/business/archivesmgmt/cardmgmt/entity/Ac89.hbm.xml" />
+		
+		 
+		<!-- <mapping resource="/com/insigma/siis/local/business/communitymgmt/entity/Ac97.hbm.xml" /> -->
+     	<mapping resource="/com/insigma/siis/local/business/communitymgmt/entity/Ac98.hbm.xml" />
+       	<mapping resource="/com/insigma/siis/local/business/communitymgmt/entity/Ac99.hbm.xml" />
+         
+        <mapping resource="/com/insigma/siis/local/business/netdeclare/entity/Ea09.hbm.xml" />
+        
+         
+        <mapping resource="/com/insigma/siis/local/common/finance/Adf1.hbm.xml" />
+        
+        
+        <mapping resource="/com/insigma/siis/local/business/netbank/entity/Adb1.hbm.xml" />
+        
+        
+		<mapping resource="com/insigma/siis/local/business/civiladmin/entity/Kc61.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civiladmin/entity/Kl61.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civiladmin/entity/Kfi1.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civiladmin/entity/Kfi2.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civiladmin/entity/Kfi3.hbm.xml"/>
+		 
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kai1.hbm.xml"/>
+        <mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kai2.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kai3.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/medicalmgmt/common/entity/Kai8.hbm.xml"/>
+		 
+		
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Mz_dy.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Mz_dyjl.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc1.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Ea50.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Ea51.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Ea52.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hxk1.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hxk2.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc2.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc3.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc4.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc5.hbm.xml"/>
+        <mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc6.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc7.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc8.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkc9.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkca.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkcb.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkcc.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkcd.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkcp.hbm.xml"/>
+		
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk01.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk02.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk03.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk05.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk06.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk07.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk08.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk09.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk10.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk11.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk12.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk20.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk04.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk46.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk21.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk22.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk25.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk29.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk30.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk40.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk41.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk42.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk43.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk44.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk45.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hkm2.hbm.xml"/>
+		
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk57.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk58.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmgmt/entity/Hk60.hbm.xml"/>
+		
+		<mapping resource="com/insigma/siis/local/business/civilmedical/entity/Hkm1.hbm.xml"/>
+		<mapping resource="com/insigma/siis/local/business/civilmedical/entity/Hkm1t.hbm.xml"/>
+		<!-- 
+		 <mapping resource="com/lbs/cp3/samples/dppdtest/bc/Dppdtest.hbm.xml" />
+         <mapping resource="com/lbs/cp3/templete/bc/Templete.hbm.xml" />
+         <mapping resource="com/lbs/cp3/samples/exam/Exam.hbm.xml" />
+          -->
+		 
+        <mapping resource="com/insigma/siis/local/business/systembillmgmt/entity/Moduleamend.hbm.xml"/>
+        <mapping resource="com/insigma/siis/local/business/systembillmgmt/entity/Billmaintenance.hbm.xml"/>
+        <mapping resource="com/insigma/siis/local/business/systembillmgmt/entity/Personamend.hbm.xml"/>
+        <mapping resource="com/insigma/siis/local/business/systembillmgmt/entity/Orgamend.hbm.xml"/>
+        
+        
+         <mapping resource="com/insigma/siis/local/business/common/entity/Aa05.hbm.xml"/>
+         <mapping resource="com/insigma/siis/local/business/common/entity/Ea32.hbm.xml"/>
+         <mapping resource="com/insigma/siis/local/business/common/entity/Ea33.hbm.xml"/>
+         
+         <mapping resource="com/insigma/siis/local/business/taxmanager/entity/Tax4265.hbm.xml"/>
+         
+             <mapping resource="/com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Ke12Temp2010.hbm.xml"/>
+      <mapping resource="/com/insigma/siis/local/business/medicalmgmt/medicalorganizationmgmt/entity/Ka02Temp2010.hbm.xml"/>
+
+         
+<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac25.hbm.xml" />
+  <mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac63.hbm.xml"/>
+		  <mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac64.hbm.xml"/>
+        
+          <mapping resource="/com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kcit.hbm.xml"/>
+  
+           
+                     <mapping resource="/com/insigma/siis/local/business/netdeclare/entity/NETAE10.hbm.xml" />
+                     <mapping resource="/com/insigma/siis/local/business/netdeclare/entity/Net_Ac51.hbm.xml" />
+      <mapping resource="/com/insigma/siis/local/business/netdeclare/entity/NETAE11.hbm.xml" />
+       <mapping resource="/com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc63.hbm.xml"/>
+        <mapping resource="/com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac56.hbm.xml"/>
+        <mapping resource="/com/insigma/siis/local/business/oldage/entity/Ac65.hbm.xml"/>
+           <mapping resource="/com/insigma/siis/local/business/oldage/entity/Ac69.hbm.xml"/>
+         <mapping resource="/com/insigma/siis/local/business/oldage/entity/Ac70.hbm.xml"/>
+         <mapping resource="/com/insigma/siis/local/business/oldage/entity/Ac70Affiliated.hbm.xml"/>
+            <mapping resource="/com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kcid.hbm.xml"/>
+		 <mapping resource="/com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kc55.hbm.xml"/>
+          <mapping resource="/com/insigma/siis/local/business/oldage/entity/Ac71.hbm.xml"/>
+        
+      	   <mapping resource="/com/insigma/siis/local/common/smk/SB_QZSC_SBDW.hbm.xml"/>
+      	   <mapping resource="/com/insigma/siis/local/common/smk/SB_QZSC_CBBX.hbm.xml"/>
+      	   
+      	 <mapping resource="com/insigma/siis/local/business/common/entity/Ea08.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/oldage/entity/Ae07.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn2.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn3.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn4.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn5.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn6.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn6t.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn7.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn7t.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn8.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acna.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acnb.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Ac75.hbm.xml" />
+	 <mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Ac76.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic17.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Abe7.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/retireesocializemanage/entity/If01.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/retireesocializemanage/entity/If02.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/retireesocializemanage/entity/If03.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/retireesocializemanage/entity/If04.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/retireesocializemanage/entity/If05.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/retireesocializemanage/entity/If06.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/benefitpay/entity/Sb_sm_smdf.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/common/entity/Sb_qzsr_card_mobile.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Ywsltokci5.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acn9.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acp2.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acp3.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Adb4.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Adb4s.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acne.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acnf.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acng.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/cooperativemedicalcare/entity/Acnh.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/ibmmq/Adfb.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ibmmq/Adfc.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ibmmq/Adfd.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ibmmq/Adfe.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/maternity/entity/Mc07.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/maternity/entity/Mc06.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kc34.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/archivesmgmt/resourcesregister/entity/Dc01.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/archivesmgmt/resourcesregister/entity/Dc02.hbm.xml" />	
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalquery/entity/Kc80.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalquery/entity/Kc81.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalquery/entity/Kc82.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalquery/entity/Kc83.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Cbzm.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/oldage/entity/Ace7.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/oldage/entity/Ae08.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Abe8.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/familyaccountaffirm/entity/Kd01.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/remotefamilyaccountaffirm/entity/Kd02.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/qmcbInfoSelect/entity/Qmcb_Trade.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/QMCBLX/entity/QmcbLxBc31.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/QMCBLX/entity/Qmcb_LX_AB11.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/QMCBLX/entity/Qmcb_LX_BB01.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/QMCBLX/entity/Qmcb_LX_BB02.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/QMCBLX/entity/Qmcb_LX_BC21.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/QMCBLX/entity/Qmcb_LX_BC22.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/QMCBLX/entity/Qmcb_LX_LOG.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/civilrelief/entity/Hxl1.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/qmcbInfoSelect/entity/Qmcb_Cx_Bc21.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/qmcbInfoSelect/entity/GG02.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/qmcbInfoSelect/entity/GG03.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/Head.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/IC89.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/BptIc87.hbm.xml"/>
+    <mapping resource="com/insigma/siis/local/business/transfer/entity/IC88.hbm.xml"/>
+    <mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_IC88.hbm.xml"/>
+    <mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_IC87.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/IC90.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/IC91.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/IC92.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/IC93.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/IC94.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/IC01B.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/AE85.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/AE86.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/AE87.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_IC89.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_IC90.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_IC91.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_IC92.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_IC93.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_IC94.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_AE85.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_AE86.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/transfer/entity/SBPZ_AE87.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/oldage/entity/Ic31.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/reimburseexpensemgmt/entity/Kf10.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac04Fb.hbm.xml"/>	
+	
+	
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/PreAccept.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/PrePhase.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/PreApasinfo.hbm.xml" />	 
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/PreAttr.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/PreCommForm.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/PreNode.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/PreTransact.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/Yg03.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/Yg02.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/Yg01.hbm.xml" /> 
+	
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/JfjlSqxx.hbm.xml" /> 
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/JfjlAttr.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/JfjlAccept.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/JfjlCommForm.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/JfjlFormFile.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/JfjlJdxx.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/JfjlNode.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/JfjlZxqk.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/Yg90.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/Yg91.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/ygzwutil/entity/PreTake.hbm.xml"/>
+	
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalquery/entity/KC81_KC82.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/agentgrant/entity/Df01.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/agentgrant/entity/Df02.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/agentgrant/entity/Df03.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/agentgrant/entity/Df04.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/agentgrant/entity/Df05.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/agentgrant/entity/Df82.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/agentgrant/entity/Df83.hbm.xml"/>
+	
+	<mapping resource="/com/insigma/siis/local/common/smk/SB_QZSC_XZXX.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/kinship/entity/Kd11.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/kinship/entity/Kd12.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/commercialinsurance/entity/Kd13.hbm.xml" />
+  	<mapping resource="com/insigma/siis/local/business/medicalmgmt/commercialinsurance/entity/Kd14.hbm.xml" />
+  	<mapping resource="com/insigma/siis/local/business/medicalmgmt/commercialinsurance/entity/Kd15.hbm.xml" />
+  	<mapping resource="com/insigma/siis/local/business/medicalmgmt/commercialinsurance/entity/Kd24.hbm.xml" />
+  	<mapping resource="com/insigma/siis/local/business/medicalmgmt/commercialinsurance/entity/Kd25.hbm.xml" />
+  	<mapping resource="com/insigma/siis/local/business/medicalmgmt/commercialinsurance/entity/Kd57.hbm.xml" />
+  	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpenseverifymgmt/entity/Kc72.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpenseverifymgmt/entity/Kc73.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/feishuijiekou/entity/Cz22.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/feishuijiekou/entity/Cz30.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/feishuijiekou/entity/Cz31.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/feishuijiekou/entity/Cz32.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/feishuijiekou/entity/Czdz01.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/feishuijiekou/entity/Czdz02.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/feishuijiekou/entity/Czdz03.hbm.xml" />
+	 
+	<mapping resource="com/insigma/siis/local/business/zhuanylianxihan/entity/IC04FB.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc66.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalbenefitapplymgmt/entity/Kc67.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/dxinterface/entity/Dxtradelog.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/shbxtfqc/entity/Shbxfqs.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/maternity/entity/Kf20Sy.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/maternity/entity/Kc25Sy.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/maternity/entity/Mc09.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/archivesmgmt/archivesbuild/entity/Ac04YB.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/birthindustrytcdeclare/entity/Ba18002.hbm.xml"/>
+	
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ka31.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/diseasecatalogmgmt/entity/Ka32.hbm.xml" />
+	
+	<mapping resource="/com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Ac50.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kc74.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kc75.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kc76.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/medicalmgmt/reimburseespecialexpensemgmt/entity/Kc77.hbm.xml"/>
+	
+	<mapping resource="com/insigma/siis/local/business/common/entity/Ab15.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/common/entity/Ty01.hbm.xml" />
+	
+	
+	<!-- bzd -->
+	<mapping resource="com/insigma/siis/local/business/bzd/entity/Dy0010.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/bzd/entity/Dy0010Ret.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/fundcollect/entity/Ac43Dy0010.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/bzd/entity/Dy0011Base.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/bzd/entity/Dy0011Item.hbm.xml" />
+	<mapping resource="com/insigma/siis/local/business/bzd/entity/Dy0012.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/finance/entity/Tf01.hbm.xml"/>
+	
+	<mapping resource="/com/insigma/siis/local/business/unionrescue/entity/Kc84.hbm.xml"/>
+	
+	<mapping resource="/com/insigma/siis/local/business/medicalmgmt/covid19payment/entity/Kc85.hbm.xml"/>
+	
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb01.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb02.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb03.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb04.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb05.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb06.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb07.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb21.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb22.hbm.xml"/>
+	<mapping resource="/com/insigma/siis/local/business/codingstandard/entity/Gb23.hbm.xml"/>
+	
+	<mapping resource="com/insigma/siis/local/business/medicalmgmt/medicalexpensesallocatemgmt/entity/Kf25.hbm.xml" />
+	
+	<mapping resource="com/insigma/siis/local/business/finance/entity/TransferDetails.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/finance/entity/TransactionDetailst.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/finance/entity/OperatingRecord.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/finance/entity/OperatingRecordData.hbm.xml"/>
+	
+	<mapping resource="com/insigma/siis/local/business/common/entity/SysUserPwdLog.hbm.xml"/>
+	
+	<mapping resource="com/insigma/siis/local/business/finance/entity/ZwD28.hbm.xml"/>
+	
+	<mapping resource="com/insigma/siis/local/business/finance/entity/BankTypeInfo.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/finance/entity/ProvinceCode.hbm.xml"/>
+	<mapping resource="com/insigma/siis/local/business/finance/entity/CityCodeInfo.hbm.xml"/>
+	
+	<mapping resource="com/insigma/siis/local/business/finance/entity/Zw8043.hbm.xml"/>
+	
+	</session-factory>
+</hibernate-configuration>
+        
+

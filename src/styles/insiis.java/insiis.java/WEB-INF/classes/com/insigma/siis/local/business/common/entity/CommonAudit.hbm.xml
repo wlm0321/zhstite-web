@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.common.entity.CommonAudit" table="CommonAudit" >
+        <id name="aaz308" type="java.lang.Long">
+            <column name="AAZ308" precision="16" scale="0" />
+            <generator class="assigned" />
+        </id>
+        <property name="aac001" type="java.lang.Long">
+            <column name="AAC001" length="16" />
+        </property>
+        <property name="jsonchan" type="java.lang.String">
+            <column name="JSONCHUAN" length="3072" />
+        </property>
+        <property name="aae013" type="java.lang.String">
+            <column name="AAE013" length="200" />
+        </property>
+    </class>
+</hibernate-mapping>
+
+

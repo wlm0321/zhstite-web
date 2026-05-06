@@ -1,0 +1,76 @@
+﻿<%@ page language="java" contentType="text/html; charset=GBK"
+    pageEncoding="GBK"%>
+<%@ taglib uri="/WEB-INF/odin.tld" prefix="odin"%>
+<%@ taglib prefix="tags" tagdir="/WEB-INF/tags" %>
+<%
+	String ctxpath = request.getContextPath();
+%>
+<script type="text/javascript" src="BenefitPause.js"></script>
+<script type="text/javascript" src="canChangeStub.js"></script>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=GBK">
+<title>退休待遇暂停</title>
+<odin:head/>
+<odin:MDParam></odin:MDParam>
+</head>
+<body>
+<odin:base>
+<odin:form action="/com/insigma/siis/local/module/ruralmgmt/benefitpause/SaveAction.do?method=save" method="post">
+
+<br><table><tr><td height="8"></td></tr></table>
+<tags:BasicEmpInfo  onPersonSelected="canBenefitPause"/>
+<tags:ShortcutKey/>
+<odin:floatDiv property="floatToolDiv"></odin:floatDiv>
+<odin:toolBar property="floatToolBar" applyTo="floatToolDiv">
+	<odin:textForToolBar text=""/>
+	<odin:fill/>
+	<odin:opLogButtonForToolBar/>
+	<odin:buttonForToolBar isLast="true" text="保存(<U>S</U>)" handler="save" iconCls="iconToolBarBtnSave"/>
+</odin:toolBar>
+<tags:SysParam/>		
+
+		<odin:groupBox title="业务信息">
+			<table border="0" id="myform1" align="center" width="100%"  cellpadding="0" cellspacing="0">
+			   <odin:tabLayOut/>
+			   <tr>
+			     <odin:select property="eac060" label="暂停原因"  codeType="eac060" required="true" filter="aaa105='9001'"/>
+			     <odin:dateEdit property="eac061" label="暂停年月" readonly="true" required="true" format="Ym"/>   
+			   </tr>
+			   <tr> 
+			  	 <odin:textEdit property="aae013" label="备注" colspan="6" width="542"/>
+			   </tr>
+			   <tr>			   	 
+			   	 <odin:hidden property="aac001"/>
+			   	 <odin:hidden property="aaz159"/>
+			   	 <odin:hidden property="aaz001"/>
+			   	 <odin:hidden property="eae003"/>
+			   	 <odin:hidden property="eac059"/>
+			   </tr>
+			</table>
+		</odin:groupBox> 	
+<div id="div_grid"></div>
+
+<odin:grid property="gridItem" applyTo="div_grid" title="待遇信息" width="785" height="160">
+<odin:gridDataModel>
+  <odin:gridDataCol name="aaa036" />
+  <odin:gridDataCol name="aaa037" />   
+  <odin:gridDataCol name="aae019" isLast="true"/>
+</odin:gridDataModel>
+<odin:gridColumnModel>
+  <odin:gridColumn  header="项目代码" dataIndex="aaa036" width="100"/>
+  <odin:gridColumn  header="项目名称" dataIndex="aaa037" width="150"/>
+  <odin:gridColumn  header="待遇金额" dataIndex="aae019" width="150" isLast="true"/>
+</odin:gridColumnModel>
+<odin:gridJsonData>
+	{
+        data:[]
+    }
+</odin:gridJsonData>		
+</odin:grid> 
+</odin:form>
+</odin:base>
+</body>
+</html>
+<tags:SysCalControl/>
+

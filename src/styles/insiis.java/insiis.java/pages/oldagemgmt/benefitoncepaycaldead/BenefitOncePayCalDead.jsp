@@ -1,0 +1,276 @@
+﻿<%@ page language="java" contentType="text/html; charset=GBK"
+    pageEncoding="GBK"%>
+<%@ taglib uri="/WEB-INF/odin.tld" prefix="odin"%>
+<%@ taglib prefix="tags" tagdir="/WEB-INF/tags" %>
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=GBK">
+<title>养老终止一次性支付</title>
+<odin:head/>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/findEac044Stub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/checkJoinInsuranceStub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/BenefitOncePayCalDead.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/checkJoinInsuranceStub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/calculateBenefitStub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/checkAlreadyConfirmStub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/getBankAccountInfoStub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/getBankAccountInfo1Stub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/getEad184Stub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/getCalcAvgWageIndexStub.js"></script>
+<script type="text/javascript" src="<%=request.getContextPath()%>/pages/oldagemgmt/benefitoncepaycaldead/checkPersonIsOldageTransferOrNotStub.js"></script>
+
+<odin:MDParam></odin:MDParam>
+</head>
+<body>
+<odin:base>
+
+<odin:keyMap property="testAddKey">
+    <odin:keyMapItem key="W" alt="true"  fn="odin.openOpLogList"></odin:keyMapItem>
+	<odin:keyMapItem key="C" alt="true"  fn="doCount"></odin:keyMapItem>
+	<odin:keyMapItem key="S" alt="true"  fn="save" isLast="true"></odin:keyMapItem>
+</odin:keyMap>
+
+
+<table>
+	<tr>
+		<td height="26" >&nbsp;</td>
+	</tr>
+</table>
+
+<tags:BasicEmpInfo onPersonSelected="doSelect" onPersonCleared="doReset"/>
+<odin:form action="/com/insigma/siis/local/module/oldagemgmt/benefitoncepaycaldead/SaveAction.do?method=save" method="post">
+
+<odin:floatDiv property="floatToolDiv"></odin:floatDiv>
+<odin:toolBar property="btnToolBar" applyTo="floatToolDiv">
+	<odin:textForToolBar text="业务输入区"/>
+	<odin:fill/>
+	<odin:opLogButtonForToolBar/>
+	<odin:buttonForToolBar  text="计算(<U>C</U>)"  handler="doCount" iconCls="iconToolBarBtnCompute"/>
+	<odin:buttonForToolBar isLast="true" text="保存(<U>S</U>)"  handler="save" iconCls="iconToolBarBtnSave"/>
+</odin:toolBar>
+
+<odin:hidden property="aac001"/><!-- 人员ID -->
+<odin:hidden property="aaz159"/><!-- 人员参保关系ID -->
+<odin:hidden property="aae140"/><!-- 险种类型 -->
+<odin:hidden property="aac008"/><!-- 人员参保状态 -->
+<odin:hidden property="eac070"/><!-- 享受待遇状态 -->
+<odin:hidden property="aae135"/><!-- 人员证件编码 -->
+<odin:hidden property="aac003"/><!-- 人员姓名 -->
+<odin:hidden property="aac007"/><!-- 参加工作日期 -->
+<odin:hidden property="eac045"/><!-- 死亡类型 -->
+<odin:hidden property="eic014"/><!-- 指数化月平均缴费工资 -->
+<odin:hidden property="flag"/>
+<odin:hidden property="aae200"/><!-- 视同缴费月数 -->
+<odin:hidden property="aae201"/><!-- 实际缴费月数 --> 	
+<odin:hidden property="eac066"/>
+<odin:hidden property="eab001"/><!-- 单位编码 -->
+<odin:hidden property="aae044"/><!-- 单位名称 -->
+<odin:hidden property="aic281"/><!-- 冒领养老金月数 -->
+<odin:hidden property="aic282"/><!-- 冒领养老金金额 -->
+<odin:hidden property="param1"/>
+<odin:hidden property="eac046_old"/>
+<odin:hidden property="aae116"/>
+<odin:hidden property="tueixi"/><!--判断该人员是否到了退休年龄 -->
+<odin:hidden property="aac006"/>
+<odin:hidden property="aac004"/>
+
+<tags:SysParam/>
+
+<table width="98%" align="center">
+  <tr id="hide" style="display: none;">
+    <td>
+     <odin:groupBox title="退休信息">
+		<table   align="center" width="100%"  cellpadding="0" cellspacing="0"   border="0">
+		<odin:tabLayOut/>
+				<tr>
+					   <tags:BasicCorpInfoSimple  dispWidth="230"/>
+			   </tr>
+		   	<tr> 
+	   			<odin:select property="aic161" label="离退休类别"  codeType="aic161" readonly="true"></odin:select>
+     			<odin:dateEdit property="aic162" label="退休时间"  readonly="true"/> 
+     			<odin:dateEdit property="eae007" label="享受开始年月" format="Ym"   readonly="true"/>   
+   			</tr>
+		</table>
+     </odin:groupBox>     
+   </td>
+  </tr>
+  
+  
+  
+  <tr id="hide10" style="display: none;">
+    <td>
+       <odin:groupBox title="被征地信息"   property="mygroupBox" >
+   			<table align="center" width="100%"  title="被征地信息">  
+       				<tr >
+					<td colspan="2"><table><tr>
+						<odin:dateEdit property="aae030" label="征地时间" width="75" format="Ym" readonly="true"/>
+						<odin:dateEdit property="aae031" label="&nbsp—" width="75" format="Ym" readonly="true"/>
+					</tr></table></td>
+	   					<odin:select property="eic019" label="缴费类型" codeType="EIC019" size="23" readonly="true"/>
+	   				<td colspan="2"><table><tr>
+	   					<odin:hidden property="eic020"/>	
+	   					<odin:textEdit property="eic020y" label="&nbsp&nbsp&nbsp征地缴费年限" width="65" readonly="true"/>
+	   					<odin:textEdit property="eic020m" label="&nbsp年" width="50" readonly="true"/><td style="font:12px">月</td>
+	   				</tr></table></td>
+   					</tr>					
+   			</table>
+		</odin:groupBox>
+   	 </td>
+  </tr>			
+   				
+  <tr>
+    <td>
+     <odin:groupBox title="录入信息">
+		<table align="center" width="100%"  cellpadding="0" cellspacing="0">
+		<odin:tabLayOut/>
+		   <tr> 
+		   		<odin:select property="eac044" label="终止类型" required="true" codeType="EAC044"  onchange="eac044Change"/>
+   			 	<odin:dateEdit property="aae042" label="终止年月" format="Ym" required="true" onchange="aae042Change()"/>
+   			 	<odin:numberEdit property="eic008" label="专户应支付" readonly="true"/>
+		   </tr>
+		   <tr>		
+		  		<odin:numberEdit property="eic005" label="帐户储存额" readonly="true"/>
+		  		<odin:numberEdit property="eic006" label="帐户个人部分" readonly="true" />
+		  		<odin:numberEdit property="eic007" label="帐户应支付" readonly="true"  />
+		   </tr>
+		   <tr>
+		   		<odin:numberEdit property="aic249" label="丧葬费" required="true" onchange="aic249Change()" />	
+		   		<odin:numberEdit property="aic250" label="抚恤金" required="true" onchange="aic249Change()" />
+		   		<odin:numberEdit property="eic015" label="扣发养老金" readonly="true" />		
+		   </tr>
+		   <tr>
+		   		<odin:numberEdit property="eac046" label="支付总额" readonly="true" />	
+		   		
+	 	<odin:dateEdit property="eac157" label="死亡时间"  onchange="doChangeDate(this)"/>		
+		   		
+		   					
+		    	<odin:textEdit property="aae013" label="备注"/>
+		   </tr>
+		   <tr>
+		   		 <table id="zshypjgz" style="display: none;" cellpadding="0" cellspacing="0" width="100%">
+		   			<odin:tabLayOut/>
+		   			<tr>
+		   						<odin:numberEdit property="eic300" label="指数化月平均工资" readonly="true" />
+		   						<td></td><td></td>
+		   						<td></td><td></td>
+		   						
+		   					</tr>	
+		   				</table>
+		   			<td></td><td></td>
+		   						<td></td><td></td>
+		   		</tr>
+		   
+		</table>
+     </odin:groupBox>     
+   </td>
+  </tr>
+  
+  
+  <tr>
+	<td>		   
+		<odin:groupBox title="支付信息" >
+			<table width="100%"  cellpadding="0" cellspacing="0" >
+	 		<odin:tabLayOut/>
+	 			<tr>
+	 		 		<td>
+	 		 			<table cellpadding="0" cellspacing="0" width="100%">
+		   			 	<odin:tabLayOut/>
+		   			 		<tr>
+		   						<odin:select property="aae145" label="支付方式" codeType="aae145" required="true" onchange="aae145Change"/>
+		   						<td></td><td></td>
+		   						<td></td><td></td>
+		   					</tr>
+		   				</table>
+		   			</td>
+		   	 	</tr>
+		   	 
+		   		<tr>
+		   			<td>
+		   		 		<table id="bbb" style="display: none;" cellpadding="0" cellspacing="0" width="100%">
+		   	 	 		<odin:tabLayOut/>
+		   	 	 			<tr>
+		   						<odin:textEdit property="eac014"label="收款人姓名"></odin:textEdit>
+		   						<odin:textEdit property="eac015" label="收款人地址" />
+		   						<odin:numberEdit property="eac016" label="收款人邮编" maxlength="6"></odin:numberEdit>
+		   					</tr>
+		   				</table>
+		   			</td>	
+		   		</tr>
+		   	
+		   		<tr>
+		   			<td>
+		   		 		<table id="ccc" style="display: none;" cellpadding="0" cellspacing="0" width="100%">
+		   	 	 		<odin:tabLayOut/>
+		   	 	 			<tr>
+		   	 	 				<odin:select property="eae021"label="与参保人关系" codeType="eae021" filter="aaa102 not in ('01')" size="23" onchange="eae021Change"/>
+		   						<odin:textEdit property="aae133" label="领取人姓名" />
+		   						<odin:textEdit property="aae136" label="证件号码" />
+		   					</tr>
+		   				</table>	
+		   			</td>	
+		   		</tr>
+		   		
+		   		<tr>
+		   			<td>	
+		   		 		<table id="aaa" style="display: none;" cellpadding="0" cellspacing="0" width="100%">
+		   			 	<odin:tabLayOut/>
+		   			 		<tr>
+		   						<odin:select property="aae008" label="发放银行"codeType="aae008" size="24" />
+		   						<odin:textEdit property="aae010" label="银行帐号" />
+		   						<odin:textEdit property="aae005" label="领取人电话" />
+		   						<td></td><td></td>
+		   					</tr>	
+		   				</table>
+		   			</td>
+		   		</tr>
+		   		
+		   		<tr>
+		   			<td>	
+		   		 		<table id="ddd" style="display: none;" cellpadding="0" cellspacing="0" width="100%">
+		   			 	<odin:tabLayOut/>
+		   					<tr>
+		   						<odin:textEdit property="eaz049" label="开户银行" />
+		   						<odin:textEdit property="aae009" label="开户名" />
+		   						<td></td><td></td>
+		   					</tr>
+		   				</table>
+		   			</td>
+		   		</tr>
+		   		
+		   		
+		   	</table>
+		</odin:groupBox>
+	</td>
+</tr>
+  
+
+
+</table>
+
+</odin:form>
+<script>
+	Ext.onReady(function(){	
+		document.all.param1.value = MDParam.param1;	
+		if(MDParam.param1 == "RTTRMT_CALC_CORP_ONCEPAY"){
+			odin.loadDataForSelectStore('eac044','EAC044',null,"aaa105='0'");
+			odin.loadDataForSelectStore('aae145','AAE145',null,"aaa102='21'");
+			odin.setSelectValue("eac044","01");
+			document.getElementById("zshypjgz").style.display="";
+			eac044Change();
+			document.all.tueixi.value='0';
+		}
+		
+		if(MDParam.param1 == "RTTRMT_CALC_GOV" || MDParam.param1 == "RTTRMT_CALC_CORP"){
+			odin.loadDataForSelectStore('eac044','EAC044',null,"aaa105='1'");
+			odin.setSelectValue("eac044","05");
+			document.getElementById("hide").style.display="";
+		}
+	});
+</script>
+
+</odin:base>
+</body>
+</html>
+
+

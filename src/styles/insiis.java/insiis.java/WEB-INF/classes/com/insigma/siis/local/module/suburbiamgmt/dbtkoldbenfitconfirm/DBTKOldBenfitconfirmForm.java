@@ -1,0 +1,382 @@
+﻿/*     */ package WEB.com.insigma.siis.local.module.suburbiamgmt.dbtkoldbenfitconfirm;
+/*     */ 
+/*     */ import com.insigma.odin.framework.ActionFormSupport;
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ public class DBTKOldBenfitconfirmForm
+/*     */   extends ActionFormSupport
+/*     */ {
+/*     */   private String listData;
+/*     */   private Long aac001;
+/*     */   private Long aaz159;
+/*     */   private Long aaz001;
+/*     */   private String aic162;
+/*     */   private String aae140;
+/*     */   private Long aae201;
+/*     */   private String enc001;
+/*     */   private Long aac022;
+/*     */   private String eae007;
+/*     */   private String eae008;
+/*     */   private String enc010;
+/*     */   private Double aic165;
+/*     */   private Double enc002;
+/*     */   private Double enc003;
+/*     */   private Double enc004;
+/*     */   private Double enc005;
+/*     */   private Double enc006;
+/*     */   private Double aic167;
+/*     */   private Long eac062;
+/*     */   private Double eac063;
+/*     */   private Double eic009;
+/*     */   private String aae145;
+/*     */   private String aae008;
+/*     */   private String aae010;
+/*     */   private String eac014;
+/*     */   private String eac015;
+/*     */   private String eac016;
+/*     */   private String aae005;
+/*     */   private String aae006;
+/*     */   private String aae013;
+/*     */   private String eae021;
+/*     */   private String aae133;
+/*     */   private String aae136;
+/*     */   private String eaz049;
+/*     */   private String aae009;
+/*     */   private String aac013;
+/*     */   
+/*     */   public String getAac013() {
+/*  82 */     return this.aac013;
+/*     */   }
+/*     */   
+/*     */   public void setAac013(String aac013) {
+/*  86 */     this.aac013 = aac013;
+/*     */   }
+/*     */   
+/*     */   public Long getAac001() {
+/*  90 */     return this.aac001;
+/*     */   }
+/*     */   
+/*     */   public void setAac001(Long aac001) {
+/*  94 */     this.aac001 = aac001;
+/*     */   }
+/*     */   
+/*     */   public Long getAaz159() {
+/*  98 */     return this.aaz159;
+/*     */   }
+/*     */   
+/*     */   public void setAaz159(Long aaz159) {
+/* 102 */     this.aaz159 = aaz159;
+/*     */   }
+/*     */   
+/*     */   public Long getAaz001() {
+/* 106 */     return this.aaz001;
+/*     */   }
+/*     */   
+/*     */   public void setAaz001(Long aaz001) {
+/* 110 */     this.aaz001 = aaz001;
+/*     */   }
+/*     */   
+/*     */   public String getAic162() {
+/* 114 */     return this.aic162;
+/*     */   }
+/*     */   
+/*     */   public void setAic162(String aic162) {
+/* 118 */     this.aic162 = aic162;
+/*     */   }
+/*     */   
+/*     */   public String getAae140() {
+/* 122 */     return this.aae140;
+/*     */   }
+/*     */   
+/*     */   public void setAae140(String aae140) {
+/* 126 */     this.aae140 = aae140;
+/*     */   }
+/*     */   
+/*     */   public Long getAae201() {
+/* 130 */     return this.aae201;
+/*     */   }
+/*     */   
+/*     */   public void setAae201(Long aae201) {
+/* 134 */     this.aae201 = aae201;
+/*     */   }
+/*     */   
+/*     */   public String getEnc001() {
+/* 138 */     return this.enc001;
+/*     */   }
+/*     */   
+/*     */   public void setEnc001(String enc001) {
+/* 142 */     this.enc001 = enc001;
+/*     */   }
+/*     */   
+/*     */   public Long getAac022() {
+/* 146 */     return this.aac022;
+/*     */   }
+/*     */   
+/*     */   public void setAac022(Long aac022) {
+/* 150 */     this.aac022 = aac022;
+/*     */   }
+/*     */   
+/*     */   public String getEae007() {
+/* 154 */     return this.eae007;
+/*     */   }
+/*     */   
+/*     */   public void setEae007(String eae007) {
+/* 158 */     this.eae007 = eae007;
+/*     */   }
+/*     */   
+/*     */   public String getEae008() {
+/* 162 */     return this.eae008;
+/*     */   }
+/*     */   
+/*     */   public void setEae008(String eae008) {
+/* 166 */     this.eae008 = eae008;
+/*     */   }
+/*     */   
+/*     */   public Double getAic165() {
+/* 170 */     return this.aic165;
+/*     */   }
+/*     */   
+/*     */   public void setAic165(Double aic165) {
+/* 174 */     this.aic165 = aic165;
+/*     */   }
+/*     */   
+/*     */   public Double getEnc002() {
+/* 178 */     return this.enc002;
+/*     */   }
+/*     */   
+/*     */   public void setEnc002(Double enc002) {
+/* 182 */     this.enc002 = enc002;
+/*     */   }
+/*     */   
+/*     */   public Double getEnc003() {
+/* 186 */     return this.enc003;
+/*     */   }
+/*     */   
+/*     */   public void setEnc003(Double enc003) {
+/* 190 */     this.enc003 = enc003;
+/*     */   }
+/*     */   
+/*     */   public Double getEnc004() {
+/* 194 */     return this.enc004;
+/*     */   }
+/*     */   
+/*     */   public void setEnc004(Double enc004) {
+/* 198 */     this.enc004 = enc004;
+/*     */   }
+/*     */   
+/*     */   public Double getEnc005() {
+/* 202 */     return this.enc005;
+/*     */   }
+/*     */   
+/*     */   public void setEnc005(Double enc005) {
+/* 206 */     this.enc005 = enc005;
+/*     */   }
+/*     */   
+/*     */   public Double getEnc006() {
+/* 210 */     return this.enc006;
+/*     */   }
+/*     */   
+/*     */   public void setEnc006(Double enc006) {
+/* 214 */     this.enc006 = enc006;
+/*     */   }
+/*     */   
+/*     */   public Double getAic167() {
+/* 218 */     return this.aic167;
+/*     */   }
+/*     */   
+/*     */   public void setAic167(Double aic167) {
+/* 222 */     this.aic167 = aic167;
+/*     */   }
+/*     */   
+/*     */   public Long getEac062() {
+/* 226 */     return this.eac062;
+/*     */   }
+/*     */   
+/*     */   public void setEac062(Long eac062) {
+/* 230 */     this.eac062 = eac062;
+/*     */   }
+/*     */   
+/*     */   public Double getEac063() {
+/* 234 */     return this.eac063;
+/*     */   }
+/*     */   
+/*     */   public void setEac063(Double eac063) {
+/* 238 */     this.eac063 = eac063;
+/*     */   }
+/*     */   
+/*     */   public Double getEic009() {
+/* 242 */     return this.eic009;
+/*     */   }
+/*     */   
+/*     */   public void setEic009(Double eic009) {
+/* 246 */     this.eic009 = eic009;
+/*     */   }
+/*     */   
+/*     */   public String getAae145() {
+/* 250 */     return this.aae145;
+/*     */   }
+/*     */   
+/*     */   public void setAae145(String aae145) {
+/* 254 */     this.aae145 = aae145;
+/*     */   }
+/*     */   
+/*     */   public String getAae008() {
+/* 258 */     return this.aae008;
+/*     */   }
+/*     */   
+/*     */   public void setAae008(String aae008) {
+/* 262 */     this.aae008 = aae008;
+/*     */   }
+/*     */   
+/*     */   public String getAae010() {
+/* 266 */     return this.aae010;
+/*     */   }
+/*     */   
+/*     */   public void setAae010(String aae010) {
+/* 270 */     this.aae010 = aae010;
+/*     */   }
+/*     */   
+/*     */   public String getEac014() {
+/* 274 */     return this.eac014;
+/*     */   }
+/*     */   
+/*     */   public void setEac014(String eac014) {
+/* 278 */     this.eac014 = eac014;
+/*     */   }
+/*     */   
+/*     */   public String getEac015() {
+/* 282 */     return this.eac015;
+/*     */   }
+/*     */   
+/*     */   public void setEac015(String eac015) {
+/* 286 */     this.eac015 = eac015;
+/*     */   }
+/*     */   
+/*     */   public String getEac016() {
+/* 290 */     return this.eac016;
+/*     */   }
+/*     */   
+/*     */   public void setEac016(String eac016) {
+/* 294 */     this.eac016 = eac016;
+/*     */   }
+/*     */   
+/*     */   public String getAae005() {
+/* 298 */     return this.aae005;
+/*     */   }
+/*     */   
+/*     */   public void setAae005(String aae005) {
+/* 302 */     this.aae005 = aae005;
+/*     */   }
+/*     */   
+/*     */   public String getAae006() {
+/* 306 */     return this.aae006;
+/*     */   }
+/*     */   
+/*     */   public void setAae006(String aae006) {
+/* 310 */     this.aae006 = aae006;
+/*     */   }
+/*     */   
+/*     */   public String getAae013() {
+/* 314 */     return this.aae013;
+/*     */   }
+/*     */   
+/*     */   public void setAae013(String aae013) {
+/* 318 */     this.aae013 = aae013;
+/*     */   }
+/*     */   
+/*     */   public String getEae021() {
+/* 322 */     return this.eae021;
+/*     */   }
+/*     */   
+/*     */   public void setEae021(String eae021) {
+/* 326 */     this.eae021 = eae021;
+/*     */   }
+/*     */   
+/*     */   public String getAae133() {
+/* 330 */     return this.aae133;
+/*     */   }
+/*     */   
+/*     */   public void setAae133(String aae133) {
+/* 334 */     this.aae133 = aae133;
+/*     */   }
+/*     */   
+/*     */   public String getAae136() {
+/* 338 */     return this.aae136;
+/*     */   }
+/*     */   
+/*     */   public void setAae136(String aae136) {
+/* 342 */     this.aae136 = aae136;
+/*     */   }
+/*     */   
+/*     */   public String getEaz049() {
+/* 346 */     return this.eaz049;
+/*     */   }
+/*     */   
+/*     */   public void setEaz049(String eaz049) {
+/* 350 */     this.eaz049 = eaz049;
+/*     */   }
+/*     */   
+/*     */   public String getAae009() {
+/* 354 */     return this.aae009;
+/*     */   }
+/*     */   
+/*     */   public void setAae009(String aae009) {
+/* 358 */     this.aae009 = aae009;
+/*     */   }
+/*     */   
+/*     */   public String getEnc010() {
+/* 362 */     return this.enc010;
+/*     */   }
+/*     */   
+/*     */   public void setEnc010(String enc010) {
+/* 366 */     this.enc010 = enc010;
+/*     */   }
+/*     */   
+/*     */   public String getListData() {
+/* 370 */     return this.listData;
+/*     */   }
+/*     */   
+/*     */   public void setListData(String listData) {
+/* 374 */     this.listData = listData;
+/*     */   }
+/*     */ }
+
+
+/* Location:              E:\鏂囦欢\鍏徃\浜虹ぞ\鍢夊叴浜虹ぞ\鍢夊叴浜虹ぞ鑰佺郴缁熼」鐩叏鍛ㄦ湡鏂囨。-鍢夊叴甯備紒涓氳亴宸ュ吇鑰佷繚闄╀俊鎭郴缁熷師鐢熸暟鎹埄鐢ㄤ笌褰掓。绠＄悊绯荤粺椤圭洰\鏂囦欢\insiis.zip!\WEB-INF\classes\com\insigma\siis\local\module\suburbiamgmt\dbtkoldbenfitconfirm\DBTKOldBenfitconfirmForm.class
+ * Java compiler version: 5 (49.0)
+ * JD-Core Version:       1.1.3
+ */

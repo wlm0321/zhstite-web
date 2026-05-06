@@ -1,0 +1,886 @@
+<HTML>
+
+<HEAD>
+  <TITLE>Insert title here</TITLE>\r\n
+  <META http-equiv=Content-Type content=\"text/html; charset=GBK\">\r\n\r\n
+  <LINK href=\"/insiis/basejs/ext/resources/css/ext-all.css\" type=text/css rel=stylesheet>
+  <LINK href=\"/insiis/css/odin.css\" type=text/css rel=stylesheet>
+  \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n
+</HEAD>\r\n
+
+<BODY class=\" ext-ie ext-ie6 ext-border-box \" id=ext-gen6 style=\"POSITION: relative\">
+  \r\n\r\n\r\n\r\n<!-- 浮底 begin -->\r\n<STYLE type=text/css>
+    \n< !--\ndiv {
+      font-size: 12px;
+    }
+
+    \n#floatZc {
+      width: 100%;
+      height: 25px;
+      border: 1px solid #B2C1D4;
+      \nbackground: url(/insiis/images/FloatToolBar_bg.gif) repeat-x;
+    }
+
+    \n#floatZc img {
+      vertical-align: middle;
+      margin: 0 1px;
+    }
+
+    \n#floatZc a {
+      color: #003267;
+      text-decoration: none;
+    }
+
+    \n#floatZc a:hover {
+      color: #FF0000;
+      text-decoration: underline;
+    }
+
+    \n#floatZc .shadow {
+      color: #003267;
+      filter: dropShadow(offX=1, offY=1, color=#5F0000);
+      height: 23px;
+    }
+
+    \n#floatZc .clearit {
+      clear: both;
+    }
+
+    \n-->\n
+  </STYLE>\r\n\r\n<DIV id=bottombar style=\"Z-INDEX: 10; LEFT: 0px; POSITION: absolute; TOP: 1px\">\r\n<DIV id=floatZc>
+      \r\n<DIV id=btnToolBarDiv style=\"PADDING-RIGHT: 0px; PADDING-LEFT: 0px; FLOAT: left; PADDING-BOTTOM: 0px;
+        PADDING-TOP: 0px\">\r\n<DIV class=\"x-toolbar x-small-editor\" id=ext-gen9>\r\n<TABLE cellSpacing=0>\r\n<TBODY>
+              \r\n<TR>\r\n<TD id=ext-gen10><SPAN class=x-menu-text id=ext-gen11>业务输入区</SPAN></TD>\r\n<TD style=\"WIDTH:
+                  100%\">\r\n<DIV class=ytb-spacer id=ext-gen8></DIV>
+                </TD>\r\n<TD id=ext-gen12>\r\n<TABLE class=\"x-btn-wrap x-btn\" id=ext-comp-1002 style=\"WIDTH: auto\"
+                    cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD class=x-btn-left><I>&nbsp;</I></TD>
+                        \r\n<TD class=x-btn-center><EM unselectable=\"on\"><BUTTON class=x-btn-text
+                              id=ext-gen14>操作日志</BUTTON></EM></TD>\r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                      </TR>
+                    </TBODY>
+                  </TABLE>
+                </TD>\r\n<TD id=ext-gen21>\r\n<TABLE class=\"x-btn-wrap x-btn x-btn-text-icon\" id=ext-comp-1003
+                    style=\"WIDTH: auto\" cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD
+                          class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM unselectable=\"on\"><BUTTON
+                              class=\"x-btn-text iconToolBarBtnSave\" id=ext-gen23>缴费凭证打印(<U>S</U>)</BUTTON></EM></TD>
+                        \r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                      </TR>
+                    </TBODY>
+                  </TABLE>
+                </TD>\r\n<TD id=ext-gen30>\r\n<TABLE class=\"x-btn-wrap x-btn x-btn-text-icon\" id=ext-comp-1004
+                    style=\"WIDTH: auto\" cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD
+                          class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM unselectable=\"on\"><BUTTON
+                              class=\"x-btn-text iconToolBarBtnClearall\" id=ext-gen32>清屏(<U>C</U>)</BUTTON></EM></TD>
+                        \r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                      </TR>
+                    </TBODY>
+                  </TABLE>
+                </TD>\r\n<TD id=ext-gen39>\r\n<TABLE class=\"x-btn-wrap x-btn x-btn-text-icon x-btn-focus\"
+                    id=ext-comp-1005 style=\"WIDTH: auto\" cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n
+                        <TD class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM
+                            unselectable=\"on\"><BUTTON class=\"x-btn-text iconToolBarBtnSave\"
+                              id=ext-gen41>保存(<U>S</U>)</BUTTON></EM></TD>\r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                      </TR>
+                    </TBODY>
+                  </TABLE>
+                </TD>
+              </TR>
+            </TBODY>
+          </TABLE>
+        </DIV>
+      </DIV>
+    </DIV>
+  </DIV>\r\n\r\n\r\n
+  <SCRIPT>Ext.onReady(function () { var btnToolBar_toolbar = new Ext.Toolbar({ id: 'btnToolBar', renderTo: 'btnToolBarDiv', items: [\r\n\tnew Ext.menu.TextItem('业务输入区'), \r\n\tnew Ext.Toolbar.Fill(), \r\n\tnew Ext.Toolbar.Button({ disabled: false, handler: odin.openOpLogList, text: '操作日志' }), \r\n\tnew Ext.Toolbar.Button({ iconCls: 'iconToolBarBtnSave', disabled: false, handler: outprint, text: '缴费凭证打印(<u>S</u>)' }), \r\n\tnew Ext.Toolbar.Button({ iconCls: 'iconToolBarBtnClearall', disabled: false, handler: clear, text: '清屏(<u>C</u>)' }), \r\n\tnew Ext.Toolbar.Button({ iconCls: 'iconToolBarBtnSave', disabled: false, handler: save, text: '保存(<u>S</u>)' }) \r\n] }); });</SCRIPT>
+  \r\n\r\n<TABLE>\r\n<TBODY>\r\n<TR>\r\n<TD height=26>&nbsp;</TD>
+      </TR>
+    </TBODY>
+  </TABLE>\r\n<STYLE type=text/css>
+    \r\n\t .listname {
+      \r\n\t\tfont-family: \"微软雅黑\", \"黑体\", \"宋体\";
+      \r\n\t\tfont-size: 14px;
+      \r\n\t\tfont-weight: bold;
+      \r\n\t
+    }
+
+    \r\n\t .listsex {
+      \r\n\t\tfont-family: \"宋体\";
+      \r\n\t\tfont-size: 12px;
+      \r\n\t
+    }
+
+    \r\n\t .listtitle {
+      \r\n\t\tfont-family: \"黑体\", \"宋体\";
+      \r\n\t\tfont-size: 13px;
+      \r\n\t
+    }
+
+    \r\n\t .listnormal {
+      \r\n\t\tfont-family: \"宋体\";
+      \r\n\t\tfont-size: 12px;
+      \r\n\t\ttext-decoration: none;
+      \r\n\t
+    }
+
+    \r\n\t\tpsinfo {
+      \r\n\t\t\tbackground: transparent;
+      \r\n\t\t
+    }
+
+    \r\n\t .psinfo_name {
+      \r\n\t\tfont-family: \"微软雅黑\", \"黑体\", \"宋体\";
+      \r\n\t\tfont-size: 16px;
+      \r\n\t\tfont-weight: bold;
+      \r\n\t\tcolor: #333333;
+      \r\n\t
+    }
+
+    \r\n\t .psinfo_title {
+      \r\n\t\tfont-family: \"宋体\";
+      \r\n\t\tcolor: #000000;
+      \r\n\t\twidth: 60px;
+      \r\n\t\tfont-weight: 400;
+      \r\n\t\tfont-size: 13px;
+      \r\n\t
+    }
+
+    \r\n\t.psinfo_brief {
+      \r\n\t\tfont-family: \"宋体\";
+      \r\n\t\tmargin-left: 3px;
+      \r\n\t\tmargin-right: 15px;
+      \r\n\t\tcolor: #000000;
+      \r\n\t\tfont-size: 12px;
+      \r\n\t\tfont-weight: thin;
+      \r\n\t
+    }
+
+    \r\n\t .psinfo_data {
+      \r\n\t\tfont-family: \"宋体\";
+      \r\n\t\tmargin-left: 5px;
+      \r\n\t\tmargin-right: 15px;
+      \r\n\t\tcolor: #333333;
+      \r\n\t\tfont-size: 12px;
+      \r\n\t
+    }
+
+    \r\n\t.search-item {
+      \r\n\t font: normal 11px tahoma, arial, helvetica, sans-serif;
+      \r\n\t padding: 3px 10px 3px 10px;
+      \r\n\t border: 1px solid #fff;
+      \r\n\t border-bottom: 1px solid #eeeeee;
+      \r\n\t white-space: normal;
+      \r\n\t color: #555;
+      \r\n\t
+    }
+
+    \r\n\t.search-item h3 {
+      \r\n\t display: block;
+      \r\n\t font: inherit;
+      \r\n\t font-weight: bold;
+      \r\n\t color: #222;
+      \r\n\t
+    }
+
+    \r\n\t\r\n\t.search-item h3 span {
+      \r\n\t float: right;
+      \r\n\t font-weight: normal;
+      \r\n\t margin: 0 0 5px 5px;
+      \r\n\t width: 100px;
+      \r\n\t display: block;
+      \r\n\t clear: none;
+      \r\n\t
+    }
+
+    \r\n\t
+  </STYLE>\r\n\r\n<DIV id=toolBarDiv>\r\n<DIV class=\"x-toolbar x-small-editor\" id=ext-gen53>\r\n<TABLE cellSpacing=0>
+        \r\n<TBODY>\r\n<TR>\r\n<TD id=ext-gen54><SPAN class=x-menu-text id=ext-gen55><IMG
+                  src=\"http://10.82.11.2:8080/insiis/img/icon/ry_serach.gif\">人员搜索:</SPAN></TD>\r\n<TD id=ext-gen56>
+              \r\n<DIV class=\"x-form-field-wrap \" id=ext-gen57 style=\"WIDTH: 0px\"><INPUT class=\" x-form-text
+                  x-form-field \" id=intelligentSearchBox style=\"WIDTH: 347px\" size=24 name=intelligentSearchBox
+                  autocomplete=\"off\"><IMG class=\"x-form-trigger x-form-arrow-trigger\" id=ext-gen58 style=\"DISPLAY:
+                  none\" src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\"></DIV>
+            </TD>\r\n<TD><SPAN class=ytb-sep id=ext-gen50></SPAN></TD>\r\n<TD id=ext-gen70><SPAN class=x-menu-text
+                id=ext-gen71><A href=\"javascript:advanceSerach();\">高级</A></SPAN></TD>\r\n<TD style=\"WIDTH: 100%\">
+              \r\n<DIV class=ytb-spacer id=ext-gen51></DIV>
+            </TD>\r\n<TD id=ext-gen72>\r\n<TABLE class=\"x-btn-wrap x-btn x-btn-text-icon\" id=ext-comp-1008
+                style=\"WIDTH: auto\" cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD class=x-btn-left>
+                      <I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM unselectable=\"on\"><BUTTON class=x-btn-text
+                          id=ext-gen74 style=\"BACKGROUND-IMAGE: url(/insiis/img/icon/qinkong.gif)\">清空</BUTTON></EM>
+                    </TD>\r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                  </TR>
+                </TBODY>
+              </TABLE>
+            </TD>\r\n<TD><SPAN class=ytb-sep id=ext-gen52></SPAN></TD>\r\n<TD id=ext-gen81>\r\n<TABLE class=\"x-btn-wrap
+                x-btn x-btn-text-icon \" id=ext-comp-1009 style=\"WIDTH: auto\" cellSpacing=0 cellPadding=0 border=0>
+                \r\n<TBODY>\r\n<TR>\r\n<TD class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM
+                        unselectable=\"on\"><BUTTON class=x-btn-text id=ext-gen83 style=\"BACKGROUND-IMAGE:
+                          url(/insiis/img/icon/duka.gif)\">读社保卡</BUTTON></EM></TD>\r\n<TD class=x-btn-right>
+                      <I>&nbsp;</I></TD>
+                  </TR>
+                </TBODY>
+              </TABLE>
+            </TD>
+          </TR>
+        </TBODY>
+      </TABLE>
+    </DIV>
+  </DIV>\r\n
+  <SCRIPT>\r\nvar yongduka =\"0\";\r\nfunction doReadCard(){\r\n  var cardno;\r\n  cardno = document.all('ocxObj').ReadICData(1,15,1);\r\n  if (cardno !=null) \r\n    if (cardno.length != 19)\r\n      alert(cardno);\r\n    else{\r\n\t\t//intelligentSearch_clear();\r\n\t\tintelligentSearch_collapseDetails();\r\n\t\tsetTimeout(function(){\r\n\t\t\todin.Ajax.request(contextPath+'/com/insigma/siis/local/module/common/search/GetPersonByCardIdAction.do?method=getPersonByCardId',\r\n\t\t\t                   {'cardId':cardno},\r\n\t\t\t                   intelligentSearch_setPersonDetails,\r\n\t\t\t                   null);\r\n\t\t\t      },200);    \r\n    }\r\n}\r\n\r\nvar card=\"\";\r\n\r\nfunction doReadSbCard1(){\r\n   // alert(\"11\");\r\nICCInterCtl.IC_ReadCardInfo();\r\n   var \tStatus  = ICCInterCtl.Status;\r\n   if(Status!=0){\r\n  if(Status=='-200001'){ alert(\"打开端口错误\"); return; }                            \r\n  if(Status=='-200002'){ alert(\"关闭端口错误\");  return; }                           \r\n  if(Status=='-200013'){ alert(\"CPU卡复位错误\"); return;  }                          \r\n  if(Status=='-200014'){ alert(\"CPU卡通讯错误\");  return; }                          \r\n  if(Status=='-200023'){ alert(\"CPU卡片尚未插入\"); return;  }                        \r\n  if(Status=='-200024'){ alert(\"CPU卡片尚未取出\"); return;  }                        \r\n  if(Status=='-200025'){ alert(\"CPU卡片无应答\"); return;  }                          \r\n  if(Status=='-200026'){ alert(\"CPU卡不支持该命令\"); return;  }                      \r\n  if(Status=='-200027'){ alert(\"CPU卡命令长度错误\"); return;  }                      \r\n  if(Status=='-200028'){ alert(\"CPU卡命令参数错误\"); return;  }                      \r\n  if(Status=='-200029'){ alert(\"CPU卡访问权限不满足\"); return;  }                    \r\n  if(Status=='-200030'){ alert(\"CPU卡信息校验和出错 \"); return;  }                   \r\n  if(Status=='-200060'){ alert(\"密码键盘输入错误\");return;   }                       \r\n  if(Status=='-200061'){ alert(\"密码键盘输入超时\");  return; }                       \r\n  if(Status=='-200062'){ alert(\"密码键盘输入取消\");  return; }                       \r\n  if(Status=='-200069'){ alert(\"个人密码认证失败，只允许一次出错机会\"); return;  }   \r\n  if(Status=='-200070'){ alert(\"个人密码认证失败，只允许两次出错机会\"); return;  }   \r\n  if(Status=='-200071'){ alert(\"个人密码认证失败，只允许三次出错机会\"); return;  }   \r\n  if(Status=='-200072'){ alert(\"个人密码认证失败，只允许四次出错机会\"); return;  }   \r\n  if(Status=='-200073'){ alert(\"个人密码认证失败，只允许五次出错机会\"); return;  }   \r\n  if(Status=='-200074'){ alert(\"个人密码已经锁定\"); return;  }                       \r\n  if(Status=='-200075'){ alert(\"输入密码长度错误\"); return;  }                       \r\n  if(Status=='-200076'){ alert(\"社保PSAM卡复位错误\");  return; }                     \r\n  if(Status=='-200077'){ alert(\"内部认证错误\");  return; }                           \r\n  if(Status=='-200078'){ alert(\"外部认证错误\"); return;  }                           \r\n  if(Status=='-200100'){ alert(\"动态库加载错误\"); return;  }                         \r\n                                                                                     \r\n                                                                                     \r\n     alert(\"请放入磁卡\");\r\n     return;\r\n   \r\n   }\r\n\tvar Outdata  = ICCInterCtl.OutData;\r\n \tvar cardleixing ;\r\n var cardid;\r\n\r\n   var ll =Outdata.split(\"~\");\r\n \r\n   if(ll[0]==0){//老卡\r\n  cardleixing=ll[2];\r\n  //alert(cardleixing);\r\n   }\r\n    if(ll[0]==1){//新卡\r\n   \r\n   cardleixing=ll[1];\r\n  //  alert(cardleixing);\r\n   }\r\n   yongduka='1';\r\n  // alert(cardleixing);\r\nintelligentSearch_collapseDetails();\r\n\t\tsetTimeout(function(){\r\n\t\t\todin.Ajax.request(contextPath+\"/com/insigma/siis/local/module/common/search/GetPersonByCardIdAction.do?method=getPersonByCardId&cardId=\"+cardleixing+\"\",null,\r\n\t\t\t                \r\n\t\t\t                   intelligentSearch_setPersonDetails,\r\n\t\t\t                   null);\r\n\t\t\t      },200);    \r\n}\r\n\r\n\r\nfunction doReadSbCard(){\r\n \r\n\tICCInterCtl.IC_ReadCardInfo();\r\nvar \tStatus  = ICCInterCtl.Status;\r\n\tvar Outdata  = ICCInterCtl.OutData;\r\n\t\r\n\t\r\n\t \r\n\r\n  var ErrMsg\r\n  var passWord=\"123456\";\r\n  \r\n  var port=document.all('TecsunOcx').Ts_iOpenPort();\r\n  if(port!=0){//打开读写器“0” 成功，其他不成功\r\n    ErrMsg=document.all('TecsunOcx').ErrMsg;\r\n    document.all('TecsunOcx').Ts_iClosePort();\r\n    odin.alert(ErrMsg);\r\n   \r\n    return false;\r\n  }\r\n  var flag;\r\n  flag=document.all('TecsunOcx').Ts_iReadCardNo(passWord);\r\n\r\n  //密码不是初始密码123456\r\n    \r\n   if(flag!=0){\r\n   \r\n   \r\n   if(flag==500){//未插卡\r\n     alert(document.all('TecsunOcx').ErrMsg);\r\n     document.all('TecsunOcx').Ts_iClosePort();\r\n     return false;\r\n     \r\n   }\r\n     var rs=window.showModalDialog(\"/insiis/pages/cardmgmt/cardpswmgmt/enterPassWord.jsp\",null,\"help:no;status:no;dialogWidth:30;dialogHeight:10\");\r\n     if(rs == null){//单击关闭\r\n       // document.all('TecsunOcx').Ts_iClosePort();\r\n     \treturn false;\r\n     }\r\n \r\n     if(rs!=\"1\" ){//单击确定按钮\r\n         passWord=rs;\r\n         flag=document.all('TecsunOcx').Ts_iReadCardNo(passWord);\r\n        \r\n         if(flag!=0){\r\n           ErrMsg=document.all('TecsunOcx').ErrMsg;\r\n          \r\n           document.all('TecsunOcx').Ts_iClosePort();\r\n           odin.alert(\"输入密码不对，请校验！\");\r\n          return false;\r\n         }\r\n    }else{//单击重置按钮\r\n       odin.alert(\"重置成功！\");\r\n       return false;\r\n    }\r\n    \r\n    \r\n  }\r\n  \r\n  var ReadCardMsg=document.all('TecsunOcx').ReadCardMsg;\r\n  \r\n  \r\n  \r\n  var closep=document.all('TecsunOcx').Ts_iClosePort();\r\n  \r\n  if(closep!=0){\r\n        ErrMsg=document.all('TecsunOcx').ErrMsg;\r\n        odin.alert(ErrMsg);\r\n        return false;\r\n   }\r\n   \r\n \r\n  \r\n  card=\"\"+ReadCardMsg;\r\n \r\n \r\n  intelligentSearch_collapseDetails();\r\n\t\tsetTimeout(function(){\r\n\t\t\todin.Ajax.request(contextPath+\"/com/insigma/siis/local/module/common/search/GetPersonByCardIdAction.do?method=getPersonByCardId&cardId=\"+card+\"\",null,\r\n\t\t\t                \r\n\t\t\t                   intelligentSearch_setPersonDetails,\r\n\t\t\t                   null);\r\n\t\t\t      },200);    \r\n  \r\n}\r\nfunction doChangePassWord(){\r\n   //var cardid='C001001D1';\r\n   var win = window.open(\"/insiis/pages/cardmgmt/cardpswmgmt/changePassWord.jsp?cardid=\"+card+\"\",'修改密码','status=no,toolbar=no,height=200,width=420');\r\n    win.focus();\r\n\r\n}\r\n\r\nfunction intelligentSearch_collapseDetails(){\r\n  \r\n  Ext.getCmp('intelligentSearchPersonDetailsPanel').collapse(true);\r\n}\r\n\r\nfunction intelligentSearch_setPersonDetails(response){\r\n\r\n\tvar panel = Ext.getCmp('intelligentSearchPersonDetailsPanel');\r\n\tintelligentSearchPersonDetailsTpl.overwrite(panel.body,response.data);\r\n\tsetTimeout(function(){Ext.getCmp('intelligentSearchPersonDetailsPanel').expand(true);},200);\r\n\tdisplayPhoto(response.data.aac001);\r\n\t\r\n\tcheckPersonState(response.data);\r\n\tresponse.data.yongduka=yongduka;\r\n\t\r\n\t\r\n}\r\n\r\nfunction intelligentSearch_clear(b, pressed){\r\nyongduka='0';\r\n\tExt.getCmp('intelligentSearchBox').clearValue();\r\n\tintelligentSearch_collapseDetails();\r\n\t\r\n\todin.reset();\r\n\t\r\n}\r\n\r\nfunction advanceSerach(){\r\n\tvar rs=window.showModalDialog(contextPath+\"/pages/common/openEmpInfoCommonQueryAction.do\",null,\"help:no;status:no;dialogWidth:50;dialogHeight:35\");\r\n\tif(rs){\r\n\t\todin.Ajax.request(contextPath+'/com/insigma/siis/local/module/common/search/GetPersonByIdAction.do?method=getPersonById',\r\n\t\t                   {'personId':rs.aac001},\r\n\t\t                   intelligentSearch_setPersonDetails,\r\n\t\t                   null);\r\n\t}\r\n}\r\n\r\nvar reader = new Ext.data.JsonReader({root: 'candidates',totalProperty: 'count',id: 'aac001'}, [\r\n  {name: 'aac001'},\r\n  {name: 'eac001'},\r\n  {name: 'aae135'},\r\n  {name: 'aac003'},\r\n  {name: 'aac004'},\r\n  {name: 'aac006'}\r\n]);\r\n\r\nvar intelligentSearchDataStore = new Ext.data.Store({url:'/insiis/com/insigma/siis/local/module/common/search/SearchPersonAction.do?method=searchPerson',reader: reader});\r\n var intelligentSearchCandidateTpl = new Ext.XTemplate(\r\n\t'<tpl for=\".\"><div class=\"search-item\" style=\"width=400px\">',\r\n\t'<p><span class=\"listname\">{aac003}</span>,<span class=\"listsex\">{aac004}</span>,&nbsp;{eac001},{aae135},',\r\n\t'<span class=\"listnormal\">{aac006}</span></p>',\r\n\t'</div></tpl>'\r\n); \r\n var intelligentSearchPersonDetailsTpl = new Ext.XTemplate(\r\n    '<table>',\r\n    '<tr><td valign=\"top\">',\r\n\t'<div style=\"float:left;clear:both;margin-left:3px;\"><div><p><span class=\"psinfo_name\"><span id=\"t_aac003\">{aac003}</span></span><span class=\"psinfo_brief\">&nbsp;<span id=\"t_aac004\">{aac004Name}</span>,社保编码&nbsp;<span id=\"t_eac001\">{eac001}</span>,&nbsp;<span id=\"t_aaa029\">{aaa029Name}</span>&nbsp;<span id=\"t_aae135\">{aae135}</span>,',\r\n\t'&nbsp;&nbsp;<span id=\"t_aac006\">{aac006s}</span>&nbsp;出生,&nbsp;<span id=\"t_aac007\">{aac007s}</span>&nbsp;参加工作,&nbsp;<span id=\"t_aac012\">个人身份&nbsp;{aac012Name}</span>,<span>',\r\n\t'&nbsp;在保险种&nbsp;[',\r\n\t'<tpl for=\"insurances\">',\r\n\t'&nbsp;{aae140_value}',\r\n\t'</tpl>',\r\n\t'&nbsp;]',\r\n\t'&nbsp;</span><span id=\"link\"><a href=javascript:loadPersonPage(\"{aac001}\");>详细信息</a></span>',\r\n\t'</span></div>',\r\n\t'<div style=\"margin-top:3px\">',\r\n\t'<span class=\"psinfo_title\">参保单位:</span>',\r\n\t'<span class=\"psinfo_data\">',\r\n\t'<tpl for=\"corps\">',\r\n\t'<a href=javascript:loadOrgPage(\"{aab001}\");>{aab004}</a>&nbsp;',\r\n\t'</tpl>',\r\n\t'</span>',\r\n\t'</div>',\r\n\t'</div>',\r\n\t'</td>',\r\n\t'<td width=\"57\">',\r\n\t'<img  id=\"czrkxp\"  width=\"57\" alt=\"无照片\"  height=\"70\"/>',\r\n\t'</td></tr>',\r\n\t'</table>',\r\n\t{\r\n     hasInsurances: function(insurances){\r\n         return insurances[0] != null;\r\n     }\r\n\t}\r\n);\r\n////////////////调用单位综合查询///////////////////////////////\r\nfunction loadOrgPage(aab001){\r\n  \tvar tabs=top.main.tabs;\r\n\tvar aid=\"737cbc96cc4e0051161145b2bf0b6fa5\";  \t   \r\n\tvar tab=tabs.getItem(aid);\r\n\tif (tab){tabs.remove(tab);}\r\n    odin.loadPageInTab(\"737cbc96cc4e0051161145b2bf0b6fa5\",\"/pages/organizationmgmt/archivequery/OpenArchiveQueryAction.do?orgid=\"+aab001+\"\",false,\"\");\r\n}\r\n/////////////////调用人员综合查询///////////////////////////////////////\r\nfunction loadPersonPage(aac001){\r\n    var tabs=top.main.tabs;\r\n    var aid=\"4028c7be16f518780116f51fe87f0006\";  \t   \r\n  \tvar tab=tabs.getItem(aid);\r\n  \tif (tab){tabs.remove(tab);}\r\n    odin.loadPageInTab(\"4028c7be16f518780116f51fe87f0006\",\"/pages/insuredmgmt/archivequery/OpenArchiveQueryAction.do?aac001=\"+aac001+\"\",false,\"\");\r\n}\r\nfunction displayPhoto(aac001){\r\n  document.all.czrkxp.src=contextPath+\"/com/insigma/siis/local/module/common/search/PhotoSearchAction.do?method=findPersonPhotoInfo&&aac001=\"+aac001;\r\n}\r\n</SCRIPT>
+  \r\n<!-- 注销读写卡控件 --><!--  \r\n <object id=\"ocxObj\" style=\"display:none\" classid=\"CLSID:A00B372D-2E58-4874-B9CD-2BDC179FD821\" \r\n codebase=\"/insiis/ICCInter.ocx\">\r\n </object>\r\n <OBJECT ID=\"TecsunOcx\"\r\n   CLASSID=\"CLSID:D49BD385-AA5B-4DA3-9903-10CEDBCA3151\"\r\n   CODEBASE=\"/insiis/TecsunOcx.ocx\">\r\n</OBJECT>\r\n-->\r\n<OBJECT
+    id=ICCInterCtl codeBase=ICCInterActiveX.CAB#version=1,0,0,1 height=0 width=0 align=center
+    classid=CLSID:E1A18D2F-3C3A-496B-8A7C-2FF96AD67066></OBJECT>\r\n<DIV class=\" x-panel \"
+    id=intelligentSearchPersonDetailsPanel_panel style=\"WIDTH: auto\">\r\n<DIV class=x-panel-bwrap id=ext-gen48
+      style=\"DISPLAY: block; LEFT: auto; VISIBILITY: visible; POSITION: static; TOP: auto\">\r\n<DIV
+        class=\"x-panel-body x-panel-body-noheader\" id=ext-gen49 style=\"WIDTH: auto; HEIGHT: auto\">\r\n<TABLE>\r\n
+          <TBODY>\r\n<TR>\r\n<TD vAlign=top>\r\n<DIV style=\"CLEAR: both; FLOAT: left; MARGIN-LEFT: 3px\">\r\n<DIV>\r\n
+                    <P><SPAN class=psinfo_name><SPAN id=t_aac003>张俊卿</SPAN></SPAN><SPAN class=psinfo_brief>&nbsp;<SPAN
+                          id=t_aac004>男</SPAN>,社保编码&nbsp;<SPAN id=t_eac001>0100226085</SPAN>,&nbsp;<SPAN
+                          id=t_aaa029>公民身份证</SPAN>&nbsp;<SPAN id=t_aae135>340621196912250054</SPAN>,&nbsp;&nbsp;<SPAN
+                          id=t_aac006>1969-12-25</SPAN>&nbsp;出生,&nbsp;<SPAN
+                          id=t_aac007>2008-01-01</SPAN>&nbsp;参加工作,&nbsp;<SPAN
+                          id=t_aac012>个人身份&nbsp;企业职工</SPAN>,<SPAN>&nbsp;在保险种&nbsp;[&nbsp;]&nbsp;</SPAN><SPAN id=link><A
+                            href='javascript:loadPersonPage(\"1066259\");'>详细信息</A></SPAN></SPAN></P>
+                  </DIV>\r\n<DIV style=\"MARGIN-TOP: 3px\"><SPAN class=psinfo_title>参保单位:</SPAN><SPAN
+                      class=psinfo_data></SPAN></DIV>
+                </DIV>
+              </TD>\r\n<TD width=57><IMG id=czrkxp height=70 alt=无照片
+                  src=\"/insiis/com/insigma/siis/local/module/common/search/PhotoSearchAction.do?method=findPersonPhotoInfo&amp;&amp;aac001=1066259\"
+                  width=57></TD>
+            </TR>
+          </TBODY>
+        </TABLE>
+      </DIV>
+    </DIV>
+  </DIV>\r\n\r\n\r\n
+  <SCRIPT>Ext.onReady(function () { var intelligentSearchBar_toolbar = new Ext.Toolbar({ id: 'intelligentSearchBar', renderTo: 'toolBarDiv', items: [\r\n  new Ext.menu.TextItem('<img src=/insiis/img/icon/ry_serach.gif >人员搜索:'), \r\n  new Ext.form.ComboBox({ id: 'intelligentSearchBox', store: intelligentSearchDataStore, displayField: 'aac003', typeAhead: false, loadingText: 'Searching...', width: 350, pageSize: 50, hideTrigger: true, tpl: intelligentSearchCandidateTpl, onSelect: \r\n  function(record) { \r\n\t\t\t\t\tvar aac001 = record.data.aac001; \r\n\t\t\t\t\t\r\n\t\t\t\t\tExt.getCmp('intelligentSearchBox').collapse(); \r\n\t\t\t\t\t//intelligentSearch_clear();\t\t\t\t\t\r\n\t\t\t\t\tExt.getCmp('intelligentSearchBox').clearValue();\r\n\t\t\t\t\tintelligentSearch_collapseDetails();\r\n\t\t\t\t\tsetTimeout(function(){odin.Ajax.request(contextPath+'/com/insigma/siis/local/module/common/search/GetPersonByIdAction.do?method=getPersonById',\r\n\t\t\t\t\t                   {'personId':aac001},\r\n\t\t\t\t\t                   intelligentSearch_setPersonDetails,\r\n\t\t\t\t\t                   null);},200);\r\n\t\t\t\t\t  }\r\n  ,minChars:2,itemSelector: 'div.search-item'}),\r\n new Ext.Toolbar.Separator(),\r\n new Ext.menu.TextItem('<a href=javascript:advanceSerach();>高级</a>'),\r\n  new Ext.Toolbar.Fill(),                                                \r\n  new Ext.Toolbar.Button({cls:'x-btn-text-icon',disabled:false,handler:intelligentSearch_clear,icon:'/insiis/img/icon/qinkong.gif',text:'清空'}),\r\n \r\n \r\n  new Ext.Toolbar.Separator(),\r\n  \r\n  new Ext.Toolbar.Button({cls:'x-btn-text-icon',disabled:false,handler:doReadSbCard1,icon:'/insiis/img/icon/duka.gif',text:'读社保卡'})\r\n  \r\n]});});</SCRIPT>
+  \r\n\r\n<FORM id=ext-gen264 name=oldageTransoutApplyForm_acc
+    action=/insiis/com/insigma/siis/local/module/accoutmgmt/oldagetransoutapply/SaveAction.do?method=save method=post>
+    \r\n<TABLE width=\"100%\">\r\n<TBODY>\r\n<TR>\r\n<TD>\r\n<DIV class=x-form id=\"\">\r\n<FIELDSET class=\"x-fieldst
+                x-form-label-left\">
+                <LEGEND class=\"x-fielset-header x-unselectable\" style=\"mozuserselect: none; khtmluserselect: none\">
+                  <SPAN class=x-fieldset-header-text>转出信息</SPAN></LEGEND>\r\n<DIV class=x-fieldset-bwrap id=formdata>
+                  \r\n<DIV class=x-fieldset-body>\r\n<DIV>\r\n<TABLE id=myform1 cellSpacing=0 cellPadding=0
+                        width=\"100%\" align=center border=0>\r\n<COLGROUP>\r\n
+                          <COL width=\"10%\">\r\n
+                          <COL width=\"23.33%\">\r\n
+                          <COL width=\"10%\">\r\n
+                          <COL width=\"23.33%\">\r\n
+                          <COL width=\"10%\">\r\n
+                          <COL width=\"23.33%\">
+                        </COLGROUP>\r\n<TBODY>\r\n<TR>\r\n<TD noWrap align=right><SPAN id=eac071SpanId
+                                style=\"FONT-SIZE: 12px\">
+                                <FONT color=red>*</FONT>转移类型
+                              </SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV class=x-form-element
+                                  id=ext-gen91><INPUT id=ext-gen522 style=\"DISPLAY: none\" type=hidden
+                                    onchange=tcbfchang value=3 name=eac071 required=\"true\" label=\"转移类型\">\r\n<DIV
+                                    class=\"x-form-field-wrap \" id=ext-gen92 style=\"WIDTH: 0px\"><INPUT class=\"
+                                      x-form-text x-form-field \" id=ext-gen90 style=\"WIDTH: 157px\" onchange=tcbfchang
+                                      value=省外转出 name=eac071_combo><IMG class=\"x-form-trigger x-form-arrow-trigger \"
+                                      id=ext-gen93
+                                      src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                  </DIV>
+                                </DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=aac077SpanId style=\"FONT-SIZE:
+                                12px\">
+                                <FONT color=red>*</FONT>对方社保机构名称
+                              </SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV class=x-form-element
+                                  id=ext-gen105><INPUT class=\" x-form-text x-form-field \" id=ext-gen104 style=\"WIDTH:
+                                    157px\" maxLength=130 value=黄骅港开发区社会保险管理所 name=aac077 required=\"true\"
+                                    label=\"对方社保机构名称\">\r\n<DIV class=x-form-invalid-icon id=ext-gen485 style=\"LEFT:
+                                    159px; VISIBILITY: hidden; TOP: 0px\" qtip qclass=\"x-form-invalid-tip\"></DIV>
+                                </DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=aac076SpanId style=\"FONT-SIZE:
+                                12px\">对方单位名称</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen111><INPUT class=\" x-form-text x-form-field \"
+                                    id=ext-gen110 style=\"WIDTH: 157px\" maxLength=130 name=aac076 required=\"false\"
+                                    label=\"对方单位名称\"></DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>\r\n<TR>\r\n<TD noWrap align=right><SPAN id=eac073SpanId style=\"FONT-SIZE: 12px\">
+                                <FONT color=red>*</FONT>对方开户名
+                              </SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV class=x-form-element
+                                  id=ext-gen117><INPUT class=\" x-form-text x-form-field \" id=ext-gen116 style=\"WIDTH:
+                                    157px\" maxLength=100 value=沧州渤海新区财政局 name=eac073 required=\"true\"
+                                    label=\"对方开户名\">\r\n<DIV class=x-form-invalid-icon id=ext-gen486 style=\"LEFT:
+                                    159px; VISIBILITY: hidden; TOP: 0px\" qtip qclass=\"x-form-invalid-tip\"></DIV>
+                                </DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=aac080SpanId style=\"FONT-SIZE:
+                                12px\">
+                                <FONT color=red>*</FONT>对方开户银行名称
+                              </SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV class=x-form-element
+                                  id=ext-gen123><INPUT class=\" x-form-text x-form-field \" id=ext-gen122 style=\"WIDTH:
+                                    157px\" value=中国银行渤海新区支行 name=aac080 required=\"true\" label=\"对方开户银行名称\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=aac078SpanId style=\"FONT-SIZE:
+                                12px\">
+                                <FONT color=red>*</FONT>对方银行帐号
+                              </SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV class=x-form-element
+                                  id=ext-gen129><INPUT class=\" x-form-text x-form-field \" id=ext-gen128 style=\"WIDTH:
+                                    157px\" maxLength=40 onchange=check() value=873717536308091001 name=aac078
+                                    required=\"true\" label=\"对方银行帐号\"></DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>\r\n<TR>\r\n<TD noWrap align=right><SPAN id=aac013SpanId style=\"FONT-SIZE:
+                                12px\">用工形式</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen135><INPUT style=\"DISPLAY: none\" type=hidden value=2
+                                    name=aac013 required=\"false\" label=\"用工形式\">\r\n<DIV class=x-form-field-wrap
+                                    id=ext-gen136 style=\"WIDTH: 0px\"><INPUT class=\" x-form-text x-form-field \"
+                                      id=ext-gen134 style=\"WIDTH: 157px\" value=城镇合同制 name=aac013_combo><IMG
+                                      class=\"x-form-trigger x-form-arrow-trigger \" id=ext-gen137
+                                      src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                  </DIV>
+                                </DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=aac079SpanId style=\"FONT-SIZE:
+                                12px\">对方邮编</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen149><INPUT class=\" x-form-text x-form-field \"
+                                    id=ext-gen148 style=\"WIDTH: 157px\" maxLength=6 onchange=check() value=061113
+                                    name=aac079 required=\"false\" label=\"对方邮编\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=aae160SpanId style=\"FONT-SIZE:
+                                12px\">
+                                <FONT color=red>*</FONT>变动原因
+                              </SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV class=x-form-element
+                                  id=ext-gen155><INPUT id=ext-gen503 style=\"DISPLAY: none\" type=hidden value=60
+                                    name=aae160 required=\"true\" label=\"变动原因\">\r\n<DIV class=\"x-form-field-wrap \"
+                                    id=ext-gen156 style=\"WIDTH: 0px\"><INPUT class=\" x-form-text x-form-field \"
+                                      id=ext-gen154 style=\"WIDTH: 157px\" value=统筹范围外转出 name=aae160_combo><IMG
+                                      class=\"x-form-trigger x-form-arrow-trigger \" id=ext-gen157
+                                      src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                  </DIV>
+                                </DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>\r\n<TR>\r\n<TD noWrap align=right><SPAN id=aae013SpanId style=\"FONT-SIZE:
+                                12px\">备注</SPAN>&nbsp;</TD>\r\n<TD noWrap colSpan=5>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen169><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen168 style=\"WIDTH: 97%\" maxLength=100 name=aae013 required=\"false\"
+                                    label=\"备注\"></DIV>
+                              </DIV>\r\n\r\n</TD><INPUT type=hidden value=1066259 name=aac001> <INPUT type=hidden
+                              value=张俊卿 name=aac003> <INPUT type=hidden value=0100226085 name=eac001> <INPUT type=hidden
+                              value=1941 name=aaz001> <INPUT type=hidden value=116379 name=aaz159> <INPUT type=hidden
+                              value=10 name=aae140> </TR>
+                        </TBODY>
+                      </TABLE>
+                    </DIV>
+                  </DIV>
+                </DIV>
+              </FIELDSET>
+            </DIV>\r\n<DIV class=x-form id=\"\">\r\n<FIELDSET class=\"x-fieldst x-form-label-left\">
+                <LEGEND class=\"x-fielset-header x-unselectable\" style=\"mozuserselect: none; khtmluserselect: none\">
+                  <SPAN class=x-fieldset-header-text>账户信息</SPAN></LEGEND>\r\n<DIV class=x-fieldset-bwrap id=formdata>
+                  \r\n<DIV class=x-fieldset-body>\r\n<DIV>\r\n<TABLE id=myform1 cellSpacing=0 cellPadding=0
+                        width=\"100%\" align=center border=0>\r\n<TBODY>\r\n<TR>\r\n<TD noWrap align=right><SPAN
+                                id=lastyearmoneySpanId style=\"FONT-SIZE: 12px\">上年末累计储存额(A1)</SPAN>&nbsp;</TD>\r\n<TD
+                              noWrap>\r\n<DIV class=x-form-item>\r\n<DIV class=x-form-element id=ext-gen175><INPUT
+                                    class=\" x-form-text x-form-field\" id=ext-gen174 readOnly size=10 value=6734.23
+                                    name=lastyearmoney required=\"false\" label=\"上年末累计储存额(A1)\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=lastyearpersonmoneySpanId
+                                style=\"FONT-SIZE: 12px\">其中个人部分(P1)</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV
+                                class=x-form-item>\r\n<DIV class=x-form-element id=ext-gen181><INPUT class=\"
+                                    x-form-text x-form-field\" id=ext-gen180 readOnly size=10 value=6734.23
+                                    name=lastyearpersonmoney required=\"false\" label=\"其中个人部分(P1)\"></DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>\r\n<TR>\r\n<TD noWrap align=right><SPAN id=lastyearaccrualSpanId style=\"FONT-SIZE:
+                                12px\">上年末累计储存额在本年利息(A2)</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n
+                                <DIV class=x-form-element id=ext-gen187><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen186 readOnly size=10 value=75.76 name=lastyearaccrual required=\"false\"
+                                    label=\"上年末累计储存额在本年利息(A2)\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=lastyearpersonaccrualSpanId
+                                style=\"FONT-SIZE: 12px\">其中个人部分(P2)</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV
+                                class=x-form-item>\r\n<DIV class=x-form-element id=ext-gen193><INPUT class=\"
+                                    x-form-text x-form-field\" id=ext-gen192 readOnly size=10 value=75.76
+                                    name=lastyearpersonaccrual required=\"false\" label=\"其中个人部分(P2)\"></DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>\r\n<TR>\r\n<TD noWrap align=right><SPAN id=thisyearmoneySpanId style=\"FONT-SIZE:
+                                12px\">本年本金(A3)</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen199><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen198 readOnly size=10 value=0 name=thisyearmoney required=\"false\"
+                                    label=\"本年本金(A3)\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=thisyearpersonmoneySpanId
+                                style=\"FONT-SIZE: 12px\">其中个人部分(P3)</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV
+                                class=x-form-item>\r\n<DIV class=x-form-element id=ext-gen205><INPUT class=\"
+                                    x-form-text x-form-field\" id=ext-gen204 readOnly size=10 value=0
+                                    name=thisyearpersonmoney required=\"false\" label=\"其中个人部分(P3)\"></DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>
+                          <!--  \r\n\t\t       <tr>\t\r\n\t\t         <td nowrap align='right'><span style='font-size:12px' id='thisyearaccrualSpanId' >本年利息(A4)</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"thisyearaccrual\" maxlength=\"\" label=\"本年利息(A4)\" required=\"false\" size=\"8\" value=\"\" readonly=\"readonly\"></div></div>\r\n</td>\t\t     \r\n                 <td nowrap align='right'><span style='font-size:12px' id='thisyearpersonaccrualSpanId' >其中个人部分(P4)</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"thisyearpersonaccrual\" maxlength=\"\" label=\"其中个人部分(P4)\" required=\"false\" size=\"8\" value=\"\" readonly=\"readonly\"></div></div>\r\n</td>\r\n\t\t\t   </tr>\r\n\t\t\t   -->\r\n
+                          <TR>\r\n<TD noWrap align=right><SPAN id=lateryearmoneySpanId style=\"FONT-SIZE:
+                                12px\">基本养老保险基金转移个人账户总额(A=A1+A2+A3)</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV
+                                class=x-form-item>\r\n<DIV class=x-form-element id=ext-gen211><INPUT class=\"
+                                    x-form-text x-form-field\" id=ext-gen210 readOnly size=10 value=6809.99
+                                    name=lateryearmoney required=\"false\" label=\"基本养老保险基金转移个人账户总额(A=A1+A2+A3)\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=lateryearpersonmoneySpanId
+                                style=\"FONT-SIZE: 12px\">个人缴费金额小计(P=P1+P2+P3)</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV
+                                class=x-form-item>\r\n<DIV class=x-form-element id=ext-gen217><INPUT class=\"
+                                    x-form-text x-form-field\" id=ext-gen216 readOnly size=10 value=6809.99
+                                    name=lateryearpersonmoney required=\"false\" label=\"个人缴费金额小计(P=P1+P2+P3)\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=tcbfSpanId style=\"FONT-SIZE:
+                                12px\">统筹部分</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen223><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen222 onchange=tcbfchang() size=10 value=9654 name=tcbf required=\"false\"
+                                    label=\"统筹部分\"></DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>\r\n<TR>\r\n<TD noWrap align=right><SPAN id=zyzeSpanId style=\"FONT-SIZE:
+                                12px\">转移合计金额</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen229><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen228 readOnly size=10 value=16463.99 name=zyze required=\"false\"
+                                    label=\"转移合计金额\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=aic042SpanId style=\"FONT-SIZE:
+                                12px\">截止上年末累计缴费月数</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen235><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen234 readOnly size=10 value=18 name=aic042 required=\"false\"
+                                    label=\"截止上年末累计缴费月数\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=aic079SpanId style=\"FONT-SIZE:
+                                12px\">当年缴费月数</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen241><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen240 readOnly size=10 value=0 name=aic079 required=\"false\"
+                                    label=\"当年缴费月数\"></DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>\r\n<TR><INPUT style=\"COLOR: red\" type=hidden value=0 name=tzqzhys> \r\n<TD noWrap
+                              align=right><SPAN id=aae200SpanId style=\"FONT-SIZE: 12px\">视同缴费月数</SPAN>&nbsp;</TD>\r\n
+                            <TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV class=x-form-element id=ext-gen247><INPUT
+                                    class=\" x-form-text x-form-field\" id=ext-gen246 readOnly size=10 value=0
+                                    name=aae200 required=\"false\" label=\"视同缴费月数\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=eac020SpanId style=\"FONT-SIZE:
+                                12px\">本年缴费月数调整数</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen253><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen252 readOnly size=10 value=0 name=eac020 required=\"false\"
+                                    label=\"本年缴费月数调整数\"></DIV>
+                              </DIV>\r\n\r\n</TD>\r\n<TD noWrap align=right><SPAN id=lasttimeSpanId style=\"FONT-SIZE:
+                                12px\">缴费截止时间</SPAN>&nbsp;</TD>\r\n<TD noWrap>\r\n<DIV class=x-form-item>\r\n<DIV
+                                  class=x-form-element id=ext-gen259><INPUT class=\" x-form-text x-form-field\"
+                                    id=ext-gen258 readOnly size=10 value=200906 name=lasttime required=\"false\"
+                                    label=\"缴费截止时间\"></DIV>
+                              </DIV>\r\n\r\n</TD>
+                          </TR>
+                        </TBODY>
+                      </TABLE>
+                    </DIV>
+                  </DIV>
+                </DIV>
+              </FIELDSET>
+            </DIV>
+            <!--                 \t\t\r\n\t\t<div class=\"x-form\" id=\"\"><fieldset  class=\"x-fieldst x-form-label-left\"><legend class=\"x-fielset-header x-unselectable\" style=\"mozuserselect:none; khtmluserselect:none\"><span class=\"x-fieldset-header-text\">统帐前账户</span></legend><div class=\"x-fieldset-bwrap\" id=\"formdata\"><div class=\"x-fieldset-body\"><div> \r\n\t\t  <table border=\"0\" id=\"myform1\" align=\"center\" width=\"100%\"  cellpadding=\"0\" cellspacing=\"0\">\r\n\t\t  \t   <tr> \r\n\t\t\t     <td nowrap align='right'><span style='font-size:12px' id='a11SpanId' >93年前视同缴费月数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a11\" maxlength=\"\" label=\"93年前视同缴费月数\" required=\"false\" value=\"\"></div></div>\r\n</td>               \t\t     \r\n\t\t\t     <td nowrap align='right'><span style='font-size:12px' id='a12SpanId' >85年前7月至91年前实际缴费月数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a12\" maxlength=\"\" label=\"85年前7月至91年前实际缴费月数\" required=\"false\" value=\"\"></div></div>\r\n</td>\r\n\t\t\t   </tr>\r\n\t\t  </table>\r\n\t\t  <table border=\"0\" id=\"myform1\" align=\"center\" width=\"100%\"  cellpadding=\"0\" cellspacing=\"0\">\t\t  \r\n\t\t\t   <tr>\r\n\t\t\t     <td nowrap align='right'><span style='font-size:12px' id='a13SpanId' >93缴费月数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a13\" maxlength=\"\" label=\"93缴费月数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a14SpanId' >94缴费月数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a14\" maxlength=\"\" label=\"94缴费月数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a15SpanId' >95缴费月数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a15\" maxlength=\"\" label=\"95缴费月数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a16SpanId' >96缴费月数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a16\" maxlength=\"\" label=\"96缴费月数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a17SpanId' >97缴费月数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a17\" maxlength=\"\" label=\"97缴费月数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a18SpanId' >98缴费月数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a18\" maxlength=\"\" label=\"98缴费月数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n\t\t\t   </tr>\r\n\t\t\t   <tr>\r\n\t\t\t     <td nowrap align='right'><span style='font-size:12px' id='a19SpanId' >93缴费基数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a19\" maxlength=\"\" label=\"93缴费基数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a20SpanId' >94缴费基数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a20\" maxlength=\"\" label=\"94缴费基数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a21SpanId' >95缴费基数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a21\" maxlength=\"\" label=\"95缴费基数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a22SpanId' >96缴费基数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a22\" maxlength=\"\" label=\"96缴费基数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a23SpanId' >97缴费基数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a23\" maxlength=\"\" label=\"97缴费基数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n                 <td nowrap align='right'><span style='font-size:12px' id='a24SpanId' >98缴费基数</span>&nbsp;</td><td nowrap colspan=\"1\">\r\n<div class=\"x-form-item\"><div class=\"x-form-element\"><input type=\"text\" name=\"a24\" maxlength=\"\" label=\"98缴费基数\" required=\"false\" size=\"2\" value=\"\" disabled=\"disabled\"></div></div>\r\n</td>\r\n\t\t\t   </tr>\t\t   \r\n\t\t  </table>\r\n\t\t</div></div></div></fieldset></div> \r\n\t   -->
+          </TD>
+        </TR>
+      </TBODY>
+    </TABLE>\r\n<DIV class=\" x-tab-panel\" id=tab style=\"WIDTH: 786px\">\r\n\r\n\r\n<DIV class=\"x-tab-panel-header
+        x-unselectable\" id=ext-gen265 style=\"MozUserSelect: none; KhtmlUserSelect: none\" unselectable=\"on\">\r\n<DIV
+          class=x-tab-strip-wrap id=ext-gen269>\r\n<UL class=\"x-tab-strip x-tab-strip-top\" id=ext-gen271>\r\n<LI
+              class=\" x-tab-strip-active\" id=tab__tab2><A class=x-tab-strip-close onclick=\"return false;\"></A><A
+                class=x-tab-right onclick=\"return false;\"
+                href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"><EM
+                  class=x-tab-left><SPAN class=x-tab-strip-inner><SPAN class=\"x-tab-strip-text
+                      \">缴费指数信息</SPAN></SPAN></EM></A></LI>\r\n<LI class=x-tab-edge id=ext-gen272></LI>\r\n<DIV
+              class=x-clear id=ext-gen273></DIV>
+          </UL>
+        </DIV>\r\n<DIV class=x-tab-strip-spacer id=ext-gen270></DIV>
+      </DIV>\r\n<DIV class=x-tab-panel-bwrap id=ext-gen266>\r\n<DIV class=\"x-tab-panel-body x-tab-panel-body-top\"
+          id=ext-gen267 style=\"HEIGHT: 200px\">\r\n<DIV class=\"x-panel x-panel-noborder\" id=tab2 style=\"WIDTH:
+            784px\">\r\n<DIV class=x-panel-bwrap id=ext-gen279>\r\n<DIV class=\"x-panel-body x-panel-body-noheader
+                x-panel-body-noborder\" id=ext-gen280 style=\"WIDTH: 784px; HEIGHT: 199px\">\r\n<DIV class=tab2 id=tab2>
+                  \r\n<TABLE>\r\n<TBODY>\r\n<TR>\r\n<TD>\r\n<DIV id=gridDiv_grid3>\r\n<DIV class=\"x-panel
+                              x-grid-panel\" id=grid3 style=\"WIDTH: 784px\">\r\n<DIV class=\"x-panel-bwrap \"
+                                id=ext-gen281 style=\"POSITION: relative\">\r\n<DIV class=\"x-panel-body
+                                  x-panel-body-noheader xedit-grid\" id=ext-gen282 style=\"WIDTH: 784px; HEIGHT:
+                                  170px\">\r\n<DIV class=x-grid3 id=ext-gen294 hideFocus style=\"WIDTH: 782px; HEIGHT:
+                                    168px\">\r\n<DIV class=x-grid3-viewport id=ext-gen295>\r\n<DIV class=x-grid3-header
+                                        id=ext-gen296>\r\n<DIV class=x-grid3-header-inner id=ext-gen303 style=\"WIDTH:
+                                          782px\">\r\n<DIV class=x-grid3-header-offset>\r\n<TABLE style=\"WIDTH: 743px\"
+                                              cellSpacing=0 cellPadding=0 border=0>\r\n<THEAD>\r\n<TR
+                                                  class=x-grid3-hd-row>\r\n<TD class=\"x-grid3-hd x-grid3-cell
+                                                    x-grid3-td-numberer\" style=\"WIDTH: 23px\">\r\n<DIV
+                                                      class=\"x-grid3-hd-inner x-grid3-hd-numberer\"
+                                                      unselectable=\"on\"><A class=x-grid3-hd-btn
+                                                        href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A><IMG
+                                                        class=x-grid3-sort-icon
+                                                        src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-hd x-grid3-cell x-grid3-td-aae001\"
+                                                    style=\"WIDTH: 100px\">\r\n<DIV class=\"x-grid3-hd-inner
+                                                      x-grid3-hd-aae001\" unselectable=\"on\"><A class=x-grid3-hd-btn
+                                                        href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A>年度<IMG
+                                                        class=x-grid3-sort-icon
+                                                        src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-hd x-grid3-cell x-grid3-td-2 \"
+                                                    style=\"WIDTH: 100px\">\r\n<DIV class=\"x-grid3-hd-inner
+                                                      x-grid3-hd-2\" unselectable=\"on\"><A class=x-grid3-hd-btn
+                                                        id=ext-gen482 style=\"HEIGHT: 22px\"
+                                                        href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A>实缴缴费基数和<IMG
+                                                        class=x-grid3-sort-icon
+                                                        src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-hd x-grid3-cell x-grid3-td-3 \"
+                                                    style=\"WIDTH: 80px\">\r\n<DIV class=\"x-grid3-hd-inner
+                                                      x-grid3-hd-3\" unselectable=\"on\"><A class=x-grid3-hd-btn
+                                                        id=ext-gen481 style=\"HEIGHT: 22px\"
+                                                        href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A>缴费月数<IMG
+                                                        class=x-grid3-sort-icon
+                                                        src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-hd x-grid3-cell x-grid3-td-4\"
+                                                    style=\"WIDTH: 100px\">\r\n<DIV class=\"x-grid3-hd-inner
+                                                      x-grid3-hd-4\" unselectable=\"on\"><A class=x-grid3-hd-btn
+                                                        href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A>省年平均工资<IMG
+                                                        class=x-grid3-sort-icon
+                                                        src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-hd x-grid3-cell x-grid3-td-5\"
+                                                    style=\"WIDTH: 100px\">\r\n<DIV class=\"x-grid3-hd-inner
+                                                      x-grid3-hd-5\" unselectable=\"on\"><A class=x-grid3-hd-btn
+                                                        href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A>缴费月数调整数<IMG
+                                                        class=x-grid3-sort-icon
+                                                        src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-hd x-grid3-cell x-grid3-td-6 \"
+                                                    style=\"WIDTH: 120px\">\r\n<DIV class=\"x-grid3-hd-inner
+                                                      x-grid3-hd-6\" unselectable=\"on\"><A class=x-grid3-hd-btn
+                                                        id=ext-gen483 style=\"HEIGHT: 22px\"
+                                                        href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A>补缴历年缴费月数<IMG
+                                                        class=x-grid3-sort-icon
+                                                        src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-hd x-grid3-cell x-grid3-td-7 \"
+                                                    style=\"WIDTH: 120px\">\r\n<DIV class=\"x-grid3-hd-inner
+                                                      x-grid3-hd-7\" unselectable=\"on\"><A class=x-grid3-hd-btn
+                                                        id=ext-gen484 style=\"HEIGHT: 22px\"
+                                                        href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A>补缴历年缴费基数和<IMG
+                                                        class=x-grid3-sort-icon
+                                                        src=\"http://10.82.11.2:8080/insiis/basejs/ext/resources/images/default/s.gif\">
+                                                    </DIV>
+                                                  </TD>
+                                                </TR>
+                                              </THEAD>\r\n<TBODY></TBODY>
+                                            </TABLE>
+                                          </DIV>
+                                        </DIV>\r\n<DIV class=x-clear></DIV>
+                                      </DIV>\r\n<DIV class=x-grid3-scroller id=ext-gen297 style=\"WIDTH: 782px; HEIGHT:
+                                        144px\">\r\n<DIV class=x-grid3-body id=ext-gen298>\r\n<DIV class=\"x-grid3-row
+                                            \" style=\"WIDTH: 743px\" rowIndex=\"0\">\r\n<TABLE class=x-grid3-row-table
+                                              style=\"WIDTH: 743px\" cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>
+                                                \r\n<TR>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-numberer
+                                                    x-grid3-cell-first \" style=\"WIDTH: 23px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-numberer\"
+                                                      unselectable=\"on\">1</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-aae001 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-aae001\"
+                                                      unselectable=\"on\">2008</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-2 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-2\" unselectable=\"on\">
+                                                      48416</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-3 \"
+                                                    style=\"WIDTH: 80px\" tabIndex=0>\r\n<DIV class=\"x-grid3-cell-inner
+                                                      x-grid3-col-3\" unselectable=\"on\">12</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-4 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-4\" unselectable=\"on\">
+                                                      24603</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-5 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-5\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-6 \"
+                                                    style=\"WIDTH: 120px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-6\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-7
+                                                    x-grid3-cell-last \" style=\"WIDTH: 120px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-7\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>
+                                                </TR>
+                                              </TBODY>
+                                            </TABLE>
+                                          </DIV>\r\n<DIV class=\"x-grid3-row x-grid3-row-alt\" style=\"WIDTH: 743px\"
+                                            rowIndex=\"1\">\r\n<TABLE class=x-grid3-row-table style=\"WIDTH: 743px\"
+                                              cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD
+                                                    class=\"x-grid3-col x-grid3-cell x-grid3-td-numberer
+                                                    x-grid3-cell-first \" style=\"WIDTH: 23px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-numberer\"
+                                                      unselectable=\"on\">2</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-aae001 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-aae001\"
+                                                      unselectable=\"on\">2009</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-2 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-2\" unselectable=\"on\">
+                                                      32034</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-3 \"
+                                                    style=\"WIDTH: 80px\" tabIndex=0>\r\n<DIV class=\"x-grid3-cell-inner
+                                                      x-grid3-col-3\" unselectable=\"on\">6</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-4 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-4\" unselectable=\"on\">
+                                                      25918</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-5 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-5\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-6 \"
+                                                    style=\"WIDTH: 120px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-6\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-7
+                                                    x-grid3-cell-last \" style=\"WIDTH: 120px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-7\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>
+                                                </TR>
+                                              </TBODY>
+                                            </TABLE>
+                                          </DIV>\r\n<DIV class=\"x-grid3-row \" style=\"WIDTH: 743px\" rowIndex=\"2\">
+                                            \r\n<TABLE class=x-grid3-row-table style=\"WIDTH: 743px\" cellSpacing=0
+                                              cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD class=\"x-grid3-col
+                                                    x-grid3-cell x-grid3-td-numberer x-grid3-cell-first \"
+                                                    style=\"WIDTH: 23px\" tabIndex=0>\r\n<DIV class=\"x-grid3-cell-inner
+                                                      x-grid3-col-numberer\" unselectable=\"on\">3</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-aae001 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-aae001\"
+                                                      unselectable=\"on\">2010</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-2 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-2\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-3 \"
+                                                    style=\"WIDTH: 80px\" tabIndex=0>\r\n<DIV class=\"x-grid3-cell-inner
+                                                      x-grid3-col-3\" unselectable=\"on\">0</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-4 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-4\" unselectable=\"on\">
+                                                      27480</DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-5 \"
+                                                    style=\"WIDTH: 100px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-5\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-6 \"
+                                                    style=\"WIDTH: 120px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-6\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>\r\n<TD class=\"x-grid3-col x-grid3-cell x-grid3-td-7
+                                                    x-grid3-cell-last \" style=\"WIDTH: 120px\" tabIndex=0>\r\n<DIV
+                                                      class=\"x-grid3-cell-inner x-grid3-col-7\" unselectable=\"on\">0
+                                                    </DIV>
+                                                  </TD>
+                                                </TR>
+                                              </TBODY>
+                                            </TABLE>
+                                          </DIV>
+                                        </DIV><A class=x-grid3-focus id=ext-gen299 tabIndex=-1
+                                          href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\"></A>
+                                      </DIV>
+                                    </DIV>\r\n<DIV class=x-grid3-resize-marker id=ext-gen301>&nbsp;</DIV>\r\n<DIV
+                                      class=x-grid3-resize-proxy id=ext-gen302>&nbsp;</DIV>
+                                  </DIV>
+                                </DIV>
+                              </DIV>
+                            </DIV>
+                          </DIV>
+                        </TD>
+                      </TR>
+                    </TBODY>
+                  </TABLE>
+                </DIV>
+              </DIV>
+            </DIV>
+          </DIV>
+        </DIV>
+      </DIV>
+    </DIV>\r\n\r\n<INPUT style=\"DISPLAY: none\" type=hidden name=grid3Data>\r\n\r\n </FORM>\r\n\r\n\r\n<DIV
+    class=\"x-dd-drag-proxy x-dd-drop-nodrop x-grid3-col-dd\" id=ext-gen311 style=\"Z-INDEX: 15000; LEFT: -10000px;
+    VISIBILITY: hidden; POSITION: absolute; TOP: -10000px\">\r\n<DIV class=x-dd-drop-icon></DIV>\r\n<DIV
+      class=x-dd-drag-ghost id=ext-gen313></DIV>
+  </DIV>\r\n<DIV class=col-move-top id=ext-gen316>&nbsp;</DIV>\r\n<DIV class=col-move-bottom id=ext-gen317>&nbsp;</DIV>
+  <IFRAME class=ext-shim id=ext-gen390 style=\"DISPLAY: none; Z-INDEX: 10998; LEFT: 82px; VISIBILITY: visible; WIDTH:
+    158px; TOP: 179px; HEIGHT: 43px\" frameBorder=no></IFRAME>\r\n<DIV class=\"x-layer x-combo-list \" id=ext-gen325
+    style=\"Z-INDEX: 11000; LEFT: -10000px; VISIBILITY: hidden; WIDTH: 347px; POSITION: absolute; TOP: -10000px; HEIGHT:
+    52px\">\r\n<DIV class=x-combo-list-inner id=ext-gen327 style=\"WIDTH: 345px; HEIGHT: auto\">\r\n<DIV
+        class=\"search-item x-combo-selected\" style=\"WIDTH: 400px\" viewIndex=\"0\">\r\n<P><SPAN
+            class=listname>张俊卿</SPAN>,<SPAN class=listsex>男</SPAN>,&nbsp;0100226085,340621196912250054,<SPAN
+            class=listnormal>1969-12-25</SPAN></P>
+      </DIV>
+    </DIV>\r\n<DIV class=x-combo-list-ft id=ext-gen330>\r\n<DIV class=\"x-toolbar x-small-editor\" id=ext-gen331>\r\n
+        <TABLE cellSpacing=0>\r\n<TBODY>\r\n<TR>\r\n<TD id=ext-gen332>\r\n<TABLE class=\"x-btn-wrap x-btn x-btn-icon\"
+                  id=ext-comp-1013 style=\"WIDTH: auto\" disabled cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n
+                    <TR>\r\n<TD class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM
+                          unselectable=\"on\"><BUTTON class=\"x-btn-text x-tbar-page-first\" id=ext-gen334
+                            qtip=\"第一页\">&nbsp;</BUTTON></EM></TD>\r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                    </TR>
+                  </TBODY>
+                </TABLE>
+              </TD>\r\n<TD id=ext-gen341>\r\n<TABLE class=\"x-btn-wrap x-btn x-btn-icon\" id=ext-comp-1014
+                  style=\"WIDTH: auto\" disabled cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD
+                        class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM unselectable=\"on\"><BUTTON
+                            class=\"x-btn-text x-tbar-page-prev\" id=ext-gen343 qtip=\"上一页\">&nbsp;</BUTTON></EM></TD>
+                      \r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                    </TR>
+                  </TBODY>
+                </TABLE>
+              </TD>\r\n<TD><SPAN class=ytb-sep id=ext-gen350></SPAN></TD>\r\n<TD><SPAN class=ytb-text
+                  id=ext-gen351>第</SPAN></TD>\r\n<TD><INPUT class=x-tbar-page-number id=ext-gen352 style=\"HEIGHT:
+                  18px\" size=3 value=1></TD>\r\n<TD><SPAN class=ytb-text id=ext-gen355>页 共 1 页</SPAN></TD>\r\n<TD><SPAN
+                  class=ytb-sep id=ext-gen356></SPAN></TD>\r\n<TD id=ext-gen357>\r\n<TABLE class=\"x-btn-wrap x-btn
+                  x-btn-icon\" id=ext-comp-1015 style=\"WIDTH: auto\" disabled cellSpacing=0 cellPadding=0 border=0>\r\n
+                  <TBODY>\r\n<TR>\r\n<TD class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM
+                          unselectable=\"on\"><BUTTON class=\"x-btn-text x-tbar-page-next\" id=ext-gen359
+                            qtip=\"下一页\">&nbsp;</BUTTON></EM></TD>\r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                    </TR>
+                  </TBODY>
+                </TABLE>
+              </TD>\r\n<TD id=ext-gen366>\r\n<TABLE class=\"x-btn-wrap x-btn x-btn-icon\" id=ext-comp-1016
+                  style=\"WIDTH: auto\" disabled cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD
+                        class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM unselectable=\"on\"><BUTTON
+                            class=\"x-btn-text x-tbar-page-last\" id=ext-gen368 qtip=\"最后页\">&nbsp;</BUTTON></EM></TD>
+                      \r\n<TD class=x-btn-right><I>&nbsp;</I></TD>
+                    </TR>
+                  </TBODY>
+                </TABLE>
+              </TD>\r\n<TD><SPAN class=ytb-sep id=ext-gen375></SPAN></TD>\r\n<TD id=ext-gen376>\r\n<TABLE
+                  class=\"x-btn-wrap x-btn x-btn-icon\" id=ext-comp-1017 style=\"WIDTH: auto\" cellSpacing=0
+                  cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD
+                        class=x-btn-center><EM unselectable=\"on\"><BUTTON class=\"x-btn-text x-tbar-loading\"
+                            id=ext-gen378 qtip=\"刷新\">&nbsp;</BUTTON></EM></TD>\r\n<TD class=x-btn-right><I>&nbsp;</I>
+                      </TD>
+                    </TR>
+                  </TBODY>
+                </TABLE>
+              </TD>
+            </TR>
+          </TBODY>
+        </TABLE>
+      </DIV>
+    </DIV>
+  </DIV>\r\n<DIV class=x-window-proxy id=ext-gen445 style=\"DISPLAY: none\"></DIV>\r\n<DIV class=ext-el-mask
+    id=ext-gen446 style=\"DISPLAY: none; Z-INDEX: 9000; WIDTH: 786px; HEIGHT: 630px\"></DIV>\r\n<DIV class=\"x-window
+    x-window-plain x-window-dlg\" id=ext-comp-1019 style=\"DISPLAY: block; Z-INDEX: 9003; LEFT: -10000px; VISIBILITY:
+    hidden; WIDTH: 200px; POSITION: absolute; TOP: -10000px\">\r\n<DIV class=x-window-tl>\r\n<DIV class=x-window-tr>\r\n
+        <DIV class=x-window-tc>\r\n<DIV class=\"x-window-header x-unselectable x-window-draggable\" id=ext-gen401
+            style=\"MozUserSelect: none; KhtmlUserSelect: none\" unselectable=\"on\">\r\n<DIV class=\"x-tool
+              x-tool-close \" id=ext-gen449 style=\"DISPLAY: block\">&nbsp;</DIV><SPAN class=x-window-header-text
+              id=ext-gen447>提示</SPAN></DIV>
+        </DIV>
+      </DIV>
+    </DIV>\r\n<DIV class=x-window-bwrap id=ext-gen402>\r\n<DIV class=x-window-ml>\r\n<DIV class=x-window-mr>\r\n<DIV
+            class=x-window-mc>\r\n<DIV class=x-window-body id=ext-gen403 style=\"WIDTH: 188px; HEIGHT: auto\">\r\n<DIV
+                id=ext-gen456>\r\n<DIV class=\"ext-mb-icon x-hidden\" id=ext-gen457></DIV>\r\n<DIV class=ext-mb-content>
+                  <SPAN class=ext-mb-text id=ext-gen458>转出前是否维护人员的养老指数？</SPAN><BR><INPUT class=ext-mb-input
+                    id=ext-gen459 style=\"DISPLAY: none\"><TEXTAREA class=ext-mb-textarea id=ext-gen461 style=\"DISPLAY:
+                    none\"></TEXTAREA></DIV>\r\n<DIV class=\"x-progress-wrap x-hide-display\" id=ext-comp-1024
+                  style=\"WIDTH: auto; HEIGHT: auto\">\r\n<DIV class=x-progress-inner>\r\n<DIV class=x-progress-bar
+                      id=ext-gen463 style=\"WIDTH: 0px; HEIGHT: 18px\">\r\n<DIV class=\"x-progress-text \" id=ext-gen464
+                        style=\"Z-INDEX: 99; WIDTH: 0px\">\r\n<DIV id=ext-gen466 style=\"WIDTH: 364px; HEIGHT: 18px\">
+                          &nbsp;</DIV>
+                      </DIV>
+                    </DIV>\r\n<DIV class=\"x-progress-text x-progress-text-back\" id=ext-gen465>\r\n<DIV id=ext-gen467
+                        style=\"WIDTH: 364px; HEIGHT: 18px\">&nbsp;</DIV>
+                    </DIV>
+                  </DIV>
+                </DIV>\r\n<DIV class=x-clear id=ext-gen468></DIV>
+              </DIV>
+            </DIV>
+          </DIV>
+        </DIV>
+      </DIV>\r\n<DIV class=x-window-bl>\r\n<DIV class=x-window-br>\r\n<DIV class=x-window-bc>\r\n<DIV
+              class=x-window-footer id=ext-gen404>\r\n<DIV class=x-panel-btns-ct>\r\n<DIV class=\"x-panel-btns
+                  x-panel-btns-center\">\r\n<TABLE cellSpacing=0>\r\n<TBODY>\r\n<TR>\r\n<TD class=x-panel-btn-td
+                          id=ext-gen407>\r\n<TABLE class=\"x-btn-wrap x-btn \" id=ext-comp-1020 style=\"WIDTH: 75px\"
+                            cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n<TR>\r\n<TD class=x-btn-left>
+                                  <I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM unselectable=\"on\"><BUTTON
+                                      class=x-btn-text id=ext-gen409>确定</BUTTON></EM></TD>\r\n<TD class=x-btn-right>
+                                  <I>&nbsp;</I></TD>
+                              </TR>
+                            </TBODY>
+                          </TABLE>
+                        </TD>\r\n<TD class=\"x-panel-btn-td x-hide-offsets\" id=ext-gen416>\r\n<TABLE class=\"x-btn-wrap
+                            x-btn\" id=ext-comp-1021 style=\"WIDTH: 75px\" cellSpacing=0 cellPadding=0 border=0>\r\n
+                            <TBODY>\r\n<TR>\r\n<TD class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM
+                                    unselectable=\"on\"><BUTTON class=x-btn-text id=ext-gen418>是</BUTTON></EM></TD>\r\n
+                                <TD class=x-btn-right><I>&nbsp;</I></TD>
+                              </TR>
+                            </TBODY>
+                          </TABLE>
+                        </TD>\r\n<TD class=\"x-panel-btn-td x-hide-offsets\" id=ext-gen425>\r\n<TABLE class=\"x-btn-wrap
+                            x-btn\" id=ext-comp-1022 style=\"WIDTH: 75px\" cellSpacing=0 cellPadding=0 border=0>\r\n
+                            <TBODY>\r\n<TR>\r\n<TD class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM
+                                    unselectable=\"on\"><BUTTON class=x-btn-text id=ext-gen427>否</BUTTON></EM></TD>\r\n
+                                <TD class=x-btn-right><I>&nbsp;</I></TD>
+                              </TR>
+                            </TBODY>
+                          </TABLE>
+                        </TD>\r\n<TD class=x-panel-btn-td id=ext-gen434>\r\n<TABLE class=\"x-btn-wrap x-btn \"
+                            id=ext-comp-1023 style=\"WIDTH: 75px\" cellSpacing=0 cellPadding=0 border=0>\r\n<TBODY>\r\n
+                              <TR>\r\n<TD class=x-btn-left><I>&nbsp;</I></TD>\r\n<TD class=x-btn-center><EM
+                                    unselectable=\"on\"><BUTTON class=x-btn-text id=ext-gen436>取消</BUTTON></EM></TD>\r\n
+                                <TD class=x-btn-right><I>&nbsp;</I></TD>
+                              </TR>
+                            </TBODY>
+                          </TABLE>
+                        </TD>
+                      </TR>
+                    </TBODY>
+                  </TABLE>\r\n<DIV class=x-clear></DIV>
+                </DIV>
+              </DIV>
+            </DIV>
+          </DIV>
+        </DIV>
+      </DIV>
+    </DIV><A class=x-dlg-focus id=ext-gen443 tabIndex=-1
+      href=\"http://10.82.11.2:8080/insiis/pages/accoutmgmt/oldagetransoutapply/OpenOldAgeTransOutApplyAction.do#\">&nbsp;</A>
+  </DIV>\r\n<DIV class=\"x-layer x-combo-list \" id=ext-gen489 style=\"Z-INDEX: 11000; LEFT: -10000px; VISIBILITY:
+    hidden; WIDTH: 157px; POSITION: absolute; TOP: -10000px; HEIGHT: 302px\">\r\n<DIV class=x-combo-list-inner
+      id=ext-gen491 style=\"WIDTH: 155px; HEIGHT: 300px\">\r\n<DIV class=\"x-combo-list-item \" _nodup=\"30804\"
+        viewIndex=\"0\">招工</DIV>\r\n<DIV class=\"x-combo-list-item \" _nodup=\"30804\" viewIndex=\"1\">组织分配</DIV>\r\n
+      <DIV class=\"x-combo-list-item \" _nodup=\"30804\" viewIndex=\"2\">调入</DIV>\r\n<DIV class=\"x-combo-list-item \"
+        _nodup=\"30804\" viewIndex=\"3\">城建制转入</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"4\">
+        自谋职业</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"5\">其他增加</DIV>\r\n<DIV
+        class=x-combo-list-item _nodup=\"30804\" viewIndex=\"6\">招工再参保</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"7\">调入再参保</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"8\">
+        城建制转入再参保</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"9\">自谋职业再参保</DIV>\r\n<DIV
+        class=x-combo-list-item _nodup=\"30804\" viewIndex=\"10\">其他再参保增加</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"11\">统筹范围外转入</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\"
+        viewIndex=\"12\">统筹范围内转入</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"13\">企业之间</DIV>\r\n
+      <DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"14\">企业转机关事业</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"15\">企业转自谋职业</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\"
+        viewIndex=\"16\">机关事业之间</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"17\">机关事业转企业</DIV>
+      \r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"18\">机关事业转自谋职业</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"19\">自谋职业进企业</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\"
+        viewIndex=\"20\">自谋职业进机关事业</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"21\">合同期满解除合同
+      </DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"22\">调出</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"23\">城建制转出</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"24\">
+        参军、上学</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"25\">开除、除名、自动离职</DIV>\r\n<DIV
+        class=x-combo-list-item _nodup=\"30804\" viewIndex=\"26\">辞退、辞职</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"27\">劳教、劳改</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"28\">
+        退休停止缴费</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"29\">其它中断</DIV>\r\n<DIV
+        class=x-combo-list-item _nodup=\"30804\" viewIndex=\"30\">企业破产、改制</DIV>\r\n<DIV class=\"x-combo-list-item \"
+        _nodup=\"30804\" viewIndex=\"31\">失业登记</DIV>\r\n<DIV class=\"x-combo-list-item x-combo-selected\"
+        _nodup=\"30804\" viewIndex=\"32\">统筹范围外转出</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\"
+        viewIndex=\"33\">外来务工一次性退还</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"34\">统筹范围内转出</DIV>
+      \r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"35\">在职死亡</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"36\">出国定居</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"37\">
+        其他一次性支付</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"38\">外来务工一次性退还</DIV>\r\n<DIV
+        class=x-combo-list-item _nodup=\"30804\" viewIndex=\"39\">其他终止</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"40\">退休一次性支付</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\"
+        viewIndex=\"41\">手册合并</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"42\">离退休、退职</DIV>\r\n
+      <DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"43\">居保转退</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"44\">在职档案补建</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\"
+        viewIndex=\"45\">双缴双保缴费</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"46\">重复参保
+        按浙劳社厅字(2007)139号文件</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"47\">根据有关政策规定减免部分社保费</DIV>
+      \r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"48\">其他</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"49\">土保申报</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"50\">
+        土保参保</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"51\">土保审核未通过</DIV>\r\n<DIV
+        class=x-combo-list-item _nodup=\"30804\" viewIndex=\"52\">出国（土保）</DIV>\r\n<DIV class=x-combo-list-item
+        _nodup=\"30804\" viewIndex=\"53\">土保转出</DIV>\r\n<DIV class=x-combo-list-item _nodup=\"30804\" viewIndex=\"54\">
+        土保转养老</DIV>
+    </DIV>
+  </DIV>\r\n<DIV class=x-ie-shadow id=ext-gen391 style=\"DISPLAY: none; Z-INDEX: 10999; FILTER:
+    progid:DXImageTransform.Microsoft.alpha(opacity=50) progid:DXImageTransform.Microsoft.Blur(pixelradius=4); LEFT:
+    82px; WIDTH: 158px; TOP: 179px; HEIGHT: 43px\"></DIV>\r\n<DIV class=\"x-layer x-combo-list \" id=ext-gen508
+    style=\"Z-INDEX: 11000; LEFT: -10000px; VISIBILITY: hidden; WIDTH: 157px; POSITION: absolute; TOP: -10000px; HEIGHT:
+    44px\">\r\n<DIV class=x-combo-list-inner id=ext-gen510 style=\"WIDTH: 155px; HEIGHT: auto\">\r\n<DIV
+        class=\"x-combo-list-item \" _nodup=\"30805\" viewIndex=\"0\">省内转出</DIV>\r\n<DIV class=\"x-combo-list-item
+        x-combo-selected\" _nodup=\"30805\" viewIndex=\"1\">省外转出</DIV>
+    </DIV>
+  </DIV>
+</BODY>
+
+</HTML>

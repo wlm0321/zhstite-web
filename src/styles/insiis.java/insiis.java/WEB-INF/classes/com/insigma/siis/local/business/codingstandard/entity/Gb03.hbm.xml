@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class
+		name="com.insigma.siis.local.business.codingstandard.entity.Gb03"
+		table="GB03">
+		<id name="gac000" type="java.lang.Long">
+			<column name="GAC000" length="20" />
+			<generator class="assigned" />
+		</id>
+		<property name="gac001" type="java.lang.String">
+			<column name="GAC001" length="50">
+				<comment>鍖讳繚鑽笀浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gac002" type="java.lang.String">
+			<column name="GAC002" length="50">
+				<comment>濮撳悕</comment>
+			</column>
+		</property>
+		<property name="gac003" type="java.lang.String">
+			<column name="GAC003" length="300">
+				<comment>鍖荤枟鏈烘瀯鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gac004" type="java.lang.String">
+			<column name="GAC004" length="30">
+				<comment>鎬у埆</comment>
+			</column>
+		</property>
+		<property name="gac005" type="java.lang.String">
+			<column name="GAC005" length="300">
+				<comment>璇佷欢绫诲瀷</comment>
+			</column>
+		</property>
+		<property name="gac006" type="java.lang.String">
+			<column name="GAC006" length="50">
+				<comment>璇佷欢鍙风爜</comment>
+			</column>
+		</property>
+		<property name="gac007" type="java.lang.String">
+			<column name="GAC007" length="100">
+				<comment>浜哄憳鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gac008" type="java.lang.String">
+			<column name="GAC008" length="100">
+				<comment>鎵т笟鍦板尯</comment>
+			</column>
+		</property>
+		<property name="gac009" type="java.lang.String">
+			<column name="GAC009" length="50">
+				<comment>鎵т笟绫诲埆</comment>
+			</column>
+		</property>
+		<property name="gac010" type="java.lang.String">
+			<column name="GAC010" length="100">
+				<comment>鎵т笟鑼冨洿</comment>
+			</column>
+		</property>
+		<property name="gac011" type="java.lang.String">
+			<column name="GAC011" length="300">
+				<comment>鎵т笟鍗曚綅</comment>
+			</column>
+		</property>
+		<property name="gac012" type="java.lang.String">
+			<column name="GAC012" length="100">
+				<comment>娉ㄥ唽璇佸彿</comment>
+			</column>
+		</property>
+		<property name="gac013" type="java.lang.String">
+			<column name="GAC013" length="100">
+				<comment>璧勬牸璇佸彿</comment>
+			</column>
+		</property>
+		<property name="gac014" type="java.lang.String">
+			<column name="GAC014" length="50">
+				<comment>娉ㄥ唽鏃ユ湡</comment>
+			</column>
+		</property>
+		<property name="gac015" type="java.lang.String">
+			<column name="GAC015" length="50">
+				<comment>鏈夋晥鏈熻嚦</comment>
+			</column>
+		</property>
+		<property name="gac016" type="java.lang.String">
+			<column name="GAC016" length="50">
+				<comment>璧勬牸璇佷功绫诲埆</comment>
+			</column>
+		</property>
+		<property name="gac017" type="java.lang.String">
+			<column name="GAC017" length="50">
+				<comment>淇＄敤绛夌骇</comment>
+			</column>
+		</property>
+		<property name="gac018" type="java.lang.String">
+			<column name="GAC018" length="50">
+				<comment>杩濊琛屼负</comment>
+			</column>
+		</property>
+		<property name="gac019" type="java.lang.String">
+			<column name="GAC019" length="50">
+				<comment>鎵т笟鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gac020" type="java.lang.String">
+			<column name="GAC020" length="50">
+				<comment>鍚堝悓璧峰鏃堕棿</comment>
+			</column>
+		</property>
+		<property name="gac021" type="java.lang.String">
+			<column name="GAC021" length="50">
+				<comment>鍚堝悓鎴鏃堕棿</comment>
+			</column>
+		</property>
+		<property name="gac022" type="java.lang.String">
+			<column name="GAC022" length="50">
+				<comment>褰撳墠瀹℃牳鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gac023" type="java.lang.String">
+			<column name="GAC023" length="50">
+				<comment>鍏ュ簱鐘舵€?/comment>
+			</column>
+		</property>
+	</class>
+</hibernate-mapping>
+

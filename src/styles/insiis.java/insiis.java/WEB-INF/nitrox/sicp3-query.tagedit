@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="GB2312"?>
+
+<tag-edit>
+  <dialog-info kind="insert-modify">
+       <field-group>
+      <field name="topic">
+        <display-name>topic</display-name>
+      </field>
+      <field name="action">
+        <display-name>action</display-name>
+      </field>
+       <field name="notitle">
+        <display-name>notitle</display-name>
+      </field>     
+     </field-group>
+  </dialog-info>
+</tag-edit>

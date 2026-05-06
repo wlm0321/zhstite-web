@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class
+		name="com.insigma.siis.local.business.codingstandard.entity.Gb04"
+		table="GB04">
+		<id name="gad000" type="java.lang.Long">
+			<column name="GAD000" length="20" />
+			<generator class="assigned" />
+		</id>
+		<property name="gad001" type="java.lang.String">
+			<column name="GAD001" length="300">
+				<comment>鍖讳繚鍖诲笀浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gad002" type="java.lang.String">
+			<column name="GAD002" length="300">
+				<comment>濮撳悕</comment>
+			</column>
+		</property>
+		<property name="gad003" type="java.lang.String">
+			<column name="GAD003" length="300">
+				<comment>鍖荤枟鏈烘瀯鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gad004" type="java.lang.String">
+			<column name="GAD004" length="30">
+				<comment>鎬у埆</comment>
+			</column>
+		</property>
+		<property name="gad005" type="java.lang.String">
+			<column name="GAD005" length="300">
+				<comment>璇佷欢绫诲瀷</comment>
+			</column>
+		</property>
+		<property name="gad006" type="java.lang.String">
+			<column name="GAD006" length="50">
+				<comment>璇佷欢鍙风爜</comment>
+			</column>
+		</property>
+		<property name="gad007" type="java.lang.String">
+			<column name="GAD007" length="100">
+				<comment>浜哄憳鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gad008" type="java.lang.String">
+			<column name="GAD008" length="100">
+				<comment>鍖诲笀璧勬牸璇佷功缂栫爜</comment>
+			</column>
+		</property>
+		<property name="gad009" type="java.lang.String">
+			<column name="GAD009" length="50">
+				<comment>鍖诲笀鎵т笟璇佷功缂栫爜</comment>
+			</column>
+		</property>
+		<property name="gad010" type="java.lang.String">
+			<column name="GAD010" length="500">
+				<comment>鎵т笟鍖荤枟鏈烘瀯鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gad011" type="java.lang.String">
+			<column name="GAD011" length="100">
+				<comment>鎵т笟绫诲埆</comment>
+			</column>
+		</property>
+		<property name="gad012" type="java.lang.String">
+			<column name="GAD012" length="100">
+				<comment>鎵т笟鑼冨洿</comment>
+			</column>
+		</property>
+		<property name="gad013" type="java.lang.String">
+			<column name="GAD013" length="100">
+				<comment>鎵т笟绾у埆</comment>
+			</column>
+		</property>
+		<property name="gad014" type="java.lang.String">
+			<column name="GAD014" length="50">
+				<comment>涓撲笟鎶€鏈亴鍔?/comment>
+			</column>
+		</property>
+		<property name="gad015" type="java.lang.String">
+			<column name="GAD015" length="100">
+				<comment>淇＄敤绛夌骇</comment>
+			</column>
+		</property>
+		<property name="gad016" type="java.lang.String">
+			<column name="GAD016" length="50">
+				<comment>杩濊琛屼负</comment>
+			</column>
+		</property>
+		<property name="gad017" type="java.lang.String">
+			<column name="GAD017" length="50">
+				<comment>鎵т笟鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gad018" type="java.lang.String">
+			<column name="GAD018" length="50">
+				<comment>鍚堝悓璧峰鏃堕棿</comment>
+			</column>
+		</property>
+		<property name="gad019" type="java.lang.String">
+			<column name="GAD019" length="50">
+				<comment>鍚堝悓鎴鏃堕棿</comment>
+			</column>
+		</property>
+		<property name="gad020" type="java.lang.String">
+			<column name="GAD020" length="50">
+				<comment>褰撳墠瀹℃牳鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gad021" type="java.lang.String">
+			<column name="GAD021" length="50">
+				<comment>鍏ュ簱鐘舵€?/comment>
+			</column>
+		</property>
+	</class>
+</hibernate-mapping>
+
+

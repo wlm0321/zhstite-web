@@ -1,0 +1,33 @@
+﻿/*=======icons def============*/
+.iconToolBarBtnSave{
+	background-image:url("/insiis/img/icon/save.gif") !important;
+}
+.iconToolBarBtnOpLog{
+	background-image:url("/insiis/img/icon/oplog.gif") !important;
+}
+.iconToolBarBtnAdd{
+	background-image:url("/insiis/img/icon/add.gif") !important;
+}
+.iconToolBarBtnRemove{
+	background-image:url("/insiis/img/icon/remove.gif") !important;
+}
+.iconToolBarBtnClose{
+	background-image:url("/insiis/img/icon/close.gif") !important;
+}
+.iconToolBarBtnCompute{
+	background-image:url("/insiis/img/icon/compute.gif") !important;
+}
+.iconToolBarBtnAdvanced{
+	background-image:url("/insiis/img/icon/advanced.gif") !important;
+}
+.iconToolBarBtnQuery{
+	background-image:url("/insiis/img/icon/query.gif") !important;
+}
+.iconToolBarBtnClearall{
+	background-image:url("/insiis/img/icon/clearall.gif") !important;
+}
+.iconToolBarBtnPrint{
+	background-image:url("/insiis/img/icon/print.gif") !important;
+}
+
+

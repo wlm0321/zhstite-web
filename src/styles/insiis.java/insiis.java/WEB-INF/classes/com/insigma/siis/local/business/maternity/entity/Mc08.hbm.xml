@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.maternity.entity.Mc08" table="MC08"> 
+        <id name="aaz002" type="java.lang.Long">
+            <column name="AAZ002" precision="16" scale="0" />
+                <generator class="assigned" />
+        </id>
+        <property name="aaz217" type="java.lang.Long">
+            <column name="AAZ217" precision="16" scale="0" >
+                <comment>浣忛櫌鐧昏娴佹按鍙?/comment>
+            </column>
+        </property>
+        <property name="akc190" type="java.lang.String">
+            <column name="AKC190" length="20" >
+                <comment>浣忛櫌鍙?/comment>
+            </column>
+        </property>
+        <property name="aaz107" type="java.lang.String">
+            <column name="AAZ107" length="20" >
+                <comment>鍖婚櫌缂栫爜</comment>
+            </column>
+        </property>
+        <property name="aka130" type="java.lang.String">
+            <column name="AKA130" length="10" >
+                <comment>缁撶畻绫诲瀷</comment>
+            </column>
+        </property>
+        <property name="amc026" type="java.lang.String">
+            <column name="AMC026" length="30" >
+                <comment>鐢熻偛娲ヨ创绫诲瀷</comment>
+            </column>
+        </property>
+        <property name="aac001" type="java.lang.Long">
+            <column name="AAC001" precision="16" scale="0" >
+                <comment>浜哄憳ID</comment>
+            </column>
+        </property>
+        <property name="aae008" type="java.lang.String">
+            <column name="AAE008" length="50" >
+                <comment>閾惰绫诲瀷</comment>
+            </column>
+        </property>
+        <property name="aae009" type="java.lang.String">
+            <column name="AAE009" length="100" >
+                <comment>寮€鎴峰悕</comment>
+            </column>
+        </property>
+        <property name="aae010" type="java.lang.String">
+            <column name="AAE010" length="100" >
+                <comment>閾惰璐﹀彿</comment>
+            </column>
+        </property>
+        <property name="eac101" type="java.lang.String">
+            <column name="EAC101" length="20" >
+                <comment>鑱旂郴鐢佃瘽</comment>
+            </column>
+        </property>
+        <property name="aae101" type="java.lang.String">
+            <column name="AAE101" length="3" >
+                <comment>鏄惁绗﹀悎璁＄敓鏀跨瓥</comment>
+            </column>
+        </property>
+        <property name="aae036" type="java.util.Date">
+            <column name="AAE036" length="10" >
+                <comment>鎿嶄綔鏃堕棿</comment>
+            </column>
+        </property>
+        <property name="aae011" type="java.lang.String">
+            <column name="AAE011" length="30" >
+                <comment>鎿嶄綔浜?/comment>
+            </column>
+        </property>
+        <property name="aae100" type="java.lang.String">
+            <column name="AAE100" length="3" >
+                <comment>鏈夋晥鏍囧織</comment>
+            </column>
+        </property>
+        <property name="yl1" type="java.lang.String">
+            <column name="YL1" length="200" >
+                <comment>棰勭暀1</comment>
+            </column>
+        </property>
+        <property name="yl2" type="java.lang.String">
+            <column name="YL2" length="200" >
+                <comment>棰勭暀2</comment>
+            </column>
+        </property>
+        <property name="prseno" type="java.lang.Long">
+            <column name="PRSENO" precision="12" scale="0" >
+                <comment></comment>
+            </column>
+        </property>
+        <property name="gaa001" type="java.lang.String">
+            <column name="GAA001" length="50" >
+                <comment>鍖荤枟鏈烘瀯鍥藉缂栫爜</comment>
+            </column>
+        </property>
+    </class>
+</hibernate-mapping>
+
+

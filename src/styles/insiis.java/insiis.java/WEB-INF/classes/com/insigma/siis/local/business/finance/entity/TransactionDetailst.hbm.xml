@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.finance.entity.TransactionDetailst" table="TRANSACTIONDETAILS"> 
+        <id name="id" type="java.lang.Long">
+            <column name="ID" precision="16" scale="0" />
+                <generator class="assigned" />
+        </id>
+        <property name="accountNo" type="java.lang.String">
+            <column name="ACCOUNTNO" length="15" >
+                <comment>璐﹀彿</comment>
+            </column>
+        </property>
+        <property name="transferDate" type="java.util.Date">
+            <column name="TRANSFERDATE" length="10" >
+                <comment>浜ゆ槗璁拌处鏃ユ湡</comment>
+            </column>
+        </property>
+        <property name="transferFlowNo" type="java.lang.String">
+            <column name="TRANSFERFLOWNO" length="8" >
+                <comment>鍘熶氦鏄撴祦姘村彿</comment>
+            </column>
+        </property>
+        <property name="subTranFlow" type="java.lang.String">
+            <column name="SUBTRANFLOW" length="8" >
+                <comment>瀛愪氦鏄撴祦姘村彿</comment>
+            </column>
+        </property>
+        <property name="currencyType" type="java.lang.String">
+            <column name="CURRENCYTYPE" length="3" >
+                <comment>甯佺</comment>
+            </column>
+        </property>
+        <property name="cashFlag" type="java.lang.String">
+            <column name="CASHFLAG" length="1" >
+                <comment>閽炴眹灞炴€э細1-鐜伴挒  2-鐜版眹</comment>
+            </column>
+        </property>
+        <property name="loanFlag" type="java.lang.String">
+            <column name="LOANFLAG" length="1" >
+                <comment>鍊熻捶鏍囧織锛?-鍊熸垨琛ㄥ鏀? 2-璐锋垨琛ㄥ浠?/comment>
+            </column>
+        </property>
+        <property name="transferSum" type="java.lang.Double">
+            <column name="TRANSFERSUM" precision="16" scale="2" >
+                <comment>浜ゆ槗閲戦锛氬浜庝綑棰濈粨杞褰? 涓轰綑棰濈粨杞棩鏈熺殑鏃ュ浣欓</comment>
+            </column>
+        </property>
+        <property name="balance" type="java.lang.Double">
+            <column name="BALANCE" precision="16" scale="2" >
+                <comment>浜ゆ槗浣欓</comment>
+            </column>
+        </property>
+        <property name="vouchersNo" type="java.lang.String">
+            <column name="VOUCHERSNO" length="20" >
+                <comment>鍑瘉鍙风爜</comment>
+            </column>
+        </property>
+        <property name="otherAccNo" type="java.lang.String">
+            <column name="OTHERACCNO" length="50" >
+                <comment>瀵规柟璐﹀彿</comment>
+            </column>
+        </property>
+        <property name="recAccountName" type="java.lang.String">
+            <column name="RECACCOUNTNAME" length="300" >
+                <comment>瀵规柟鎴峰悕</comment>
+            </column>
+        </property>
+        <property name="transferTime" type="java.util.Date">
+            <column name="TRANSFERTIME" length="10" >
+                <comment>浜ゆ槗鏃堕棿</comment>
+            </column>
+        </property>
+        <property name="tranChannel" type="java.lang.String">
+            <column name="TRANCHANNEL" length="2" >
+                <comment>浜ゆ槗娓犻亾</comment>
+            </column>
+        </property>
+        <property name="remark" type="java.lang.String">
+            <column name="REMARK" length="40" >
+                <comment>鐢ㄩ€?/comment>
+            </column>
+        </property>
+        <property name="remarkCode" type="java.lang.String">
+            <column name="REMARKCODE" length="10" >
+                <comment>鎽樿</comment>
+            </column>
+        </property>
+    </class>
+</hibernate-mapping>
+
+

@@ -1,0 +1,17 @@
+    <TABLE class=tableTitle>
+	  <TR>
+		<TD style="word-break:keep-all;text-align:left" align="left">
+				<nobr>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${tag.attr("label")}</TD>
+	  </TR>
+	</TABLE>
+	<table width='100%' class='queryTableInputFrame'>
+	   <tr valign='bottom'>
+	      <td width='82%'>
+	       <TABLE class='queryTableInput'>
+	       
+	   $tag.childrenSource
+	    
+	</table></td>
+	<td><table><tr><td align ='center'>
+	<input type='submit' name='method' value='²éÑ¯[Q]' class='buttonGray' />&nbsp;&nbsp;&nbsp;&nbsp;
+	<input type='button' name='method' value='ÖØÖÃ[R]' class='buttonGray'/>&nbsp;&nbsp;&nbsp;&nbsp;</td></tr></table></td></tr></table>

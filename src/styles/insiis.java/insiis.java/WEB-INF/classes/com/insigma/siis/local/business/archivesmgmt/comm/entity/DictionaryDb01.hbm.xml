@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+<class name="com.insigma.siis.local.business.archivesmgmt.comm.entity.DictionaryDb01" table="DICTIONARY_DB01">
+        <id name="dicid" type="java.lang.Long">
+            <column name="DICID" precision="16" scale="0" />
+            <generator class="assigned" />
+        </id>
+		<property column="AAA100" length="254" name="aaa100" not-null="true" type="java.lang.String"/>
+		<property column="AAA102" length="254" name="aaa102" not-null="true" type="java.lang.String"/>
+		<property column="AAA103" length="254" name="aaa103" not-null="true" type="java.lang.String"/>
+		<property column="AAE100" length="254" name="aae100" not-null="true" type="java.lang.String"/>
+</class>
+</hibernate-mapping>
+
+

@@ -1,0 +1,1754 @@
+<?xml version="1.0" encoding="GB2312"?>
+<tlei>
+<display-name>Leaf</display-name>
+<css-uri>css/gridStyle.css</css-uri>
+
+<tag name="button">
+   <display-name>button</display-name>
+   <tag-edit-uri>sicp3-button.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-button.vm</rendering-template-uri>
+	
+    <attribute name="value">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>
+
+<tag name="base">
+   <display-name>base</display-name>
+   <tag-edit-uri>sicp3-base.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-base.vm</rendering-template-uri>
+	
+    <attribute name="enterToTab">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="pageTitle">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="css">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="isDialog">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="otherJS">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>
+
+<tag name="title">
+   <display-name>title</display-name>
+   <tag-edit-uri>sicp3-title.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-title.vm</rendering-template-uri>
+	
+    <attribute name="title">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="isShowCloseButton">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="closeJs">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="actionURL">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>
+
+<tag name="query">
+   <display-name>query</display-name>
+   <tag-edit-uri>sicp3-query.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-query.vm</rendering-template-uri>
+    <attribute name="doAjax">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="ajaxAction">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="editorMeta">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="topic">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="action">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="hiddenMeta">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="bottonvalign">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="formId">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="columSum">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="notitle">
+		<value-type>boolean</value-type>
+    </attribute>
+</tag>	
+
+
+<tag name="colorquery">
+   <display-name>colorquery</display-name>
+   <tag-edit-uri>sicp3-colorquery.tagedit</tag-edit-uri>   
+   <rendering-template-uri>sicp3-colorquery.vm</rendering-template-uri>
+    <attribute name="editorMeta">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="topic">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="action">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="hiddenMeta">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="bottonvalign">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="formId">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="columSum">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="notitle">
+		<value-type>boolean</value-type>
+    </attribute>
+</tag>	
+
+<tag name="text">
+   <display-name>text</display-name>
+   <tag-edit-uri>sicp3-text.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-text.vm</rendering-template-uri>
+    <attribute name="required">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="label">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="mask">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="id">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="accesskey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="alt">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="altKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disabled">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disable">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="indexed">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="maxlength">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="name">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onEnterKeyPress">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onblur">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onchange">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="ondblclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onfocus">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onkeydown">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeypress">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeyup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousedown">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousemove">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onmouseout">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmouseover">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onmouseup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="property">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="readonly">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="size">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="style">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="styleClass">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="styleId">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="tabindex">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="title">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="titleKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="value">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>	
+
+<tag name="texteditor">
+   <display-name>texteditor</display-name>
+   <tag-edit-uri>sicp3-texteditor.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-texteditor.vm</rendering-template-uri>
+    <attribute name="required">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="id">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="mask">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="colspan">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="label">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="accesskey">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="alt">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="altKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disabled">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disable">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="indexed">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="maxlength">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="name">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onEnterKeyPress">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onblur">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onchange">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="ondblclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onfocus">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onkeydown">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeypress">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeyup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousedown">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousemove">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onmouseout">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmouseover">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onmouseup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="property">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="readonly">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="size">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="title">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="titleKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>	
+
+<tag name="colortxt">
+   <display-name>colortxt</display-name>
+   <tag-edit-uri>sicp3-colortxt.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-colortxt.vm</rendering-template-uri>
+	
+    <attribute name="value">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="color">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>
+
+
+<tag name="tabletitle">
+   <display-name>tabletitle</display-name>
+   <tag-edit-uri>sicp3-tabletitle.tagedit</tag-edit-uri>   
+   <rendering-template-uri>sicp3-tabletitle.vm</rendering-template-uri>
+    <attribute name="title">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>	
+
+<tag name="textareaeditor">
+   <display-name>textareaeditor</display-name>
+   <tag-edit-uri>sicp3-textareaeditor.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-textareaeditor.vm</rendering-template-uri>
+	
+    <attribute name="label">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="colspan">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="required">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="maxlength">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="accesskey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="alt">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="altKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="cols">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disabled">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="indexed">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="name">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onblur">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="rows">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onchange">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="ondblclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onfocus">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onkeydown">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeypress">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeyup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousedown">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousemove">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onmouseout">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmouseover">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onmouseup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="property">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="readonly">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="size">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="title">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="titleKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>
+
+
+<tag name="textarea">
+   <display-name>textarea</display-name>
+   <tag-edit-uri>sicp3-textarea.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-textarea.vm</rendering-template-uri>
+	<attribute name="inputLengthId">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="inputLengthLeftId">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="label">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="colspan">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="required">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="maxlength">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="accesskey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="alt">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="altKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="cols">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disabled">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="indexed">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="name">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onblur">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="rows">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onchange">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="ondblclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onfocus">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onkeydown">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeypress">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeyup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousedown">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousemove">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onmouseout">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmouseover">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onmouseup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="property">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="readonly">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="size">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="title">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="titleKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>
+
+<tag name="textbuttoneditor">
+   <display-name>textbuttoneditor</display-name>
+   <tag-edit-uri>sicp3-textbuttoneditor.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-textbuttoneditor.vm</rendering-template-uri>
+    <attribute name="onRbuttonclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="buttonwidthpercent">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="buttonText">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="required">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="id">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="mask">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="colspan">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="label">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="accesskey">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="alt">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="altKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disabled">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disable">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="indexed">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="maxlength">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="name">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onEnterKeyPress">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onblur">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onchange">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="ondblclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onfocus">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onkeydown">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeypress">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeyup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousedown">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousemove">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onmouseout">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmouseover">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onmouseup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="property">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="readonly">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="size">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="title">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="titleKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>
+	
+<tag name="password">
+   <display-name>password</display-name>
+   <tag-edit-uri>sicp3-password.tagedit</tag-edit-uri>   
+    <rendering-template-uri>sicp3-password.vm</rendering-template-uri>
+    <attribute name="onRbuttonclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="buttonwidthpercent">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="buttonText">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="required">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="id">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="mask">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="colspan">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="label">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="accesskey">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="alt">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="altKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disabled">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="disable">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="indexed">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="maxlength">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="name">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onEnterKeyPress">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onblur">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onchange">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="ondblclick">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onfocus">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onkeydown">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeypress">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onkeyup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousedown">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmousemove">
+		<sub-type>field-name</sub-type>
+    </attribute>
+     <attribute name="onmouseout">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="onmouseover">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="onmouseup">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="property">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="readonly">
+		<sub-type>field-name</sub-type>
+    </attribute>
+    <attribute name="size">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="title">
+		<value-type>boolean</value-type>
+    </attribute>
+    <attribute name="titleKey">
+		<sub-type>field-name</sub-type>
+    </attribute>
+</tag>
+
+
+  <tag name="grid"> 
+   <display-name>grid</display-name>
+   <tag-edit-uri>sicp3-grid.tagedit</tag-edit-uri>   
+    <rendering-template><![CDATA[
+	#set ($tagPrefix = "sicp3")    
+	#set ($grid = $tag)
+	#set ($gridlevels = ${tag.childTag("gridlevels", $tagPrefix)})
+	#set ($gridClienttemplates = ${tag.childTag("gridClienttemplates",$tagPrefix)})
+	#set ($gridBodyHeight = $grid.attr("height") - 33)
+	#set ($grid_pageSize = $grid.attrInt("pageSize")) 
+		
+##global var define    
+	#set($grid_cssClass=$grid.attr("cssClass"))
+	#set($grid_pagerStyle=$grid.attr("pagerStyle"))
+	#set($grid_width=$grid.attr("width"))
+	#set($grid_height=$grid.attr("height"))
+	#set($grid_footerCssClass=$grid.attr("footerCssClass"))
+	#set($grid_showSearchBox=$grid.attr("showSearchBox"))
+	#set($grid_pagerTextCssClass=$grid.attr("pagerTextCssClass"))
+	#set($grid_headerCssClass=$grid.attr("headerCssClass"))
+	
+	#set($gridlevel_dataCellCssClass="DataCell")
+	
+##global var define	
+
+##set template attribute 
+	#if(${grid.attr("tagTemplateId")} !="")
+		#set($tagTemplateFile=${grid.attr("tagTemplateId")})
+		#parse("templates/${tagTemplateFile}.vm")
+	#end
+##set template attribute 
+	#set($grid_width=$grid.attr("width"))
+	<TABLE class="${grid_cssClass}" id="${grid.attr("id")}_table" style="DISPLAY: inline-block; WIDTH: ${grid_width}; HEIGHT: ${grid_height}px" cellSpacing="0" cellPadding="0" border="0">
+	
+	<!-- grid header start-->
+	#if ($grid_showSearchBox=="true")
+	 <TR>
+	  <TD class="$grid_headerCssClass" id="${grid.attr("id")}_header">
+	  	<TABLE cellSpacing="0" cellPadding="0" width="100%" border="0">
+	        <TR>
+	          <TD noWrap align="left"><DIV class="$grid.attr("searchTextCssClass")">Drag a column to this area to group by it.</DIV></TD>
+	          <TD noWrap align="right"><DIV class="$grid.attr("searchTextCssClass")">Search :
+	              <INPUT onkeypress="return !Grid1.SearchCheckEnter(event)" id="${grid.attr("id")}_searchBox" onkeyup="Grid1.SearchKeyHandler(event,this);" maxLength="20" onsubmit="return false;" value="" />
+	            </DIV></TD>
+	        </TR>
+	    </TABLE></TD>
+	 </TR>
+	 #end
+	<!-- grid header end--> 
+	  <TR>
+	    <TD style="VERTICAL-ALIGN: top">
+	    <DIV id="${grid.attr("id")}_dom" style="OVERFLOW-X: auto; VERTICAL-ALIGN: top; WIDTH: ${grid.attr("width")}px; HEIGHT: ${gridBodyHeight}px">
+	<!-- gridLevels start -->
+	
+	#foreach ($gridlevel in $gridlevels.childrenTags)
+			#set ($gridcolumns = ${gridlevel.childTag("gridcolumns",$tagPrefix)})
+			
+	        <TABLE style="WIDTH: 100%" cellSpacing="0" cellPadding="0" border="0">
+	        <!-- Table header start -->
+	        #if($gridlevel.attr("showTableHeading") == "true")
+	          <TR>
+	            <TD class="$gridlevel.attr("tableHeadingCssClass")" colSpan="10">${gridClienttemplates.childTag("gridClienttemplate", $tagPrefix, "id", "TableHeadingTemplate").childrenSource}</TD>
+	          </TR>
+	        #end
+	        <!-- Table header end -->
+	        
+	        <!-- Table column header start -->
+	          <TR class="$gridlevel.attr("headingRowCssClass")" id="${grid.attr("id")}_top_head">
+	          #if($gridlevel.attr("showSelectorCells") == "true") 
+	          	<TD class="$gridlevel.attr("headingSelectorCellCssClass")" width="$gridlevel.attr("selectorCellWidth")px">
+	          	<DIV style="WIDTH: $gridlevel.attr("selectorCellWidth")px">&nbsp;</DIV>
+	          	</TD>
+	          #end	
+	          #foreach ($gridcolumn in $gridcolumns.childrenTags)
+		          #if($gridcolumn.attr("visible") != "false")
+			          #if ($gridcolumn.attr("headingCellCssClass")!="") 
+				          #set ($headingCellCssClass="HeadingCell")
+			          #else
+			          	  #set ($headingCellCssClass="HeadingCell")
+			          #end
+			            <TD  class="$headingCellCssClass"   style="WIDTH: $gridcolumn.attr("width")px"  align="$gridcolumn.attr("align")">		            
+			              #if ($gridcolumn.attr("headingImageUrl") != "")
+			              	#set ($dataCellClientTemplateId=$gridcolumn.attr("dataCellClientTemplateId"))
+			               <DIV style="OVERFLOW: hidden; WIDTH: $gridcolumn.attr("width")px; TEXT-OVERFLOW: ellipsis; TEXT-ALIGN: $gridcolumn.attr("align")">
+			               <IMG src="$gridcolumn.attr("headingImageUrl")" />
+			               </DIV>
+			              #else              
+			                <TABLE cellSpacing="0" cellPadding="0" width="100%" border="0">
+			                  <TR>
+			                    <TD class="HeadingCellText" style="WHITE-SPACE: nowrap" width="100%">#if ($gridcolumn.attr("headingText") != "") $gridcolumn.attr("headingText")#else$gridcolumn.attr("dataField")#end</TD>
+			                  </TR>
+			                </TABLE>
+			              #end  
+			            </TD>
+		            #end         
+	            #end
+	            
+	          </TR>
+	          
+			<!-- Table column header end -->
+			<!-- Table column body start -->
+	           #foreach ( $item in [1..${grid_pageSize}] )	
+	           	<TR class="$gridlevel.attr("rowCssClass")" id="${grid.attr("id")}_row_$item" >
+		          #if($gridlevel.attr("showSelectorCells") == "true") 
+			        <TD class="$gridlevel.attr("selectorCellCssClass")" width="$gridlevel.attr("selectorCellWidth")">
+			        	<DIV style="WIDTH: $gridlevel.attr("selectorCellWidth")px; TEXT-ALIGN: center">
+						&nbsp;
+			        	</DIV>
+			        </TD>
+		          #end	
+		          #foreach ($gridcolumn in $gridcolumns.childrenTags)
+			          #if($gridcolumn.attr("visible")==""||$gridcolumn.attr("visible") != "false")           	
+				           	#if ($gridcolumn.attr("dataCellCssClass")!="") 
+								#set ($dataCellCssClass="DataCell")
+						    #else
+						    	#set ($dataCellCssClass="DataCell")
+						    #end
+			            	<TD  class="mycell" >
+			            	<DIV style="PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; OVERFLOW: hidden; WIDTH: WIDTH: $gridcolumn.attr("width")px; PADDING-TOP: 0px; WHITE-SPACE: nowrap; TEXT-OVERFLOW: ellipsis; TEXT-ALIGN: $gridcolumn.attr("align")">
+			            	&nbsp;$gridcolumn.childrenSource
+			            	</DIV>
+			            	</TD>
+		              #end
+		          #end  	
+	            </TR>
+	            #end
+			<!-- Table column body end -->
+	        </TABLE>
+	#end        
+	<!-- gridLevels end -->         
+	      </DIV>
+	     </TD>
+	    <TD style="HEIGHT: 100%"></TD>
+	  </TR>
+	<!-- footer start -->  
+	#if ($grid.attr("showFooter")!= "false")
+	  <TR>
+	    <TD class="$grid_footerCssClass" id="${grid.attr("id")}_footer"><TABLE cellSpacing="0" cellPadding="0" width="100%" border="0">
+	        <TR>
+	          <TD noWrap align="left">
+	        <!-- slider pager -->  
+	        #if ($grid_pagerStyle == "Slider")
+	          <TABLE height="15" cellSpacing="5" cellPadding="0" border="0">
+	              <TR>
+	                <TD width="1"><IMG  style="CURSOR: pointer"  height="22" alt="" src="${tag.url("../../images/pager/first.gif")}" width="41" /></TD>
+	                <TD width="1"><IMG  style="CURSOR: pointer"  height="22" alt="" src="${tag.url("../../images/pager/prev.gif")}" width="41" /></TD>
+	                <TD width="150" background="${tag.url("../../images/pager/slider_bg.gif")}"><IMG style="LEFT: 0px; CURSOR: pointer; POSITION: relative" alt="" src="${tag.url("/images/pager/slider_grip.gif")}" width="9" /></TD>
+	                <TD width="1"><IMG style="CURSOR: pointer" height="22" alt="" src="${tag.url("../../images/pager/next.gif")}" width="41" /></TD>
+	                <TD width="1"><IMG style="CURSOR: pointer" height="22" alt="" src="${tag.url("../../images/pager/last.gif")}" width="41" /></TD>
+	              </TR>
+	            </TABLE>
+	         #else
+	         <!-- number pager-->
+				<DIV class="PagerText" style="WHITE-SPACE: nowrap">1&nbsp;
+					<A onclick="${grid.attr("id")}.Page(1);return false;" href="#">2</A>&nbsp;
+					<A onclick="${grid.attr("id")}.Page(2);return false;" href="#">3</A>&nbsp;
+					<A onclick="${grid.attr("id")}.Page(3);return false;" href="#">4</A>&nbsp;
+					<A onclick="${grid.attr("id")}.Page(4);return false;" href="#">5</A>&nbsp;
+					<A onclick="${grid.attr("id")}.NextPage();return false;" href="#">&gt;</A>&nbsp;...&nbsp;
+					<A onclick="${grid.attr("id")}.Page(5);return false;" href="#">Last &gt;&gt;</A>&nbsp;
+				</DIV>
+	         #end   
+	            </TD>
+	          <TD noWrap align="right">
+	          	<DIV class="$grid_pagerTextCssClass">
+	          		Page <B>1</B> of <B>7</B> (99 items) | <img src="${tag.url("../../images/arrow-g5.gif")}"/> | <img src="${tag.url("../../images/arrow-g6.gif")}"/>&nbsp;
+	          	</DIV>
+	          </TD>
+	        </TR>
+	      </TABLE></TD>
+	  </TR>
+	<!-- footer end -->
+	#end 
+	</TABLE>
+	<table>
+	<tr>
+	<td>
+	<a href="#" class="ExportAllExcel">&nbsp;</a>
+	</td>
+	</tr>
+	</table>
+	
+	]]></rendering-template>
+
+	<attribute name="pagerInfoClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="allowBatchUpdate">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="id">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="tagTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="imagesBaseUrl">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="showFooter">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="scrollBarWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="scrollBar">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="sort">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="groupBy">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="groupBySortImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="groupBySortImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="groupBySortDescendingImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="groupBySortAscendingImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="groupingNotificationTextCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="groupByTextCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="groupByCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headerCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="cssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="showHeader">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="footerCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="pagerTextCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="pagerButtonWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="pagerButtonHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="height">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="allowTextSelection">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowHorizontalScrolling">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowEditing">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowMultipleSelect">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowPaging">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoAdjustPageSize">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoCallBackOnCheckChanged">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoCallBackOnDelete">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoCallBackOnInsert">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoCallBackOnUpdate">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoPostBackOnCheckChanged">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoPostBackOnDelete">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoPostBackOnInsert">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoPostBackOnUpdate">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="autoPostBackOnSelect">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="clientSideOnAfterCallback">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnBeforeCallback">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnCallbackError">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnCheckChanged">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnDelete">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnDoubleClick">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnGroup">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnInsert">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnLoad">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnPage">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnSelect">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnSort">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientSideOnUpdate">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="collapseImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="cellSpacing">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="collapseDuration">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="collapseSlide">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="collapseTransition">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="collapseTransitionCustomFilter">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="debug">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="editOnClickSelectedItem">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="emptyGridText">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="enableViewState">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="expandImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="expandCollapseImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="expandCollapseImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="expandDuration">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="expandSlide">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="expandTransition">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="expandTransitionCustomFilter">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="fillContainer">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="groupingPageSize">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="groupings">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="indentCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="keyboardEnabled">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="indentCellWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="loadingPanelEnabled">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="loadingPanelClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="loadingPanelPosition">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="loadingPanelOffsetX">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="loadingPanelOffsetY">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="noExpandImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="onContextMenu">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="pageSize">
+		<value-type>int</value-type>
+	</attribute>
+	<attribute name="preExpandOnGroup">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="preloadLevels">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="groupingNotificationPosition">
+		<enumeration>TopLeft,TopRight,BottomLeft,BottomRight</enumeration>
+	</attribute>
+	<attribute name="pagerPosition">
+		<enumeration>TopLeft,TopRight,BottomLeft,BottomRight</enumeration>
+	</attribute>
+	<attribute name="pagerInfoPosition">
+		<enumeration>TopLeft,TopRight,BottomLeft,BottomRight</enumeration>
+	</attribute>
+	<attribute name="searchBoxPosition">
+		<enumeration>TopLeft,TopRight,BottomLeft,BottomRight</enumeration>
+	</attribute>
+	<attribute name="scrollButtonHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="scrollButtonWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="scrollBarCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="scrollGripCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="scrollHeaderCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="scrollImagesFolderUrl">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="scrollPopupClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="scrollTopBottomImagesEnabled">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="scrollTopBottomImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="scrollTopBottomImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="runningMode">
+		<enumeration>CallBack,Client,Server</enumeration>
+	</attribute>
+	<attribute name="selfReferencing">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="showSearchBox">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="searchBoxCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="searchOnKeyPress">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="searchText">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="searchTextCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="pagerStyle">
+		<enumeration>Numbered,Slider,Buttons</enumeration>
+	</attribute>
+	<attribute name="sliderPopupOffsetX">
+		<value-type>int</value-type>
+	</attribute>
+	<attribute name="sliderGripWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="sliderHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="sliderWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="sliderPopupClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="loadingPanelOffsetY">
+		<value-type>int</value-type>
+	</attribute>
+	<attribute name="treeLineImagesFolderUrl">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="treeLineImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="treeLineImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="pageCount">
+		<value-type>int</value-type>
+	</attribute>
+	<attribute name="recordCount">
+		<value-type>int</value-type>
+	</attribute>
+	<attribute name="recordOffset">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="width">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="pagerImagesFolderUrl">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="requestURI">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="groupingNotificationText">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="groupByClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="pagerButtonHoverEnabled">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="pagerButtonPadding">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="pagerButtonActiveEnabled">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="showSelectorCells">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="showTableHeading">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="insertCommandClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="editCommandClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="editFieldCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="editCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="sortImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="sortImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="sortDescendingImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="sortAscendingImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="selectedRowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="rowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="dataCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingTextCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingRowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingSelectorCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="selectorImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="selectorImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="selectorImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="selectorCellWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="selectorCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="dataKeyField">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="clientTarget">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="currentPageIndex">
+		<value-type>int</value-type>
+	</attribute>
+	<attribute name="datasource">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="bRenderScrollBar">
+		<value-type>boolean</value-type>
+	</attribute>	
+  </tag>
+  
+  <tag name="gridlevels">
+	  <display-name>gridlevels</display-name> 
+	  <rendering-template><![CDATA[
+	  ]]></rendering-template>
+  </tag>
+  
+  <tag name="gridlevel">
+   <display-name>gridlevel</display-name>  
+   <tag-edit-uri>sicp3-gridlevel.tagedit</tag-edit-uri> 
+    <rendering-template><![CDATA[
+ 
+	]]></rendering-template>
+	
+	<attribute name="tagTemplateId">
+	<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="pageQueryData">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="selectorCellsType">
+		<enumeration>checkbox</enumeration>
+	</attribute>
+	<attribute name="tableName">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="alternatingRowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="allowGrouping">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowReordering">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowSorting">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="alternatingHoverRowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="columnReorderIndicatorImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="conditionalFormats">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="dataCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="dataKeyField">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="queryInfo">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="dataMember">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="editCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="editCommandClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="editFieldCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="groupHeadingClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="groupHeadingCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingCellActiveCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingCellHoverCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingRowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingSelectorCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingTextCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="hoverRowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="indicatedSortColumn">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="indicatedSortDirection">
+		<enumeration>Descending,Ascending</enumeration>
+	</attribute>
+	<attribute name="insertCommandClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="rowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="selectedRowCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="selectorCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="selectorCellWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="selectorImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="selectorImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="selectorImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="showHeadingCells">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="showSelectorCells">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="showTableHeading">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="sortAscendingImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="sortDescendingImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="sortedDataCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="sortedHeadingCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="sortImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="sortImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="tableHeadingClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="tableHeadingCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="filterExpression">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="associateUpKeyField">
+		<sub-type>field-name</sub-type>
+	</attribute>	
+  </tag> 
+  <tag name="gridcolumn">
+   <display-name>gridcolumn</display-name>   
+   <tag-edit-uri>sicp3-gridcolumn.tagedit</tag-edit-uri>
+    <rendering-template><![CDATA[
+    ]]>
+    </rendering-template>
+
+	<attribute name="tagTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="codeName">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="mask">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="codeData">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="required">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="dispalyWhenEditing">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="align">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="allowEditing">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowGrouping">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowReordering">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="allowSorting">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="columnType">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="customEditGetExpression">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="customEditSetExpression">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="dataCellClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="dataCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="dataCellServerTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="dataField">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="dataType">
+		<enumeration>Integer,String,Decimal,Boolean,date</enumeration>
+	</attribute>
+	<attribute name="defaultSortDirection">
+		<enumeration>Descending,Ascending</enumeration>
+	</attribute>
+	<attribute name="editCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="editCellServerTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="editControlType">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="editFieldCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="fixedWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="foreignDataKeyField">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="foreignDisplayField">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="foreignTable">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="formatString">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="headingCellClientTemplateId">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="headingCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="headingGripImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="headingGripImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="headingGripImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="headingImageHeight">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="headingImageUrl">
+		<sub-type>uri</sub-type>
+	</attribute>
+	<attribute name="headingImageWidth">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="headingText">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="headingTextCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="isSearchable">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="sortedDataCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="sortedHeadingCellCssClass">
+		<sub-type>style-class</sub-type>
+	</attribute>
+	<attribute name="sortImageJustify">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="textWrap">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="visible">
+		<value-type>boolean</value-type>
+	</attribute>
+	<attribute name="width">
+		<sub-type>field-name</sub-type>
+	</attribute>
+	<attribute name="maxLengthWhenEdit">
+		<sub-type>field-name</sub-type>
+	</attribute>
+  </tag>
+    
+</tlei>

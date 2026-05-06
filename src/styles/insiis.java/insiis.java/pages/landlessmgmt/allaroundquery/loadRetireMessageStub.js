@@ -1,0 +1,10 @@
+﻿//ODA Generated JavaScript Stub for AllAroundQueryVS.java.loadRetireMessage
+//Insert following javascript code to invoke this method:
+//<script type="text/javascript" src="loadRetireMessageStub.js"></script>
+function loadRetireMessage(aac001,succfun,failfun,asynchronous,isMask){
+  var ODA_TRANSMIT_OBJECT = {};
+  ODA_TRANSMIT_OBJECT.aac001 = aac001;
+  odin.Ajax.request(contextPath+'/com/insigma/siis/local/module/landlessmgmt/allaroundquery/LoadRetireMessageAction.do?method=loadRetireMessage',
+	  			{_ODA_TRANSMIT_OBJECT:odin.encode(ODA_TRANSMIT_OBJECT)},succfun,failfun,asynchronous,isMask);
+}
+

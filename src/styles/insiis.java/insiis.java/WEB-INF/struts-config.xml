@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="gb2312"?>
+<!DOCTYPE struts-config PUBLIC "-//Apache Software Foundation//DTD Struts Configuration 1.1//EN" "http://jakarta.apache.org/struts/dtds/struts-config_1_1.dtd">
+<struts-config>
+	<form-beans>
+		<form-bean name="myForm"
+			type="com.lbs.platform.interfacexml.MyForm" />
+		<form-bean name="commonForm"
+			type="com.insigma.odin.framework.ActionFormSupport" />
+	</form-beans>
+	<global-forwards>
+		<forward contextRelative="true" name="globals"
+			path="/js/Globals.jsp" />
+		<forward contextRelative="true" name="newcss"
+			path="/css/new_default.jsp" />
+		<forward contextRelative="true" name="css"
+			path="/css/style.jsp" />
+		<forward contextRelative="true" name="menu"
+			path="/css/styleMenu.jsp" />
+		<forward contextRelative="true" name="treecss"
+			path="/css/tree.jsp" />
+		<forward contextRelative="true" name="md5" path="/js/md5.jsp" />
+		<forward contextRelative="true" name="xtree"
+			path="/js/xtree.jsp" />
+		<forward contextRelative="true" name="xmlextras"
+			path="/js/xmlextras.jsp" />
+		<forward contextRelative="true" name="xloadtree"
+			path="/js/xloadtree.jsp" />
+		<forward contextRelative="true" name="leaftree"
+			path="/js/leafTree.jsp" />
+		<forward contextRelative="true" name="maillist"
+			path="/js/mailList.jsp" />
+		<forward contextRelative="true" name="top" path="/js/top.jsp" />
+		<forward contextRelative="true" name="xtreecss"
+			path="/css/xtree.jsp" />
+		<forward contextRelative="true" name="softkeyboard"
+			path="/js/softkeyboard.jsp" />
+		<forward name="reportServlet" path="/ReportServlet" />
+	</global-forwards>
+	<action-mappings>
+		<action path="/switchAction"
+			type="org.apache.struts.actions.SwitchAction" />
+		<action name="myForm" path="/xmlAction" scope="request"
+			type="com.lbs.platform.interfacexml.TestAction">
+		</action>
+		<action path="/areaQueryAction" scope="request"
+			type="com.lbs.leaf.AreaQueryAction" />
+		<!-- 操作日志 -->
+		<action path="/sys/MDOpLogListAction"
+			forward="/sys/MDOpLogList.jsp" />
+		<action path="/sys/OpLogComplexQueryWinAction"
+			forward="/sys/OpLogComplexQueryWin.jsp" />
+		<action name="commonForm" parameter="method"
+			path="/sys/OpLogAction" scope="request"
+			type="com.insigma.odin.framework.sys.oplog.OpLogAction">
+			<forward name="oriOpLog" path="/sys/OriOpLog.jsp" />
+			<forward name="oriSource" path="/sys/OriSource.jsp" />
+		</action>
+		<!-- 分页查询 -->
+		<action path="/common/pageQueryAction" parameter="method"
+			scope="request"
+			type="com.insigma.odin.framework.comm.query.PageQueryAction" />
+		<!-- 通用查询（不分页） -->
+		<action path="/common/commQueryAction" parameter="method"
+			scope="request"
+			type="com.insigma.odin.framework.comm.query.CommQueryAction" />
+		<!-- 单据打印 -->
+		<action path="/common/billPrintAction"
+			forward="/common/billPrint.jsp" />
+		<action path="/sys/PrintAction" parameter="method"
+			scope="request"
+			type="com.insigma.odin.framework.sys.print.PrintAction" />
+		<!-- 通用报表 -->
+		<action path="/common/commonReportAction"
+			forward="/common/commonReport.jsp" />
+
+		<!-- 单位基本信息通用查询 -->
+		<action path="/pages/common/openCorpInfoCommonQueryAction"
+			forward="/pages/common/CorpInfoCommonQuery.jsp" />
+		<!-- 疾病基本信息通用查询 -->
+		<action path="/pages/common/openDiseaseInfoCommonQueryAction"
+			forward="/pages/common/DiseaseInfoCommonQuery.jsp" />
+		<!-- 药品诊疗信息通用查询 -->
+		<action path="/pages/common/openItemInfoCommonQueryAction"
+			forward="/pages/common/ItemInfoCommonQuery.jsp" />
+		<!-- 医院基本信息通用查询 -->
+		<action path="/pages/common/openHospitalInfoCommonQueryAction"
+			forward="/pages/common/HospitalInfoCommonQuery.jsp" />
+		<!-- 人员简单信息通用查询 -->
+		<action path="/pages/common/openPeopleInfoCommonQueryAction"
+			forward="/pages/common/PeopleInfoCommonQuery.jsp" />
+		<!-- 人员基本信息通用查询 -->
+		<action path="/pages/common/openEmpInfoCommonQueryAction"
+			forward="/pages/common/EmpInfoCommonQuery.jsp" />
+
+		<!-- 人员智能搜索 -->
+		<action
+			path="/com/insigma/siis/local/module/common/search/SearchPersonAction"
+			type="com.insigma.siis.local.module.common.search.SearchPersonAction"
+			parameter="method" scope="request" />
+		<action
+			path="/com/insigma/siis/local/module/common/search/GetPersonByIdAction"
+			type="com.insigma.siis.local.module.common.search.GetPersonByIdAction"
+			parameter="method" scope="request" />
+		<action
+			path="/com/insigma/siis/local/module/common/search/GetPersonByCardIdAction"
+			type="com.insigma.siis.local.module.common.search.GetPersonByCardIdAction"
+			parameter="method" scope="request" />		
+		<!-- 单位信息查询 -->
+		<action
+			path="/com/insigma/siis/local/module/common/search/GetCorpInfoByCodeAction"
+			type="com.insigma.siis.local.module.common.search.GetCorpInfoByCodeAction"
+			parameter="method" scope="request" />
+		<!-- 单位信息智能查询 -->
+		<action
+			path="/com/insigma/siis/local/module/organizationmgmt/common/OrgIntelligentSearchAction"
+			type="com.insigma.siis.local.module.organizationmgmt.common.OrgIntelligentSearchAction"
+			parameter="method" scope="request" />
+		<action
+			path="/com/insigma/siis/local/module/organizationmgmt/common/CheckTheInfoNumberIsOneAction"
+			type="com.insigma.siis.local.module.organizationmgmt.common.CheckTheInfoNumberIsOneAction"
+			parameter="method" scope="request" />
+		<action
+			path="/com/insigma/siis/local/module/organizationmgmt/common/GetOrgInfoByEab001Action"
+			type="com.insigma.siis.local.module.organizationmgmt.common.GetOrgInfoByEab001Action"
+			parameter="method" scope="request" />
+		<action
+			path="/com/insigma/siis/local/module/organizationmgmt/common/GetOrgInfoByAab030Action"
+			type="com.insigma.siis.local.module.organizationmgmt.common.GetOrgInfoByAab030Action"
+			parameter="method" scope="request" />
+		<action
+			path="/com/insigma/siis/local/module/organizationmgmt/common/GetOrgInfoByAae044Action"
+			type="com.insigma.siis.local.module.organizationmgmt.common.GetOrgInfoByAae044Action"
+			parameter="method" scope="request" />
+		<!-- 图片查询 -->		
+		<action
+			path="/com/insigma/siis/local/module/common/search/PhotoSearchAction"
+			type="com.insigma.siis.local.module.common.search.PhotoSearchAction"
+			parameter="method" scope="request" />							
+		<!-- 疾病信息模糊查询 -->	
+		<action 
+			path="/com/insigma/siis/local/module/common/search/SearchDiseaseAction" 
+			type="com.insigma.siis.local.module.common.search.SearchDiseaseAction" 
+			parameter="method" scope="request" />
+		<!-- 医院信息模糊查询 -->	
+		<action 
+			path="/com/insigma/siis/local/module/common/search/SearchHosAction" 
+			type="com.insigma.siis.local.module.common.search.SearchHosAction" 
+			parameter="method" scope="request" />
+		<!-- 疾病信息查询 -->
+		<action
+			path="/com/insigma/siis/local/module/common/search/GetDiseaseInfoByCodeAction"
+			type="com.insigma.siis.local.module.common.search.GetDiseaseInfoByCodeAction"
+			parameter="method" scope="request" />
+		<!-- 辅助器具供应商查询 -->
+		<action
+			path="/com/insigma/siis/local/module/common/search/AdisAction"
+			type="com.insigma.siis.local.module.common.search.AdisAction"
+			parameter="method" scope="request" />	
+		<!-- 工伤认定信息查询 -->
+		<action
+			path="/com/insigma/siis/local/module/common/search/RetrieveInjuryRegInfoAction"
+			type="com.insigma.siis.local.module.common.search.RetrieveInjuryRegInfoAction"
+			parameter="method" scope="request" />
+		<!-- 医疗累计信息查询 -->
+		<action
+			path="/com/insigma/siis/local/module/common/search/RetrieveMedInfoAction"
+			type="com.insigma.siis.local.module.common.search.RetrieveMedInfoAction"
+			parameter="method" scope="request" />
+		<!-- 通用审核 -->
+		<action path="/common/commonAuditAction"
+			forward="/pages/auditing/AuditingList.jsp" />
+		<action parameter="method" path="/common/auditAction"
+			scope="request"
+			type="com.insigma.odin.framework.sys.audit.AuditAction">
+			<forward name="auditSource"
+				path="/pages/auditing/auditSource.jsp">
+			</forward>
+		</action>
+	</action-mappings>
+	<message-resources null="false" parameter="ApplicationResources" />
+	<plug-in className="com.lbs.cp.plugin.CachePlugIn" />
+	<!--plug-in className="com.lbs.cp.plugin.CodeListPlugIn" /-->
+	<plug-in className="com.lbs.cp.plugin.ValidateConfigPlugIn" />
+	<plug-in className="com.insigma.odin.framework.webcontroller.OdinPlugIn" />
+	<plug-in className="com.insigma.siis.local.common.SiisPlugIn" />
+</struts-config>
+
+

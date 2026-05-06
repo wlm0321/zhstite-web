@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class
+		name="com.insigma.siis.local.business.codingstandard.entity.Gb02"
+		table="GB02">
+		<id name="gab001" type="java.lang.String">
+			<column name="GAB001" length="50" />
+			<generator class="assigned" />
+		</id>
+		<property name="gab002" type="java.lang.String">
+			<column name="GAB002" length="300">
+				<comment>闆跺敭鑽簵鍚嶇О</comment>
+			</column>
+		</property>
+		<property name="gab003" type="java.lang.String">
+			<column name="GAB003" length="50">
+				<comment>缁熶竴绀句細淇＄敤浠ｇ爜</comment>
+			</column>
+		</property>
+		<property name="gab004" type="java.lang.String">
+			<column name="GAB004" length="30">
+				<comment>娉曞畾浠ｈ〃浜?/comment>
+			</column>
+		</property>
+		<property name="gab005" type="java.lang.String">
+			<column name="GAB005" length="300">
+				<comment>娉ㄥ唽璧勬湰</comment>
+			</column>
+		</property>
+		<property name="gab006" type="java.lang.String">
+			<column name="GAB006" length="10">
+				<comment>娉曞畾浠ｈ〃浜鸿瘉浠剁被鍨?/comment>
+			</column>
+		</property>
+		<property name="gab007" type="java.lang.String">
+			<column name="GAB007" length="100">
+				<comment>娉曞畾浠ｈ〃浜鸿瘉浠跺彿</comment>
+			</column>
+		</property>
+		<property name="gab008" type="java.lang.String">
+			<column name="GAB008" length="100">
+				<comment>浣忔墍</comment>
+			</column>
+		</property>
+		<property name="gab009" type="java.lang.String">
+			<column name="GAB009" length="50">
+				<comment>鑽搧缁忚惀璁稿彲璇佸彿</comment>
+			</column>
+		</property>
+		<property name="gab010" type="java.lang.String">
+			<column name="GAB010" length="100">
+				<comment>缁忚惀鏂瑰紡</comment>
+			</column>
+		</property>
+		<property name="gab011" type="java.lang.String">
+			<column name="GAB011" length="100">
+				<comment>鍙戣瘉鏃ユ湡</comment>
+			</column>
+		</property>
+		<property name="gab012" type="java.lang.String">
+			<column name="GAB012" length="100">
+				<comment>鏈夋晥鏈熻嚦</comment>
+			</column>
+		</property>
+		<property name="gab013" type="java.lang.String">
+			<column name="GAB013" length="500">
+				<comment>缁忚惀鑼冨洿</comment>
+			</column>
+		</property>
+		<property name="gab014" type="java.lang.String">
+			<column name="GAB014" length="50">
+				<comment>浼佷笟璐熻矗浜?/comment>
+			</column>
+		</property>
+		<property name="gab015" type="java.lang.String">
+			<column name="GAB015" length="100">
+				<comment>浼佷笟璐熻矗浜鸿仈绯绘柟寮?/comment>
+			</column>
+		</property>
+		<property name="gab016" type="java.lang.String">
+			<column name="GAB016" length="50">
+				<comment>缁忚惀鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gab017" type="java.lang.String">
+			<column name="GAB017" length="50">
+				<comment>鍦板尯</comment>
+			</column>
+		</property>
+		<property name="gab018" type="java.lang.String">
+			<column name="GAB018" length="100">
+				<comment>寮€鎴烽摱琛?/comment>
+			</column>
+		</property>
+		<property name="gab019" type="java.lang.String">
+			<column name="GAB019" length="100">
+				<comment>閾惰寮€鎴峰悕绉?/comment>
+			</column>
+		</property>
+		<property name="gab020" type="java.lang.String">
+			<column name="GAB020" length="50">
+				<comment>閾惰璐﹀彿</comment>
+			</column>
+		</property>
+		<property name="gab021" type="java.lang.String">
+			<column name="GAB021" length="50">
+				<comment>鍖讳繚鑱旂郴浜?/comment>
+			</column>
+		</property>
+		<property name="gab022" type="java.lang.String">
+			<column name="GAB022" length="50">
+				<comment>鍖讳繚鑱旂郴浜虹數璇?/comment>
+			</column>
+		</property>
+		<property name="gab023" type="java.lang.String">
+			<column name="GAB023" length="50">
+				<comment>閭</comment>
+			</column>
+		</property>
+		<property name="gab024" type="java.lang.String">
+			<column name="GAB024" length="50">
+				<comment>褰撳墠瀹℃牳鐘舵€?/comment>
+			</column>
+		</property>
+		<property name="gab025" type="java.lang.String">
+			<column name="GAB025" length="50">
+				<comment>鍏ュ簱鐘舵€?/comment>
+			</column>
+		</property>
+	</class>
+</hibernate-mapping>
+
+

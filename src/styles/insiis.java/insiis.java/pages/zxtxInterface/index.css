@@ -1,0 +1,174 @@
+﻿/* CSS Document */
+body{ font-family:"微软雅黑"; margin:0; padding:0; font-size:14px; color:#333; background:#FFFFFF; }
+ul, li, h1, h2, h3, h4, h5, h6, span, p, input,pre, button,textarea {list-style: none;margin: 0; font-size:14px; padding: 0;font-weight: normal;font-family:"微软雅黑";color:#333;line-height:25px;letter-spacing:1px;}
+a {text-decoration: none; color:#000}
+a:hover{ text-decoration:none;color:#F00}
+img {border: 0;}
+em, i {font-style: normal; margin:0; padding:0;}
+.clear {clear: both;}
+.clearbox{ clear: both;}
+.lhjc_bj{ background:#FFFFFF;}
+
+
+.lhjc_main{
+	 background:#FFF;
+	 border:1px solid #96c2f1;
+	 width:100%;
+	 margin-left: 5%;
+	 margin-top : 10%;
+}
+
+.lhjc_table{
+	outline:solid 1px #0000FF;      
+	 background:#FFF;
+     width:91%;
+	 margin: 0 auto;
+	 padding-bottom:5000px;
+	   
+}
+.lhjc_logo{
+	width: 100%;
+	height: 40px;
+	text-align:right;
+}
+.lhjc_message{
+	width: 98%;
+	background:#FFF;
+	padding: 0px 5px;
+}
+.lhjc_mes{
+	width:100%;
+	margin-top:10px;
+	border-bottom:solid 1px #d2d2d2;
+}
+.lhjc_prompt{
+	width:100%;
+	margin-top:-130px;
+}
+.minor{margin-left:10px;}
+.lhjc_btn{
+	display:inline-block;
+	color: #fff; 
+	font-size: 16px;
+	padding:0 8px;
+	line-height: 32px;
+	width: 150px;
+	cursor: pointer;
+	text-align: center;
+	font-weight: 400;
+	border: 1px solid transparent;
+	background-color: #0987ff;
+	margin-top:20px;
+	margin-left:20px;
+}
+#popup{
+	width:131px;
+	border:solid 1px #d2d2d2;
+	border-radius:5px;
+	background-color:#fff;
+	padding:5px 10px;
+	margin-top:-70px;
+	margin-left:270px;
+	position:relative;
+	z-index:2;
+	opacity:0.9;
+	visibility:hidden;
+}
+
+/*核查页面*/
+.zj_other{
+	background-color: #ffffff;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 1px solid #666666;
+    width: 230px;
+}
+.hc_table {
+	width:97%;
+	border:solid 1px #f2f2f2;
+	border-collapse:collapse;
+	margin-top:15px;
+}
+.hc_table td{
+	font-size:14px;
+	padding:7px;
+	text-align:left;
+	border:solid 1px #f2f2f2;
+}
+.zj_color{background-color:#fbfbfb;}
+/*字体*/
+.subhead{
+	font-size:16px;
+	font-weight:bold;
+	color:#0987ff;
+}
+.file a{
+	color:#0987ff;
+	text-decoration:underline;
+	float:right;
+}
+.minor{
+	font-size:14px;
+	line-height:30px;
+	margin-left:27px;
+}
+.tip{
+	font-size:14px;
+	text-indent:2em;
+}
+.zj_state{color:#0987ff;}
+
+/*checkbox样式美化*/
+input[type=checkbox]:after  {
+        content: "";
+        display:block;
+        width: 12px;
+        height: 12px;
+        text-align: center;
+        line-height: 14px;
+        font-size: 14px;
+        color: #fff;
+        border: 1px solid #ddd;
+        background-color: #fff;
+        box-sizing:border-box;
+}
+input[type=checkbox]:checked:after  {
+        content: '\2714';
+        background-color: #0987ff;
+}
+label{margin-left:0px;}
+
+/*图片*/
+.img{
+	width:15px;
+	height:15px;
+	vertical-align: middle;
+}
+.zj_gs{
+	width:15px;
+	height:15px;
+}
+.zj_ts,.zj_cs{
+	width:17px;
+	height:17px;
+}
+#zj_cue{
+	width:15px;
+	height:15px;
+	vertical-align: middle;
+	margin:-1px 5px 0px 5px;
+}
+.zj_pull{
+	width:12px;
+	height:12px;
+	vertical-align: middle;
+	margin:-2px 3px;
+}
+.zj_over{
+	width:12px;
+	height:12px;
+	vertical-align: middle;
+	margin:-2px 0 0 5px;
+}
+

@@ -1,0 +1,5 @@
+	<TABLE class="navigation">
+		<TR>
+			<TD><img src='/images/new_image/arrow5.gif'><nobr>${tag.attr("title")}</nobr></TD>
+		</TR>
+    </TABLE>

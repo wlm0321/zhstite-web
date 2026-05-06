@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.medicalmgmt.covid19payment.entity.Kc85" table="KC85"  >
+        <comment>鏂板啝璐圭敤瀵煎叆琛?/comment>
+        <id name="aaz216" type="java.lang.Long">
+            <column name="AAZ216" precision="16" scale="0" />
+            <generator class="assigned" />
+        </id>
+        <property name="aae002" type="java.lang.String">
+            <column name="AAE002" length="20" not-null="true">
+            </column>
+        </property>
+        <property name="aab303" type="java.lang.String">
+            <column name="AAB303" length="20" not-null="true">
+            </column>
+        </property>
+        <property name="aab302" type="java.lang.String">
+            <column name="AAB302" length="20" not-null="true">
+            </column>
+        </property>
+        <property name="aab300" type="java.lang.String">
+            <column name="AAB300" length="20" not-null="true">
+            </column>
+        </property>
+        <property name="aab301" type="java.lang.String">
+            <column name="AAB301" length="30" not-null="true">
+            </column>
+        </property>
+        <property name="aaz107" type="java.lang.Long">
+            <column name="AAZ107" length="16" not-null="true">
+            </column>
+        </property>
+        <property name="aaz108" type="java.lang.Long">
+            <column name="AAZ108" length="16" not-null="true">
+            </column>
+        </property>
+        <property name="aae044" type="java.lang.String">
+            <column name="AAE044" length="100" not-null="true">
+            </column>
+        </property>
+        <property name="aka101" type="java.lang.String">
+            <column name="AKA101" length="10" not-null="true">
+            </column>
+        </property>
+        <property name="aka130" type="java.lang.String">
+            <column name="AKA130" length="10" not-null="true">
+            </column>
+        </property>
+        <property name="ake010" type="java.lang.String">
+            <column name="AKE010" length="10" not-null="true">
+            </column>
+        </property>
+        <property name="aac003" type="java.lang.String">
+            <column name="AAC003" length="50" not-null="true">
+            </column>
+        </property>
+        <property name="aaa029" type="java.lang.String">
+            <column name="AAA029" length="10" not-null="true">
+            </column>
+        </property>
+        <property name="aae135" type="java.lang.String">
+            <column name="AAE135" length="20" not-null="true">
+            </column>
+        </property>
+        <property name="aac002" type="java.lang.Long">
+            <column name="AAC002" length="3" not-null="true">
+            </column>
+        </property>
+        <property name="aac004" type="java.lang.String">
+            <column name="AAC004" length="10" not-null="true">
+            </column>
+        </property>
+        <property name="aae005" type="java.lang.String">
+            <column name="AAE005" length="30" not-null="true">
+            </column>
+        </property>
+        <property name="aab304" type="java.lang.String">
+            <column name="AAB304" length="20" not-null="true">
+            </column>
+        </property>
+        <property name="akc191" type="java.lang.String">
+            <column name="AKC191" length="20" not-null="true">
+            </column>
+        </property>
+        <property name="ekc005" type="java.lang.String">
+            <column name="EKC005" length="300" not-null="true">
+            </column>
+        </property>
+        <property name="akc196" type="java.lang.String">
+            <column name="AKC196" length="30" not-null="true">
+            </column>
+        </property>
+        <property name="ekc006" type="java.lang.String">
+            <column name="EKC006" length="300">
+            </column>
+        </property>
+        <property name="akc197" type="java.lang.String">
+            <column name="AKC197" length="30">
+            </column>
+        </property>
+        <property name="ekc007" type="java.lang.String">
+            <column name="EKC007" length="300">
+            </column>
+        </property>
+        <property name="akc198" type="java.lang.String">
+            <column name="AKC198" length="30">
+            </column>
+        </property>
+        <property name="ekz013" type="java.lang.String">
+            <column name="EKZ013" length="100">
+            </column>
+        </property>
+        <property name="aae140" type="java.lang.String">
+            <column name="AAE140" length="20" not-null="true">
+            </column>
+        </property>
+        <property name="eke130" type="java.lang.String">
+            <column name="EKE130" length="10" not-null="true">
+            </column>
+        </property>
+        <property name="eke131" type="java.lang.String">
+            <column name="EKE131" length="10" not-null="true">
+            </column>
+        </property>
+        <property name="akc264" type="java.lang.Double">
+            <column name="AKC264" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="akc253" type="java.lang.Double">
+            <column name="AKC253" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="eke060" type="java.lang.Double">
+            <column name="EKE060" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="akb081" type="java.lang.Double">
+            <column name="AKB081" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="elc007" type="java.lang.Double">
+            <column name="ELC007" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="ake039" type="java.lang.Double">
+            <column name="AKE039" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="ake029" type="java.lang.Double">
+            <column name="AKE029" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="eke045" type="java.lang.Double">
+            <column name="EKE045" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="akb067" type="java.lang.Double">
+            <column name="AKB067" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="akb068" type="java.lang.Double">
+            <column name="AKB068" precision="16" not-null="true">
+            </column>
+        </property>
+        <property name="aae013" type="java.lang.String">
+            <column name="AAE013" length="100">
+            </column>
+        </property>
+        <property name="aae011" type="java.lang.String">
+            <column name="AAE011" length="100">
+            </column>
+        </property>
+        <property name="aae036" type="java.util.Date">
+            <column name="aae036" length="7" >
+            </column>
+        </property>
+   	</class>
+</hibernate-mapping>
+

@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.insigma.siis.local.business.finance.entity.Zw8043" table="ZW_8043"> 
+        <id name="aaz308" type="java.lang.Long">
+            <column name="AAZ308" precision="16" scale="0" />
+                <generator class="assigned" />
+        </id>
+        <property name="projid" type="java.lang.String">
+            <column name="PROJID" length="21" >
+                <comment>缁熶竴鍔炰欢缂栫爜</comment>
+            </column>
+        </property>
+        <property name="mattercode" type="java.lang.String">
+            <column name="MATTERCODE" length="64" >
+                <comment>鏉冨埄浜嬮」缂栫爜</comment>
+            </column>
+        </property>
+        <property name="deptcode" type="java.lang.String">
+            <column name="DEPTCODE" length="64" >
+                <comment>浜嬮」缁堝閮ㄩ棬缂栫爜</comment>
+            </column>
+        </property>
+        <property name="biztype" type="java.lang.String">
+            <column name="BIZTYPE" length="2" >
+                <comment>涓氬姟绫诲瀷</comment>
+            </column>
+        </property>
+        <property name="affairtype" type="java.lang.String">
+            <column name="AFFAIRTYPE" length="2" >
+                <comment>鍔炰欢绫诲瀷</comment>
+            </column>
+        </property>
+        <property name="relbizid" type="java.lang.String">
+            <column name="RELBIZID" length="21" >
+                <comment>鑱斿姙涓氬姟鏍囪瘑</comment>
+            </column>
+        </property>
+        <property name="projectname" type="java.lang.String">
+            <column name="PROJECTNAME" length="256" >
+                <comment>鐢虫姤椤圭洰鍏蜂綋鍚嶇О</comment>
+            </column>
+        </property>
+        <property name="projectnature" type="java.lang.String">
+            <column name="PROJECTNATURE" length="2" >
+                <comment>椤圭洰鎬ц川</comment>
+            </column>
+        </property>
+        <property name="recvdeptcode" type="java.lang.String">
+            <column name="RECVDEPTCODE" length="64" >
+                <comment>鏀朵欢閮ㄩ棬缂栫爜</comment>
+            </column>
+        </property>
+        <property name="recvdeptname" type="java.lang.String">
+            <column name="RECVDEPTNAME" length="255" >
+                <comment>鏀朵欢閮ㄩ棬鍚嶇О</comment>
+            </column>
+        </property>
+        <property name="execdeptorgcode" type="java.lang.String">
+            <column name="EXECDEPTORGCODE" length="64" >
+                <comment>瀹炴柦鏈烘瀯缁勭粐鏈烘瀯浠ｇ爜</comment>
+            </column>
+        </property>
+        <property name="applyorigin" type="java.lang.String">
+            <column name="APPLYORIGIN" length="2" >
+                <comment>鐢虫姤鏉ユ簮</comment>
+            </column>
+        </property>
+        <property name="approvetype" type="java.lang.String">
+            <column name="APPROVETYPE" length="2" >
+                <comment>瀹℃壒鎬ц川</comment>
+            </column>
+        </property>
+        <property name="recvusertype" type="java.lang.String">
+            <column name="RECVUSERTYPE" length="2" >
+                <comment>鍒涘缓鐢ㄦ埛绫诲瀷</comment>
+            </column>
+        </property>
+        <property name="recvuserid" type="java.lang.String">
+            <column name="RECVUSERID" length="64" >
+                <comment>鍒涘缓鐢ㄦ埛ID</comment>
+            </column>
+        </property>
+        <property name="recvusername" type="java.lang.String">
+            <column name="RECVUSERNAME" length="255" >
+                <comment>鍒涘缓鐢ㄦ埛鍚嶇О</comment>
+            </column>
+        </property>
+        <property name="maincode" type="java.lang.String">
+            <column name="MAINCODE" length="21" >
+                <comment>鍙楃悊涓诲崟鍙?/comment>
+            </column>
+        </property>
+        <property name="memo" type="java.lang.String">
+            <column name="MEMO" length="1024" >
+                <comment>鍔炰欢鎽樿</comment>
+            </column>
+        </property>
+        <property name="gmtapply" type="java.util.Date">
+            <column name="GMTAPPLY" length="10" >
+                <comment>鍔炰欢鐢宠鏃堕棿</comment>
+            </column>
+        </property>
+        <property name="appid" type="java.lang.String">
+            <column name="APPID" length="64" >
+                <comment>鏀垮姟鎬荤嚎搴旂敤ID</comment>
+            </column>
+        </property>
+        <property name="extinfo" type="java.lang.String">
+            <column name="EXTINFO" length="1024" >
+                <comment>鐢宠鎵╁睍淇℃伅</comment>
+            </column>
+        </property>
+        <property name="areacode" type="java.lang.String">
+            <column name="AREACODE" length="6" >
+                <comment>鏀朵欢閮ㄩ棬鎵€灞炶鏀垮尯鍒掔紪鐮?/comment>
+            </column>
+        </property>
+        <property name="comattercode" type="java.lang.String">
+            <column name="COMATTERCODE" length="50" >
+                <comment>鑱斿姙浜嬮」缂栫爜</comment>
+            </column>
+        </property>
+        <property name="bjzt" type="java.lang.String">
+            <column name="BJZT" length="3" >
+                <comment>鍔炰欢鐘舵€侊細0锛氭湭鍙楃悊锛?锛氬凡鍙楃悊锛?锛氬凡鍔炵粨,9:鎾ゅ洖</comment>
+            </column>
+        </property>
+    </class>
+</hibernate-mapping>
+
+
